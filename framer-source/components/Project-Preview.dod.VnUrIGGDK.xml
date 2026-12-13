@@ -1,0 +1,16 @@
+<Dod
+    nodeId="VnUrIGGDK"
+    position="absolute"
+    width="545px"
+    height="fit-content"
+    top="558.5px"
+    left="5160px"
+    link="https://doddtu-studentportfolio.framer.website/"
+    linkOpenInNewTab="true"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />

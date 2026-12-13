@@ -1,0 +1,16 @@
+<Variant4
+    nodeId="lT2m_bvIW"
+    position="absolute"
+    width="360px"
+    height="fit-content"
+    top="0px"
+    left="4484px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    borderRadius="0px"
+    overflow="hidden"
+    layout="stack"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="start"
+ />

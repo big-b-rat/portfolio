@@ -1,0 +1,18 @@
+<Variant3
+    nodeId="rn47FLK4N"
+    position="absolute"
+    width="fit-content"
+    height="64px"
+    top="0px"
+    left="453.5px"
+    linkOpenInNewTab="true"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    padding="21px 16px 21px 16px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />

@@ -1,0 +1,16 @@
+<Tab
+    nodeId="l8PnMAv0q"
+    position="absolute"
+    width="774px"
+    height="fit-content"
+    top="664px"
+    left="2895px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    borderRadius="0px"
+    overflow="hidden"
+    layout="stack"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="start"
+ />

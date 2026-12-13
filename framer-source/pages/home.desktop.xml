@@ -1,0 +1,404 @@
+<Desktop
+    nodeId="yf2b5Tirq"
+    position="absolute"
+    width="1200px"
+    height="fit-content"
+    top="0px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    overflow="visible"
+    layout="stack"
+    padding="0px 0px 0px 0px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<Stack
+    nodeId="KDHmj2OHQ"
+    locked="true"
+    position="absolute"
+    width="100%"
+    height="100vh"
+    top="0px"
+    centerX="50%"
+    zIndex="4"
+    overflow="clip"
+    layout="stack"
+    gap="10px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<BetterGrain
+    nodeId="mlGU_NJeA"
+    opacity="0.08"
+    position="absolute"
+    width="1fr"
+    height="100vh"
+    top="117px"
+    left="234px"
+    quality="High"
+    motion="Subtle"
+    scale="0.65"
+ />
+<NavBar
+    nodeId="a8PpcFzf5"
+    position="absolute"
+    width="1fr"
+    height="83px"
+    top="0px"
+    centerX="50%"
+    <!-- the component id this instance uses -->
+    componentId="MndnMMbiq"
+    variant="T5aM4rDI5"
+ />
+<Rayo02Hero
+    nodeId="hW2G1R_5S"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    centerX="50%"
+    centerY="36%"
+    <!-- the component id this instance uses -->
+    componentId="FaGO4hv"
+    revealDelay="0"
+    caption1="Hey! I'm Bhavika "
+    caption2="Product designer and note collector figuring out how to make everything work better"
+    captionColor="rgb(20, 39, 77)"
+    captionMutedColor="rgb(241, 95, 95)"
+    captionFontSize="24"
+    row1="["PART DESIGNER","PART DETECTIVE"]"
+    row2="["OBSERVE","LEARN","ITERATE","CREATE"]"
+    row3="[" "]"
+    row4="[" "]"
+    showScroll="true"
+    scrollText="Scroll to see"
+    scrollColor="rgb(241, 95, 95)"
+    linksNewTab="true"
+    marquee="https://framerusercontent.com/images/29tba6hriCBzzJgyp4jezqBIrU.png"
+    img1="https://framerusercontent.com/images/LaRNgML0EDGub3ePNnatiaNrSsI.png"
+    img2="https://framerusercontent.com/images/Ee7w4Ja4XSeDalV5LX5QdWFhDo.png"
+    img3="https://framerusercontent.com/images/RJGal9YUwehvVtkCESdnBmApt0.png"
+    img4="https://framerusercontent.com/images/3W1dMq2pEKyMuEM9v5xdH9GqOEE.png"
+    img5="https://framerusercontent.com/images/kTjVNWey9bzmjNJA1T4mZmmGVg.png"
+    img6="https://framerusercontent.com/images/JFEQ1Vz3VVCSDoTYfIXUAX0mY5o.png"
+    img7="https://framerusercontent.com/images/QzvlfePzvNGa63ssuG24CtyntC4.png"
+    img8="https://framerusercontent.com/images/9N9VqbbdbxFyeWwiZ9lJWhus.png"
+ />
+<Frame
+    nodeId="yaNRF4P3p"
+    position="absolute"
+    width="1fr"
+    height="1fr"
+    top="0px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Deselected"
+ />
+<Frame
+    nodeId="s2dxNIGlV"
+    position="absolute"
+    width="471px"
+    height="108px"
+    centerX="50%"
+    centerY="51%"
+    overflow="clip"
+ />
+<ParallaxFloating
+    nodeId="KcTVeYHYI"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="away"
+    distance="46"
+    smoothing="13"
+ />
+<Desktop22
+    nodeId="MCYucbjqW"
+    position="absolute"
+    width="100%"
+    height="fit-content"
+    top="99px"
+    centerX="50%"
+    borderRadius="0px"
+    borderWidth="0.5px 0px 0px 0px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    zIndex="1"
+    overflow="clip"
+    layout="stack"
+    stackDirection="horizontal"
+    stackDistribution="start"
+    stackAlignment="start"
+ />
+<LeftBar
+    nodeId="DiHU4couQ"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    centerX="12%"
+    centerY="24%"
+    <!-- the component id this instance uses -->
+    componentId="xxDadSi8s"
+    variant="UkhMzGQsC"
+ />
+<Hbnbjnbjnk
+    nodeId="sRspIiMbX"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    centerX="50%"
+    centerY="50%"
+    font="Inter"
+>
+</Hbnbjnbjnk>
+<Frame863
+    nodeId="IDVwNDVqT"
+    position="absolute"
+    width="52%"
+    height="fit-content"
+    top="0px"
+    centerX="50%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    borderRadius="0px"
+    borderWidth="0px 0.5px 0px 0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    overflow="clip"
+    layout="stack"
+    gap="30px"
+    padding="25px 30px 40px 30px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<Frame846
+    nodeId="FzDcr7ZXE"
+    position="absolute"
+    width="122px"
+    height="fit-content"
+    top="0px"
+    left="0px"
+    borderRadius="0px"
+    borderWidth="0.75px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    overflow="visible"
+    layout="stack"
+    gap="48px"
+    padding="12px 20px 12px 20px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<Frame862
+    nodeId="WkUTKYlnx"
+    position="absolute"
+    width="95%"
+    height="fit-content"
+    bottom="-22px"
+    centerX="48%"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    gap="30px"
+    padding="0px 0px 0px 0px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<ProjectPreview
+    nodeId="tCmWLDDfc"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    top="0px"
+    left="0px"
+    <!-- the component id this instance uses -->
+    componentId="a_pPYIPRr"
+    variant="JNVuOMwsr"
+ />
+<About
+    nodeId="QMfZXbGzg"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="12px"
+    left="31px"
+    <!-- project text style path, always starts with / -->
+    inlineTextStyle="/Text Styles/Heading 6"
+>
+</About>
+<ProjectPreview
+    nodeId="gAHpF1XoT"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    top="464.2372881355932px"
+    left="0px"
+    <!-- the component id this instance uses -->
+    componentId="a_pPYIPRr"
+    variant="xjahW5svu"
+ />
+<ProjectPreview
+    nodeId="cHofMrqhb"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    top="0px"
+    left="0px"
+    <!-- the component id this instance uses -->
+    componentId="a_pPYIPRr"
+    variant="mEFsRJ4Rg"
+ />
+<ProjectPreview
+    nodeId="UnX83SZvN"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    centerX="50%"
+    centerY="59%"
+    <!-- the component id this instance uses -->
+    componentId="a_pPYIPRr"
+    variant="faob1MDp7"
+ />
+<ProjectPreview
+    nodeId="j7XxnQngm"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    centerX="50%"
+    centerY="59%"
+    <!-- the component id this instance uses -->
+    componentId="a_pPYIPRr"
+    variant="k1ugcAQYm"
+ />
+<ViewMore
+    nodeId="eFoY3Aakg"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    centerX="0%"
+    centerY="0%"
+    <!-- the component id this instance uses -->
+    componentId="KsqgZgfwI"
+ />
+<Frame865
+    nodeId="pluGN6gZh"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    centerX="88%"
+    centerY="25%"
+    <!-- the component id this instance uses -->
+    componentId="FJES2TbKy"
+    variant="ZVSizNVED"
+ />
+<Frame
+    nodeId="USEu7UsRk"
+    position="absolute"
+    width="1fr"
+    height="1fr"
+    top="0px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Deselected"
+ />
+<Frame
+    nodeId="tqMOPpWL6"
+    position="absolute"
+    width="471px"
+    height="108px"
+    centerX="50%"
+    centerY="51%"
+    overflow="clip"
+ />
+<ParallaxFloating
+    nodeId="HieEvMlCH"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="away"
+    distance="46"
+    smoothing="13"
+ />
+<ContactGrid
+    nodeId="RfsOXSCen"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    centerX="0%"
+    centerY="0%"
+    <!-- the component id this instance uses -->
+    componentId="uuAoNN3OV"
+    variant="SqC1upCkv"
+ />
+<Hbnbjnbjnk
+    nodeId="R_bkucz4N"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    centerX="50%"
+    centerY="50%"
+    font="Inter"
+>
+</Hbnbjnbjnk>
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Phone
+    nodeId="Slb7Udxc0"
+    position="absolute"
+    width="615px"
+    height="fit-content"
+    top="0px"
+    left="2462px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    overflow="visible"
+    layout="stack"
+    padding="0px 0px 0px 0px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Tablet
+    nodeId="iXfHS0Vmx"
+    position="absolute"
+    width="774px"
+    height="fit-content"
+    top="0px"
+    left="1531px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    overflow="visible"
+    layout="stack"
+    padding="0px 0px 0px 0px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Iphones
+    nodeId="rHbj1E530"
+    position="absolute"
+    width="390px"
+    height="fit-content"
+    top="0px"
+    left="3177px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    overflow="visible"
+    layout="stack"
+    padding="0px 0px 0px 0px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />

@@ -1,0 +1,15 @@
+<Variant1
+    nodeId="aGaNLmonO"
+    position="absolute"
+    width="286.5px"
+    height="fit-content"
+    top="144.5px"
+    left="0px"
+    borderRadius="0px"
+    overflow="hidden"
+    layout="stack"
+    padding="7.42554px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />

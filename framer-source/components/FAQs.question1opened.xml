@@ -1,0 +1,17 @@
+<Question1Opened
+    nodeId="tnA5DcNFD"
+    position="absolute"
+    width="324px"
+    height="fit-content"
+    top="0px"
+    left="900px"
+    borderRadius="0px"
+    borderWidth="0px 0px 0.39px 0px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    overflow="hidden"
+    layout="stack"
+    stackDirection="vertical"
+    stackDistribution="center"
+    stackAlignment="center"
+ />

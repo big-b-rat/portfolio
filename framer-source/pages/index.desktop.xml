@@ -1,0 +1,319 @@
+<Desktop
+    nodeId="WQLkyLRf1"
+    position="absolute"
+    width="1200px"
+    height="fit-content"
+    top="0px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    overflow="visible"
+    layout="stack"
+    padding="0px 0px 0px 0px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+>
+  <Stack
+      nodeId="GY0ZD16GG"
+      locked="true"
+      position="fixed"
+      width="100%"
+      height="100vh"
+      top="0px"
+      centerX="50%"
+      zIndex="4"
+      overflow="clip"
+      layout="stack"
+      gap="10px"
+      stackDirection="horizontal"
+      stackDistribution="center"
+      stackAlignment="center"
+  >
+    <BetterGrain
+        nodeId="D_WwSBbfg"
+        opacity="0.07"
+        locked="true"
+        width="1fr"
+        height="100vh"
+        quality="High"
+        motion="Subtle"
+        scale="0.65"
+     />
+  </Stack>
+  <AnimationLoader
+      nodeId="fhqdI2PGV"
+      locked="true"
+      position="absolute"
+      width="100%"
+      height="100vh"
+      top="0px"
+      left="0px"
+      <!-- the component id this instance uses -->
+      componentId="YBRYxc3TW"
+      variant="J3qKW9VPs"
+      D1JQgffy4="1"
+      LdrNIZY6I="rgb(0, 0, 0)"
+      TaBhYJdTR="rgb(243, 145, 145)"
+   />
+  <NavBar
+      nodeId="ZoOpRqPjR"
+      position="sticky"
+      width="1fr"
+      height="83px"
+      top="0px"
+      <!-- the component id this instance uses -->
+      componentId="MndnMMbiq"
+      variant="T5aM4rDI5"
+   />
+  <Rayo02Hero
+      nodeId="PL64PdzsK"
+      width="1fr"
+      height="fit-content"
+      <!-- the component id this instance uses -->
+      componentId="FaGO4hv"
+      revealDelay="1750"
+      caption1="Hey! I'm Bhavika "
+      caption2="Product designer and note collector figuring out how to make everything work better"
+      captionColor="rgb(20, 39, 77)"
+      captionMutedColor="rgb(241, 95, 95)"
+      captionFontSize="24"
+      row1="["PART DESIGNER","PART DETECTIVE"]"
+      row2="["OBSERVE","LEARN","ITERATE","CREATE"]"
+      row3="[" "]"
+      row4="[" "]"
+      showScroll="true"
+      scrollText="Scroll to see"
+      scrollColor="rgb(241, 95, 95)"
+      linksNewTab="true"
+      marquee="https://framerusercontent.com/images/29tba6hriCBzzJgyp4jezqBIrU.png"
+      img1="https://framerusercontent.com/images/LaRNgML0EDGub3ePNnatiaNrSsI.png"
+      img2="https://framerusercontent.com/images/biujzCFdqGlYge2QOPe3GDo24.png"
+      img3="https://framerusercontent.com/images/RJGal9YUwehvVtkCESdnBmApt0.png"
+      img4="https://framerusercontent.com/images/3W1dMq2pEKyMuEM9v5xdH9GqOEE.png"
+      img5="https://framerusercontent.com/images/kTjVNWey9bzmjNJA1T4mZmmGVg.png"
+      img6="https://framerusercontent.com/images/JFEQ1Vz3VVCSDoTYfIXUAX0mY5o.png"
+      img7="https://framerusercontent.com/images/QzvlfePzvNGa63ssuG24CtyntC4.png"
+      img8="https://framerusercontent.com/images/9N9VqbbdbxFyeWwiZ9lJWhus.png"
+   />
+  <Desktop22
+      nodeId="B7DG58rBX"
+      width="100%"
+      height="fit-content"
+      borderRadius="0px"
+      borderWidth="0.5px 0px 0px 0px"
+      borderStyle="solid"
+      borderColor="/Colors/Black"
+      zIndex="1"
+      overflow="clip"
+      layout="stack"
+      stackDirection="horizontal"
+      stackDistribution="start"
+      stackAlignment="start"
+  >
+    <LeftBar
+        nodeId="YXMZOQ1Lj"
+        position="sticky"
+        width="1fr"
+        height="fit-content"
+        top="0px"
+        <!-- the component id this instance uses -->
+        componentId="xxDadSi8s"
+        variant="UkhMzGQsC"
+     />
+    <Frame863
+        nodeId="HbVT91VtY"
+        width="52%"
+        height="fit-content"
+        <!-- background color string or project color style path (if starts with /) -->
+        backgroundColor="/Colors/White"
+        borderRadius="0px"
+        borderWidth="0px 0.5px 0px 0.5px"
+        borderStyle="solid"
+        borderColor="/Colors/Black"
+        overflow="clip"
+        layout="stack"
+        gap="30px"
+        padding="25px 30px 40px 30px"
+        stackDirection="vertical"
+        stackDistribution="start"
+        stackAlignment="center"
+    >
+      <Frame846
+          nodeId="UUJqDlnj3"
+          width="122px"
+          height="fit-content"
+          borderRadius="0px"
+          borderWidth="0.75px"
+          borderStyle="solid"
+          borderColor="/Colors/Black"
+          overflow="visible"
+          layout="stack"
+          gap="48px"
+          padding="12px 20px 12px 20px"
+          stackDirection="horizontal"
+          stackDistribution="center"
+          stackAlignment="center"
+      >
+        <About
+            nodeId="L4p06Bxzn"
+            width="fit-content"
+            height="fit-content"
+            <!-- project text style path, always starts with / -->
+            inlineTextStyle="/Text Styles/Heading 6"
+        >
+          WORK
+        </About>
+      </Frame846>
+      <Frame862
+          nodeId="GNerTLAnn"
+          width="95%"
+          height="fit-content"
+          borderRadius="0px"
+          overflow="visible"
+          layout="stack"
+          gap="30px"
+          padding="0px 0px 0px 0px"
+          stackDirection="vertical"
+          stackDistribution="start"
+          stackAlignment="center"
+      >
+        <ProjectPreview
+            nodeId="LfMOZ6Oly"
+            width="1fr"
+            height="fit-content"
+            <!-- the component id this instance uses -->
+            componentId="a_pPYIPRr"
+            variant="JNVuOMwsr"
+         />
+        <ProjectPreview
+            nodeId="iEkD9rvKB"
+            width="1fr"
+            height="fit-content"
+            <!-- the component id this instance uses -->
+            componentId="a_pPYIPRr"
+            variant="xjahW5svu"
+         />
+        <ProjectPreview
+            nodeId="IskfZih_v"
+            width="1fr"
+            height="fit-content"
+            <!-- the component id this instance uses -->
+            componentId="a_pPYIPRr"
+            variant="YIJsJvPvP"
+         />
+        <ProjectPreview
+            nodeId="MO_i5FbId"
+            width="1fr"
+            height="fit-content"
+            <!-- the component id this instance uses -->
+            componentId="a_pPYIPRr"
+            variant="mEFsRJ4Rg"
+         />
+        <ProjectPreview
+            nodeId="uU96qQEUr"
+            width="1fr"
+            height="fit-content"
+            <!-- the component id this instance uses -->
+            componentId="a_pPYIPRr"
+            variant="faob1MDp7"
+         />
+        <ProjectPreview
+            nodeId="j9Ki8N1Id"
+            width="1fr"
+            height="fit-content"
+            <!-- the component id this instance uses -->
+            componentId="a_pPYIPRr"
+            variant="k1ugcAQYm"
+         />
+        <ViewMore
+            nodeId="fWk9aVfhe"
+            width="fit-content"
+            height="fit-content"
+            <!-- the component id this instance uses -->
+            componentId="KsqgZgfwI"
+         />
+      </Frame862>
+    </Frame863>
+    <Frame865
+        nodeId="kxcZaZKpO"
+        position="sticky"
+        width="1fr"
+        height="fit-content"
+        top="1px"
+        <!-- the component id this instance uses -->
+        componentId="FJES2TbKy"
+        variant="ZVSizNVED"
+     />
+  </Desktop22>
+  <ContactGrid
+      nodeId="qo6VVsBZh"
+      width="1fr"
+      height="fit-content"
+      <!-- the component id this instance uses -->
+      componentId="uuAoNN3OV"
+      variant="SqC1upCkv"
+   />
+</Desktop>
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Phone
+    nodeId="KGb5sCcQ4"
+    position="absolute"
+    width="615px"
+    height="fit-content"
+    top="0px"
+    left="2462px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    overflow="visible"
+    layout="stack"
+    padding="0px 0px 0px 0px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Tablet
+    nodeId="WaxbBXsAl"
+    position="absolute"
+    width="774px"
+    height="fit-content"
+    top="0px"
+    left="1531px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    overflow="visible"
+    layout="stack"
+    padding="0px 0px 0px 0px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Iphones
+    nodeId="m8rGzsF73"
+    position="absolute"
+    width="390px"
+    height="fit-content"
+    top="0px"
+    left="3177px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    overflow="visible"
+    layout="stack"
+    padding="0px 0px 0px 0px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<Sticker
+    nodeId="dH8hgyDV3"
+    position="absolute"
+    width="60px"
+    height="60px"
+    top="0px"
+    left="-160px"
+    <!-- the component id this instance uses -->
+    componentId="wnppPeUOu"
+    variant="rwkcp7zoB"
+ />

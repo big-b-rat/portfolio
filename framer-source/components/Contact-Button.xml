@@ -1,0 +1,115 @@
+<ContactButton nodeId="s3H9BKVlK" />
+<Variant1
+    nodeId="XhJu_mjz2"
+    position="absolute"
+    width="249px"
+    height="51px"
+    top="0px"
+    left="0px"
+    link="mailto:bhavika.rathore175@gmail.com"
+    linkOpenInNewTab="true"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Selected"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    gap="10px"
+    padding="9px 53px 9px 53px"
+    stackDirection="vertical"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Variant1
+    nodeId="QzvIvvCC8"
+    position="absolute"
+    width="249px"
+    height="51px"
+    top="151px"
+    left="0px"
+    link="mailto:bhavika.rathore175@gmail.com"
+    linkOpenInNewTab="true"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgb(224, 65, 65)"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    gap="10px"
+    padding="9px 53px 9px 53px"
+    stackDirection="vertical"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Variant2
+    nodeId="E_i0fWfuq"
+    position="absolute"
+    width="51px"
+    height="51px"
+    top="0px"
+    left="349px"
+    link="mailto:bhavika.rathore175@gmail.com"
+    linkOpenInNewTab="true"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Selected"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    gap="10px"
+    stackDirection="vertical"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<ContactNow
+    nodeId="ohfS4DTpI"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="8.5px"
+    left="42px"
+    <!-- project text style path, always starts with / -->
+    inlineTextStyle="/Text Styles/Heading 4"
+>
+</ContactNow>
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Variant3
+    nodeId="qNqweJ43z"
+    position="absolute"
+    width="249px"
+    height="51px"
+    top="0px"
+    left="500px"
+    link="mailto:bhavika.rathore175@gmail.com"
+    linkOpenInNewTab="true"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    gap="10px"
+    padding="9px 53px 9px 53px"
+    stackDirection="vertical"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Variant1
+    nodeId="f3eyUuwAF"
+    position="absolute"
+    width="249px"
+    height="51px"
+    top="302px"
+    left="0px"
+    link="mailto:bhavika.rathore175@gmail.com"
+    linkOpenInNewTab="true"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Selected"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    gap="10px"
+    padding="9px 53px 9px 53px"
+    stackDirection="vertical"
+    stackDistribution="center"
+    stackAlignment="center"
+ />

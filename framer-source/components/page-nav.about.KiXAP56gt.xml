@@ -1,0 +1,23 @@
+<About
+    nodeId="KiXAP56gt"
+    position="absolute"
+    width="122px"
+    height="fit-content"
+    top="142.5px"
+    left="0px"
+    link="/about"
+    linkOpenInNewTab="false"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Selected"
+    borderRadius="0px"
+    borderWidth="0.39px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    overflow="visible"
+    layout="stack"
+    gap="48px"
+    padding="12px 20px 12px 20px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />

@@ -1,0 +1,52 @@
+<Faq nodeId="VR2i7O0oN" />
+<Variant1
+    nodeId="XYd60kNNS"
+    position="absolute"
+    width="286.5px"
+    height="fit-content"
+    top="0px"
+    left="0px"
+    borderRadius="0px"
+    overflow="hidden"
+    layout="stack"
+    padding="7.42554px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Variant1
+    nodeId="aGaNLmonO"
+    position="absolute"
+    width="286.5px"
+    height="fit-content"
+    top="144.5px"
+    left="0px"
+    borderRadius="0px"
+    overflow="hidden"
+    layout="stack"
+    padding="7.42554px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<ReasonsWhyYouShouldHireMe
+    nodeId="YnOqpRdRT"
+    position="absolute"
+    width="262px"
+    height="fit-content"
+    top="11.92578125px"
+    left="14.8515625px"
+    font="GF;Poppins-regular"
+>
+</ReasonsWhyYouShouldHireMe>
+<Node
+    nodeId="GBS6Duml3"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="7.42578125px"
+    left="311.1484375px"
+    font="GF;Poppins-300"
+>
+</Node>

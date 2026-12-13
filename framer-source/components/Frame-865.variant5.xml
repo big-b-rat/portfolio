@@ -1,0 +1,16 @@
+<Variant5
+    nodeId="cTV4ItpTn"
+    position="absolute"
+    width="298.5px"
+    height="fit-content"
+    top="0px"
+    left="1594px"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    gap="30px"
+    padding="25px 12px 40px 12px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />

@@ -1,0 +1,15 @@
+<Variant9
+    nodeId="qPLJtu9mS"
+    position="absolute"
+    width="1200px"
+    height="800px"
+    top="0px"
+    left="5200px"
+    overflow="clip"
+    layout="stack"
+    gap="8px"
+    padding="80px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />

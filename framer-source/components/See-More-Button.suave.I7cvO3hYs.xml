@@ -1,0 +1,19 @@
+<Suave
+    nodeId="I7cvO3hYs"
+    position="absolute"
+    width="fit-content"
+    height="64px"
+    top="164px"
+    left="906.5px"
+    link="https://www.figma.com/proto/M0lOD2kB3iZZgKPz1E8Z7X/Suave?node-id=1-17&viewport=-229%2C1427%2C0.21&t=wfGnjEWbORrhShS8-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1"
+    linkOpenInNewTab="true"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Deselected"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    padding="21px 16px 21px 16px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />

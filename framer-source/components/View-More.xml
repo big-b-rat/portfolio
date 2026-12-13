@@ -1,0 +1,53 @@
+<ViewMore nodeId="KsqgZgfwI" />
+<Variant1
+    nodeId="JsrnteigA"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="0px"
+    left="0px"
+    link="https://www.behance.net/bhavikarathore"
+    linkOpenInNewTab="true"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Deselected"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    gap="48px"
+    padding="12px 20px 12px 20px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Variant1
+    nodeId="OIGWcmKNG"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="145px"
+    left="0px"
+    link="https://www.behance.net/bhavikarathore"
+    linkOpenInNewTab="true"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Selected"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    gap="48px"
+    padding="12px 20px 12px 20px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<ViewMore
+    nodeId="hWvBG2Bnm"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="12px"
+    left="8px"
+    <!-- project text style path, always starts with / -->
+    inlineTextStyle="/Text Styles/Heading 4"
+>
+</ViewMore>

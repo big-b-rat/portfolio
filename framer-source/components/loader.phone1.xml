@@ -1,0 +1,15 @@
+<Phone1
+    nodeId="jI3gzO7k8"
+    position="absolute"
+    width="390px"
+    height="800px"
+    top="1342px"
+    left="0px"
+    overflow="clip"
+    layout="stack"
+    gap="8px"
+    padding="80px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />

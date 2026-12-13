@@ -1,0 +1,15 @@
+<Phone
+    nodeId="I2YmS5mz7"
+    position="absolute"
+    width="615px"
+    height="fit-content"
+    top="0px"
+    left="3639px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    overflow="clip"
+    layout="stack"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />

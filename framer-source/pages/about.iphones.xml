@@ -1,0 +1,15 @@
+<Iphones
+    nodeId="z6Z_92zxM"
+    position="absolute"
+    width="390px"
+    height="fit-content"
+    top="0px"
+    left="4354px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    overflow="clip"
+    layout="stack"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />

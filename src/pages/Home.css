@@ -1,0 +1,96 @@
+/* Three-column work section: Left Bar | project list (52%) | Preview */
+.work {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: flex-start;
+    width: 100%;
+    overflow: clip;
+}
+.work__left {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    flex: 1 0 0;
+    min-width: 0;
+}
+.work__main {
+    flex: none;
+    width: 52%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding: 25px 30px 40px;
+    background: var(--c-bg);
+    overflow: clip;
+}
+.work__list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    width: 95%;
+}
+.work__right {
+    position: sticky;
+    top: 1px;
+    z-index: 1;
+    flex: 1 0 0;
+    min-width: 0;
+}
+.work__more {
+    --bc: rgb(0, 0, 0);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 20px;
+    background: var(--c-deselected);
+    white-space: pre;
+    transition: background-color 0.25s ease;
+}
+.work__more:hover,
+.work__more:focus-visible {
+    background: var(--c-selected);
+}
+
+/* Tablet: left bar (35%) + list, no preview column */
+@media (max-width: 1199.98px) {
+    .work__left {
+        flex: none;
+        width: 35%;
+    }
+    .work__main {
+        flex: 1 0 0;
+        width: auto;
+        min-width: 0;
+        padding: 25px 40px 40px;
+    }
+    .work__list {
+        width: 100%;
+    }
+    .work__right {
+        display: none;
+    }
+}
+
+/* Phone + iPhones: list first, then the left bar content underneath */
+@media (max-width: 773.98px) {
+    .work {
+        flex-direction: column;
+    }
+    .work__main {
+        order: 1;
+        flex: none;
+        width: 100%;
+        padding: 36px;
+    }
+    .work__list {
+        width: 95%;
+    }
+    .work__left {
+        order: 2;
+        flex: none;
+        width: 100%;
+    }
+}

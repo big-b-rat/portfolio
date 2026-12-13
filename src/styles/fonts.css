@@ -1,0 +1,60 @@
+/* Nohemi — custom uploads from the Framer project (Light / Regular / Bold).
+   The Framer site referenced "Nohemi" at weight 500 (hero caption + marquee) without
+   serving a Medium file, so it only rendered correctly on machines with the font
+   installed. Here Medium uses a local copy when present and otherwise falls back to
+   the Regular file. TODO(owner): drop a Nohemi-Medium.woff2 into public/assets and
+   point the 500 rule at it to get the intended weight for every visitor. */
+@font-face {
+    font-family: "Nohemi";
+    src: url("/assets/B4hLjq8OIreo3B9xqpFWpVsoaLM.woff2") format("woff2");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Nohemi";
+    src: url("/assets/m5gV7cV9ag1eyVpyYlCwIdxwQFI.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Nohemi";
+    src:
+        local("Nohemi Medium"),
+        local("Nohemi-Medium"),
+        url("/assets/m5gV7cV9ag1eyVpyYlCwIdxwQFI.woff2") format("woff2");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Nohemi";
+    src: url("/assets/gQh2WvM71Ec45Dxk7jwA2v6O8.woff2") format("woff2");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+/* Inter / Inter Display (latin subsets) — only the intro loader's counter uses them. */
+@font-face {
+    font-family: "Inter Display";
+    src: url("/assets/CnMzVKZxLPB68RITfNGUfLe65m4.woff2") format("woff2");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Inter";
+    src: url("/assets/aqiiD4LUKkKzXdjGL5UzHq8bo5w.woff2") format("woff2");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: "Inter";
+    src: url("/assets/GrgcKwrN6d3Uz8EwcLHZxwEfC4.woff2") format("woff2");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}

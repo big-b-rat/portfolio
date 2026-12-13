@@ -1,0 +1,43 @@
+.cursor {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 130;
+    width: 0;
+    height: 0;
+    pointer-events: none;
+    opacity: 0;
+    will-change: transform;
+}
+.cursor[data-visible="true"] {
+    opacity: 1;
+}
+/* the artwork's top-left corner sits on the pointer, like the Framer component */
+.cursor__art {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 24px;
+    height: 24px;
+    transform-origin: 20% 15%;
+    transition:
+        opacity 0.12s ease,
+        transform 0.4s cubic-bezier(0.34, 1.4, 0.64, 1);
+}
+.cursor__art--hand {
+    opacity: 0;
+    transform: scale(0.6);
+}
+.cursor[data-hover="true"] .cursor__art--arrow {
+    opacity: 0;
+    transform: scale(0.6);
+}
+.cursor[data-hover="true"] .cursor__art--hand {
+    opacity: 1;
+    transform: scale(1);
+}
+@media (prefers-reduced-motion: reduce) {
+    .cursor__art {
+        transition: none;
+    }
+}

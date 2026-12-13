@@ -1,0 +1,23 @@
+<Work
+    nodeId="IaKX6dYxx"
+    position="absolute"
+    width="122px"
+    height="fit-content"
+    top="0px"
+    left="666px"
+    link="/home"
+    linkOpenInNewTab="false"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Deselected"
+    borderRadius="0px"
+    borderWidth="0.39px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    overflow="visible"
+    layout="stack"
+    gap="48px"
+    padding="12px 20px 12px 20px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />

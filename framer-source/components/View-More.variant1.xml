@@ -1,0 +1,20 @@
+<Variant1
+    nodeId="OIGWcmKNG"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="145px"
+    left="0px"
+    link="https://www.behance.net/bhavikarathore"
+    linkOpenInNewTab="true"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Selected"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    gap="48px"
+    padding="12px 20px 12px 20px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />

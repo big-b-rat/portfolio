@@ -1,0 +1,17 @@
+<Question5Opened
+    nodeId="vWS_chOPP"
+    position="absolute"
+    width="324px"
+    height="fit-content"
+    top="0px"
+    left="4500px"
+    borderRadius="0px"
+    borderWidth="0px 0px 0.39px 0px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    overflow="hidden"
+    layout="stack"
+    stackDirection="vertical"
+    stackDistribution="center"
+    stackAlignment="center"
+ />

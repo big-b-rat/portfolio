@@ -1,0 +1,17 @@
+<Desktop2
+    nodeId="lLWfsguTV"
+    position="absolute"
+    width="1200px"
+    height="800px"
+    top="0px"
+    left="1300px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgb(36, 36, 36)"
+    overflow="clip"
+    layout="stack"
+    gap="8px"
+    padding="80px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />

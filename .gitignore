@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+scripts/out
+
+# Third-party code kept locally for reference only — not ours to publish:
+# the paid Rayo template bundle the Framer hero loaded, and Framer's runtime bundles.
+framer-source/hero-external/
+live-snapshot/js/

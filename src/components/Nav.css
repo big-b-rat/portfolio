@@ -1,0 +1,100 @@
+.nav {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    width: 100%;
+    height: var(--nav-h);
+    background: var(--c-bg);
+}
+
+.nav__name {
+    position: absolute;
+    left: var(--edge);
+    top: 49%;
+    transform: translateY(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 51px;
+    padding: 0 24px;
+    white-space: pre;
+}
+
+.nav__links {
+    position: absolute;
+    left: 50%;
+    top: 49%;
+    transform: translate(-50%, -50%);
+    display: flex;
+    align-items: center;
+}
+.nav__link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 122px;
+    padding: 12px 20px;
+    background: var(--c-deselected);
+    text-align: center;
+    white-space: pre;
+    transition: background-color 0.25s ease;
+}
+.nav__link:hover,
+.nav__link:focus-visible {
+    background: var(--c-selected);
+}
+
+.nav__cta {
+    --bc: rgb(0, 0, 0);
+    position: absolute;
+    right: var(--edge);
+    top: calc(50% - 51px / 2 - 0.4px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 51px;
+    padding: 9px 53px;
+    background: var(--c-selected);
+    white-space: pre;
+    transition: background-color 0.25s ease;
+}
+.nav__cta:hover,
+.nav__cta:focus-visible {
+    background: rgb(224, 65, 65);
+}
+.nav__cta-icon,
+.nav__cta-sr {
+    display: none;
+}
+.nav__cta-icon {
+    color: var(--c-text);
+}
+
+/* Tablet + Phone: no page links, CTA takes 21% of the bar */
+@media (max-width: 1199.98px) {
+    .nav__links {
+        display: none;
+    }
+    .nav__cta {
+        width: 21%;
+        padding-left: 0;
+        padding-right: 0;
+    }
+}
+
+/* iPhones: square mail button */
+@media (max-width: 614.98px) {
+    .nav__cta {
+        width: 51px;
+        padding: 0;
+    }
+    .nav__cta-label {
+        display: none;
+    }
+    .nav__cta-icon {
+        display: block;
+    }
+    .nav__cta-sr {
+        display: block;
+    }
+}

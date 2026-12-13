@@ -1,0 +1,16 @@
+<Variant2
+    nodeId="rXPSarDsf"
+    position="absolute"
+    width="286.5px"
+    height="fit-content"
+    top="0px"
+    left="386.5px"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    gap="30px"
+    padding="25px 0px 40px 0px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />

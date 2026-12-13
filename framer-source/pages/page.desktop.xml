@@ -1,0 +1,323 @@
+<Desktop
+    nodeId="OPw2jtEce"
+    position="absolute"
+    width="1200px"
+    height="fit-content"
+    top="0px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="white"
+    overflow="clip"
+    layout="stack"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<NavBar
+    nodeId="AF0dkHAxK"
+    position="absolute"
+    width="1fr"
+    height="99px"
+    centerX="50%"
+    centerY="25%"
+    <!-- the component id this instance uses -->
+    componentId="MndnMMbiq"
+    variant="T5aM4rDI5"
+ />
+<Desktop22
+    nodeId="KNOTet6Nd"
+    position="absolute"
+    width="100%"
+    height="fit-content"
+    top="0px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(255, 255, 255, 1)"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    stackDirection="horizontal"
+    stackDistribution="start"
+    stackAlignment="start"
+ />
+<Frame866
+    nodeId="b7AZUUUpG"
+    position="absolute"
+    width="1fr"
+    height="100vh"
+    left="0px"
+    centerY="50%"
+    borderRadius="0px"
+    zIndex="1"
+    overflow="visible"
+    layout="stack"
+    gap="36px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<Stack
+    nodeId="EK65UW7f8"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    left="0px"
+    centerY="22%"
+    overflow="clip"
+    layout="stack"
+    gap="36px"
+    stackDirection="vertical"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<Stack
+    nodeId="syplnhg2T"
+    position="absolute"
+    width="80%"
+    height="fit-content"
+    centerX="50%"
+    centerY="19800%"
+    overflow="visible"
+    layout="stack"
+    gap="0px 0px"
+    padding="36px 0px 0px 0px"
+    stackDirection="horizontal"
+    stackDistribution="space-evenly"
+    stackAlignment="center"
+    stackWrap="true"
+ />
+<Frame868
+    nodeId="D_zifl_OA"
+    position="absolute"
+    width="80%"
+    height="fit-content"
+    top="191.26171875px"
+    left="12.25px"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<Rectangle11
+    nodeId="qcDAAH0Z0"
+    position="absolute"
+    width="1fr"
+    height="1px"
+    top="0px"
+    left="0px"
+    aspectRatio="1.081"
+    borderRadius="0px"
+ />
+<Ellipse71
+    nodeId="r3UYEjCDQ"
+    position="absolute"
+    width="93.35px"
+    height="93.35px"
+    bottom="10px"
+    left="111.5px"
+    aspectRatio="1"
+    borderRadius="74.41%"
+ />
+<Ellipse73
+    nodeId="FL_ZoZF4r"
+    position="absolute"
+    width="93.35px"
+    height="93.35px"
+    left="14.5px"
+    centerY="51%"
+    aspectRatio="1"
+    borderRadius="74.41%"
+ />
+<Ellipse72
+    nodeId="Hxy1pZ07d"
+    position="absolute"
+    width="93.35px"
+    height="93.35px"
+    top="6px"
+    left="98.5px"
+    aspectRatio="1"
+    borderRadius="74.41%"
+ />
+<Frame867
+    nodeId="P735xvgPN"
+    position="absolute"
+    width="80%"
+    height="46px"
+    bottom="225.5px"
+    left="-44px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(217, 217, 217, 1)"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    gap="9.281925201416016px"
+    padding="12.994694709777832px 31.558544158935547px 12.994694709777832px 31.558544158935547px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<Frame845
+    nodeId="lGHQdeQVy"
+    position="absolute"
+    width="1fr"
+    height="177.5px"
+    bottom="-0.5px"
+    left="0px"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="start"
+ />
+<Frame841
+    nodeId="hj3uXBYgG"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    top="-0.25px"
+    centerX="49%"
+    borderRadius="0px"
+    overflow="hidden"
+    layout="stack"
+    padding="7.425539970397949px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<Frame855
+    nodeId="a4OMVnpXU"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    bottom="-0.25px"
+    centerX="49%"
+    borderRadius="0px"
+    overflow="hidden"
+    layout="stack"
+    padding="7.42554px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<ViewMyResume
+    nodeId="iAw337T0b"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="13.25390625px"
+    left="40.59375px"
+>
+</ViewMyResume>
+<Faq
+    nodeId="gZHbTwPlv"
+    position="absolute"
+    width="85%"
+    height="fit-content"
+    centerX="45%"
+    centerY="49%"
+    font="GF;Poppins-regular"
+>
+</Faq>
+<Frame855
+    nodeId="upuoyfpCV"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    bottom="-0.25px"
+    centerX="49%"
+    borderRadius="0px"
+    overflow="hidden"
+    layout="stack"
+    padding="7.42554px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<ReasonsWhyYouShouldHireMe
+    nodeId="CyPBdcYPd"
+    position="absolute"
+    width="262px"
+    height="fit-content"
+    top="11.92578125px"
+    left="14.8515625px"
+    font="GF;Poppins-regular"
+>
+</ReasonsWhyYouShouldHireMe>
+<Node
+    nodeId="iTwXjxgoC"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="7.42578125px"
+    left="311.1484375px"
+    font="GF;Poppins-300"
+>
+</Node>
+<Frame855
+    nodeId="gfH1keHi0"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    bottom="-0.25px"
+    centerX="49%"
+    borderRadius="0px"
+    overflow="hidden"
+    layout="stack"
+    padding="7.42554px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<ReasonsWhyYouShouldHireMe
+    nodeId="mapllqFBZ"
+    position="absolute"
+    width="262px"
+    height="fit-content"
+    top="11.92578125px"
+    left="14.8515625px"
+    font="GF;Poppins-regular"
+>
+</ReasonsWhyYouShouldHireMe>
+<Node
+    nodeId="bU7pS99p5"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="7.42578125px"
+    left="311.1484375px"
+    font="GF;Poppins-300"
+>
+</Node>
+<Stack
+    nodeId="h2YomLxEy"
+    position="absolute"
+    width="925px"
+    height="1653px"
+    centerX="61%"
+    centerY="50%"
+    <!-- the component id this instance uses -->
+    componentId="FS8lllaZx"
+ />
+<ReasonsWhyYouShouldHireMe
+    nodeId="qjnLyD0Xa"
+    position="absolute"
+    width="262px"
+    height="fit-content"
+    top="11.92578125px"
+    left="14.8515625px"
+    font="GF;Poppins-regular"
+>
+</ReasonsWhyYouShouldHireMe>
+<Node
+    nodeId="YWzrIKMBa"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="7.42578125px"
+    left="311.1484375px"
+    font="GF;Poppins-300"
+>
+</Node>

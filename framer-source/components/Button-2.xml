@@ -1,0 +1,185 @@
+<Button2 nodeId="TxTLQ3OiV" />
+<Default
+    nodeId="Mj5HzKDy0"
+    position="absolute"
+    width="fit-content"
+    height="40px"
+    top="0px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Deselected"
+    borderRadius="0px"
+    borderWidth="0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Text"
+    overflow="visible"
+    layout="stack"
+    padding="12px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<Conic
+    nodeId="ZOaqllsYP"
+    position="absolute"
+    top="0px"
+    right="0px"
+    bottom="0px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="#4cf"
+    borderRadius="0px"
+    overflow="visible"
+ />
+<Rounding
+    nodeId="weM2SE90F"
+    position="absolute"
+    width="2px"
+    height="2px"
+    top="0px"
+    centerX="50%"
+    aspectRatio="1"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgb(255, 255, 255)"
+    borderRadius="1px"
+    overflow="visible"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Default
+    nodeId="eT8e_JSSS"
+    position="absolute"
+    width="fit-content"
+    height="40px"
+    top="140px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Selected"
+    borderRadius="0px"
+    borderWidth="0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Text"
+    overflow="visible"
+    layout="stack"
+    padding="12px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<Submit
+    nodeId="KPDfXAC_A"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="16px"
+    left="24px"
+    <!-- project text style path, always starts with / -->
+    inlineTextStyle="/Text Styles/Heading 4"
+>
+</Submit>
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Loading
+    nodeId="TKruz3wnM"
+    position="absolute"
+    width="fit-content"
+    height="40px"
+    top="0px"
+    left="340px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Deselected"
+    borderRadius="0px"
+    borderWidth="0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Text"
+    overflow="visible"
+    layout="stack"
+    gap="6px"
+    padding="12px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Default
+    nodeId="QvTEYURxD"
+    position="absolute"
+    width="fit-content"
+    height="40px"
+    top="280px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Deselected"
+    borderRadius="0px"
+    borderWidth="0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Text"
+    overflow="visible"
+    layout="stack"
+    padding="12px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Disabled
+    nodeId="DPz0Fq5Bl"
+    opacity="0.5"
+    position="absolute"
+    width="fit-content"
+    height="40px"
+    top="0px"
+    left="680px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Deselected"
+    borderRadius="0px"
+    borderWidth="0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Text"
+    overflow="visible"
+    layout="stack"
+    padding="12px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Success
+    nodeId="PaWGKJ6jG"
+    position="absolute"
+    width="fit-content"
+    height="40px"
+    top="0px"
+    left="1020px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Deselected"
+    borderRadius="0px"
+    borderWidth="0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Text"
+    overflow="visible"
+    layout="stack"
+    padding="12px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Error
+    nodeId="bNAhRGoXq"
+    position="absolute"
+    width="fit-content"
+    height="40px"
+    top="0px"
+    left="1360px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(255, 34, 68, 0.15)"
+    borderRadius="0px"
+    borderWidth="0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Text"
+    overflow="visible"
+    layout="stack"
+    padding="12px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />

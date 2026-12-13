@@ -1,0 +1,19 @@
+<Variant6
+    nodeId="lilYPBW87"
+    position="absolute"
+    width="126.5px"
+    height="64px"
+    top="0px"
+    left="1133px"
+    link="https://doddtu-studentportfolio.framer.website/"
+    linkOpenInNewTab="true"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(252, 254, 255, 0)"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    padding="21px 16px 21px 16px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />

@@ -1,0 +1,167 @@
+<NavBar nodeId="MndnMMbiq" />
+<Variant1
+    nodeId="T5aM4rDI5"
+    position="absolute"
+    width="1200px"
+    height="83px"
+    top="0px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    borderRadius="0px"
+    borderWidth="0px 0px 0.5px 0px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    overflow="visible"
+    gap="211px"
+ />
+<Frame839
+    nodeId="pjCq0UNON"
+    position="absolute"
+    width="fit-content"
+    height="51px"
+    left="29px"
+    centerY="49%"
+    borderRadius="0px"
+    borderWidth="0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    overflow="visible"
+    layout="stack"
+    gap="10px"
+    padding="0px 24px 0px 24px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<Frame837
+    nodeId="Xd9Oo3kpE"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    centerX="50%"
+    centerY="49%"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    stackDirection="horizontal"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<BhavikaRathore
+    nodeId="xy8UYuUIx"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="0px"
+    left="0px"
+    <!-- project text style path, always starts with / -->
+    inlineTextStyle="/Text Styles/Heading 1"
+>
+</BhavikaRathore>
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Variant2
+    nodeId="LTFfMvxgF"
+    position="absolute"
+    width="770px"
+    height="83px"
+    top="0px"
+    left="1300px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    borderRadius="0px"
+    borderWidth="0px 0px 0.5px 0px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    overflow="visible"
+    gap="211px"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Variant3
+    nodeId="uHx0gVuPq"
+    position="absolute"
+    width="400px"
+    height="83px"
+    top="0px"
+    left="2170px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    borderRadius="0px"
+    borderWidth="0px 0px 0.5px 0px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    overflow="visible"
+    gap="211px"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Variant4
+    nodeId="KKZgHOG7o"
+    position="absolute"
+    width="1200px"
+    height="83px"
+    top="0px"
+    left="2670px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    borderRadius="0px"
+    borderWidth="0px 0px 0.5px 0px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    overflow="visible"
+    gap="211px"
+ />
+<ContactButton
+    nodeId="jiXyeBW8z"
+    position="absolute"
+    width="202px"
+    height="51px"
+    right="29px"
+    centerY="49%"
+    <!-- the component id this instance uses -->
+    componentId="s3H9BKVlK"
+    variant="XhJu_mjz2"
+ />
+<PageNav
+    nodeId="ZpwbaVXKS"
+    position="absolute"
+    width="122px"
+    height="fit-content"
+    centerX="0%"
+    centerY="0%"
+    <!-- the component id this instance uses -->
+    componentId="ttjSh5ix2"
+    variant="c52Yd6E0I"
+ />
+<PageNav
+    nodeId="HEl864Ibg"
+    position="absolute"
+    width="122px"
+    height="fit-content"
+    centerX="0%"
+    centerY="0%"
+    <!-- the component id this instance uses -->
+    componentId="ttjSh5ix2"
+    variant="IaKX6dYxx"
+ />
+<PageNav
+    nodeId="lhpvyINab"
+    position="absolute"
+    width="122px"
+    height="fit-content"
+    centerX="0%"
+    centerY="0%"
+    <!-- the component id this instance uses -->
+    componentId="ttjSh5ix2"
+    variant="DcjnaJ9Uu"
+ />
+<PageNav
+    nodeId="JPrA5qJtC"
+    position="absolute"
+    width="122px"
+    height="fit-content"
+    centerX="0%"
+    centerY="0%"
+    <!-- the component id this instance uses -->
+    componentId="ttjSh5ix2"
+    variant="cwn8UOFn1"
+ />

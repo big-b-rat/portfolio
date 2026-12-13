@@ -1,0 +1,67 @@
+<Behance nodeId="gZ408gq7V" />
+<Variant1
+    nodeId="DlMEpaB9V"
+    position="absolute"
+    width="113.5px"
+    height="fit-content"
+    top="0px"
+    left="0px"
+    link="https://www.behance.net/bhavikarathore"
+    linkOpenInNewTab="true"
+    borderRadius="0px"
+    borderWidth="0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    overflow="visible"
+    layout="stack"
+    gap="4px"
+    padding="12px 16px 12px 16px"
+    stackDirection="horizontal"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<ArrowUpRight
+    nodeId="LC9X_cheC"
+    position="absolute"
+    width="17.02526002971767px"
+    height="28px"
+    bottom="-1px"
+    left="73.42310549777118px"
+    fICyAUQY1="rgb(20, 39, 77)"
+    lKf_CQTz5="1.5"
+    BKVe8Pgvw="1"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Variant1
+    nodeId="OMgGFhunQ"
+    position="absolute"
+    width="113.5px"
+    height="fit-content"
+    top="142.5px"
+    left="0px"
+    link="https://www.behance.net/bhavikarathore"
+    linkOpenInNewTab="true"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Selected"
+    borderRadius="0px"
+    borderWidth="0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    overflow="visible"
+    layout="stack"
+    gap="4px"
+    padding="12px 16px 12px 16px"
+    stackDirection="horizontal"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<L
+    nodeId="UtHuos7H6"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="10px"
+    left="16px"
+    font="CUSTOMV2;Nohemi Regular"
+>
+</L>

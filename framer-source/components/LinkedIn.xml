@@ -1,0 +1,67 @@
+<LinkedIn nodeId="np0rYdDLQ" />
+<Variant1
+    nodeId="nYXZJye0o"
+    position="absolute"
+    width="113.5px"
+    height="fit-content"
+    top="0px"
+    left="0px"
+    link="https://www.linkedin.com/in/bhavika-rathore-bh4v1k4/"
+    linkOpenInNewTab="true"
+    borderRadius="0px"
+    borderWidth="0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    overflow="visible"
+    layout="stack"
+    gap="4px"
+    padding="12px 16px 12px 16px"
+    stackDirection="horizontal"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<ArrowUpRight
+    nodeId="BkIDEvutV"
+    position="absolute"
+    width="17.025260029717685px"
+    height="28px"
+    bottom="-1px"
+    left="81.25px"
+    fICyAUQY1="rgb(20, 39, 77)"
+    lKf_CQTz5="1.5"
+    BKVe8Pgvw="1"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Variant1
+    nodeId="LowfH0QNC"
+    position="absolute"
+    width="113.5px"
+    height="fit-content"
+    top="142.5px"
+    left="0px"
+    link="https://www.linkedin.com/in/bhavika-rathore-bh4v1k4/"
+    linkOpenInNewTab="true"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Selected"
+    borderRadius="0px"
+    borderWidth="0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    overflow="visible"
+    layout="stack"
+    gap="4px"
+    padding="12px 16px 12px 16px"
+    stackDirection="horizontal"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<L
+    nodeId="JabHc2ddt"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="10px"
+    left="15.99951171875px"
+    font="CUSTOMV2;Nohemi Regular"
+>
+</L>

@@ -1,0 +1,21 @@
+<Loading
+    nodeId="TKruz3wnM"
+    position="absolute"
+    width="fit-content"
+    height="40px"
+    top="0px"
+    left="340px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Deselected"
+    borderRadius="0px"
+    borderWidth="0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Text"
+    overflow="visible"
+    layout="stack"
+    gap="6px"
+    padding="12px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />

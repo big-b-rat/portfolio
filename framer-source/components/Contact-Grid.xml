@@ -1,0 +1,3158 @@
+<ContactGrid nodeId="uuAoNN3OV" />
+<Variant1
+    nodeId="SqC1upCkv"
+    position="absolute"
+    width="1365px"
+    height="fit-content"
+    top="0px"
+    left="2304px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    borderRadius="0px"
+    overflow="hidden"
+    layout="stack"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="start"
+ />
+<Board
+    nodeId="DS7tq4diA"
+    position="absolute"
+    width="100%"
+    height="476.6930847167969px"
+    top="0px"
+    left="0px"
+    borderRadius="0px"
+    borderWidth="0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    overflow="hidden"
+    gap="10px"
+    padding="36px 29px 36px 29px"
+ />
+<GridLines
+    nodeId="KilTUoFWD"
+    position="absolute"
+    width="101%"
+    top="0px"
+    bottom="-31.5px"
+    left="0px"
+    borderRadius="0px"
+    overflow="visible"
+ />
+<V
+    nodeId="wgaKAgYiY"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="0%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="LpFaoRjOZ"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="2%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="rIKl9jrFg"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="5%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="S6NCFKfeq"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="7%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="x_3miB0E4"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="9%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="G_RxVOjec"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="12%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="SYdufpZcS"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="14%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="tbFgRj11F"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="16%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="L8O9TSNRq"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="19%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="JqVrhRCv1"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="21%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="L85oUF6UY"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="24%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="fMf75O_ib"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="26%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="SrHgJBxXn"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="28%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="uRtgJW_8_"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="31%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="TniHVgtW9"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="33%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="BdhypyDvf"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="35%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="DTZMtIsOJ"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="38%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="myvkRGFoQ"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="40%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="B75PpypXN"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="42%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="sOMJSJD_l"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="45%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="RiY9Ui0jB"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="47%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="n45OHtIIG"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="50%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="Np9Kp7uZ_"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="52%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="vtQjhUQfk"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="54%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="WhECitO8k"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="57%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="ldTt6jPSj"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="59%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="AspNlly2R"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="61%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="JoBA8liee"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="64%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="C8Wiev5uG"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="66%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="UpxE1Xhjd"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="68%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="efFyITSoU"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="71%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="aLY4fggAk"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="73%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="pRgWGdn2u"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="76%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="RekIY7Ust"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="78%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="GZkJOiUgs"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="80%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="y3LzqEEbz"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="83%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="eEPvtas2c"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="85%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="f6yG6uAGc"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="87%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="vWd7Enddv"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="90%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="Ch1b1S0VQ"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="92%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="mJziWgoDB"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="94%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="jjwn_tivL"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="97%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="sOKFpgZeS"
+    position="absolute"
+    width="1.22px"
+    height="100%"
+    top="0px"
+    centerX="99%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<H
+    nodeId="UlYd0sHhP"
+    position="absolute"
+    width="100%"
+    height="1px"
+    left="0px"
+    centerY="7%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+    gap="10px"
+ />
+<H
+    nodeId="yKZQE7v49"
+    position="absolute"
+    width="100%"
+    height="1px"
+    left="0px"
+    centerY="13%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+    gap="10px"
+ />
+<H
+    nodeId="AE0BM8Pgo"
+    position="absolute"
+    width="100%"
+    height="1px"
+    left="0px"
+    centerY="20%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+    gap="10px"
+ />
+<H
+    nodeId="RFrlEFtj_"
+    position="absolute"
+    width="100%"
+    height="1px"
+    left="0px"
+    centerY="27%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+    gap="10px"
+ />
+<H
+    nodeId="UBYBfo0oa"
+    position="absolute"
+    width="100%"
+    height="1px"
+    left="0px"
+    centerY="34%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+    gap="10px"
+ />
+<H
+    nodeId="q4CBGD93q"
+    position="absolute"
+    width="100%"
+    height="1px"
+    left="0px"
+    centerY="41%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+    gap="10px"
+ />
+<H
+    nodeId="ykAPQyhOV"
+    position="absolute"
+    width="100%"
+    height="1px"
+    left="0px"
+    centerY="48%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+    gap="10px"
+ />
+<H
+    nodeId="fpvd93St1"
+    position="absolute"
+    width="100%"
+    height="1px"
+    left="0px"
+    centerY="54%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+    gap="10px"
+ />
+<H
+    nodeId="MNcNRewox"
+    position="absolute"
+    width="100%"
+    height="1px"
+    left="0px"
+    centerY="61%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+    gap="10px"
+ />
+<H
+    nodeId="xDk8NwBhE"
+    position="absolute"
+    width="100%"
+    height="1px"
+    left="0px"
+    centerY="68%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+    gap="10px"
+ />
+<H
+    nodeId="mhEnaUQR0"
+    position="absolute"
+    width="100%"
+    height="1px"
+    left="0px"
+    centerY="75%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+    gap="10px"
+ />
+<H
+    nodeId="ojc7cexCK"
+    position="absolute"
+    width="100%"
+    height="1px"
+    left="0px"
+    centerY="81%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+    gap="10px"
+ />
+<H
+    nodeId="Mk5NT2Dws"
+    position="absolute"
+    width="100%"
+    height="1px"
+    left="0px"
+    centerY="88%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+    gap="10px"
+ />
+<H
+    nodeId="FnP6H0KwX"
+    position="absolute"
+    width="100%"
+    height="1px"
+    left="0px"
+    centerY="95%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+    gap="10px"
+ />
+<V
+    nodeId="uEPeIRNWc"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="IppTgE7wR"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="34.52px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="woZSXrgHN"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="69.04px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="T9O8RhPje"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="103.56px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="Byqark7Tj"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="138.08px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="CzoShQfgG"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="172.59px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="fPaiyIopy"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="207.11px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="rUWSwY2FV"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="241.63px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="uxUDhORVB"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="276.15px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="MAfyom_FH"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="310.67px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="j55y7rRxw"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="345.19px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="dvfEdHJ61"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="379.71px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="q5MHn8f64"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="414.23px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="A6LlXV6jL"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="448.75px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="DuN6VQ6dv"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="483.27px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="D0qIyoCyL"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="517.78px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="JOMyXCsZe"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="552.3px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="nTEaqIKui"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="586.82px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="JV1j8Z8lD"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="621.34px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="BQtYIW0Co"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="655.86px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="If0HFeyZU"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="690.38px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="FU6RR8sLu"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="724.9px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="B2lQVKTtP"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="759.42px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="lpHDXQmow"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="793.94px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="qgwQKBK6g"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="828.45px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="xc5UHlkSL"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="862.97px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="hpBrI3zVD"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="897.49px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="OMcwWAZc7"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="932.01px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="R20yrOgjw"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="966.53px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="Q3dsSGgwj"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="1001.05px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="GLo8wwQP3"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="1035.57px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="Uy9LOPHJD"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="1070.09px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="sUz3Mch7g"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="1104.61px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="NlRLc4do1"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="1139.13px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="DAspy4hZA"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="1173.64px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="rZUCHIyaB"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="1208.16px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="BGbAlrnMt"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="1242.68px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="mNHMfGzDV"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="1277.2px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="vSMlxg5jx"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="1311.72px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="dghtCq0hD"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="1346.24px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="k0G8eKu4G"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="1380.76px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="zpcs1A0BH"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="1415.28px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="iMxwHu9qk"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="0px"
+    left="1449.8px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<H
+    nodeId="q2BvGT1Qv"
+    position="absolute"
+    width="1461.98px"
+    height="1.22px"
+    top="34.52px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<H
+    nodeId="iUZnunk7M"
+    position="absolute"
+    width="1461.98px"
+    height="1.22px"
+    top="69.04px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<H
+    nodeId="BTnkNguRx"
+    position="absolute"
+    width="1461.98px"
+    height="1.22px"
+    top="103.56px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<H
+    nodeId="K_0hIfkBP"
+    position="absolute"
+    width="1461.98px"
+    height="1.22px"
+    top="138.08px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<H
+    nodeId="rkF50BzDi"
+    position="absolute"
+    width="1461.98px"
+    height="1.22px"
+    top="172.59px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<H
+    nodeId="os4dOt31R"
+    position="absolute"
+    width="1461.98px"
+    height="1.22px"
+    top="207.11px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<H
+    nodeId="claiGWn4y"
+    position="absolute"
+    width="1461.98px"
+    height="1.22px"
+    top="241.63px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<H
+    nodeId="w3iBmICnb"
+    position="absolute"
+    width="1461.98px"
+    height="1.22px"
+    top="276.15px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<H
+    nodeId="jZSiRgPQu"
+    position="absolute"
+    width="1461.98px"
+    height="1.22px"
+    top="310.67px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<H
+    nodeId="YfL0gtWqu"
+    position="absolute"
+    width="1461.98px"
+    height="1.22px"
+    top="345.19px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<H
+    nodeId="MlGs7xiM1"
+    position="absolute"
+    width="1461.98px"
+    height="1.22px"
+    top="379.71px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<H
+    nodeId="hwbv8ngdC"
+    position="absolute"
+    width="1461.98px"
+    height="1.22px"
+    top="414.23px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<H
+    nodeId="OfI00Dqz8"
+    position="absolute"
+    width="1461.98px"
+    height="1.22px"
+    top="448.75px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<H
+    nodeId="X_r_MHuWw"
+    position="absolute"
+    width="1461.98px"
+    height="1.22px"
+    top="483.27px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="ttsoMGk60"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-61px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="jx4nnqTc3"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-61px"
+    left="35px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="RMwB22GvQ"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-61px"
+    left="69px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="Z1Si34PhH"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-61px"
+    left="104px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="L9Qty5Q2d"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-61px"
+    left="138px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="PHEX2W1Kl"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-61px"
+    left="173px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="T6cBVAQee"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-61px"
+    left="207px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="SLya1nHMx"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-61px"
+    left="242px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="xEJExn8J0"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-61px"
+    left="276px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="lPr7Ivlg6"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-61px"
+    left="311px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="gJfZGOOvd"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-25px"
+    centerX="48%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="p0Gd7piOH"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-25px"
+    centerX="53%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="dl9GtYWCy"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-25px"
+    right="297px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="otYplzbGc"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-25px"
+    right="262px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="YnsILFkPT"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-25px"
+    right="228px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="WqG90nHgU"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-25px"
+    right="193px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="LSPVQdiF1"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-25px"
+    right="158px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="QT4hwTaro"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-25px"
+    right="124px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="rKazjcbZq"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-25px"
+    right="89px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="ZxUKtcOTZ"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-25px"
+    right="55px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="Ua6C7S3YB"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-25px"
+    right="20px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="EaZosdrNP"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-25px"
+    right="-14px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="IWexxr8Ig"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-25px"
+    right="-49px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="xLBXNtiad"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-25px"
+    right="-83px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="XvAeTCp5v"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-25px"
+    right="-118px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="y8MheALbs"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-25px"
+    right="-152px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="TIl8AAYSg"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-25px"
+    right="-187px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="QNEO5IcHy"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-25px"
+    right="-221px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="o6YDgIvlc"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-25px"
+    right="-256px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="EWJaomXiI"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-25px"
+    right="-290px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="HFkQW1k6M"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-25px"
+    right="-325px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="TpmM4Pc_Y"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-25px"
+    right="-359px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="B8PpJqdsp"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-25px"
+    right="-394px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="u1GC7BXLv"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-25px"
+    right="-428px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="FIBD1DUiF"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-25px"
+    right="-463px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="i2HVdu_UM"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-25px"
+    right="-497px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="cQwdcSI39"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-25px"
+    right="-532px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="vKvIQe2MX"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-25px"
+    right="-566px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="zj3ZSoTWn"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-25px"
+    right="-601px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="Cqds9pjQC"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-25px"
+    right="-635px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="Z90UXpGz0"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-25px"
+    right="-670px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="T3vGIdUjL"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-25px"
+    right="-705px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<V
+    nodeId="P0F3o9s7Q"
+    position="absolute"
+    width="1.22px"
+    height="507.63px"
+    top="-25px"
+    right="-739px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<H
+    nodeId="kDs5yAcNv"
+    position="absolute"
+    height="1.22px"
+    top="10px"
+    right="-750px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<H
+    nodeId="sI0qb5uVi"
+    position="absolute"
+    height="1.22px"
+    top="44px"
+    right="-750px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<H
+    nodeId="F2Pz1v3Aj"
+    position="absolute"
+    height="1.22px"
+    top="79px"
+    right="-750px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<H
+    nodeId="eC5LCuW5i"
+    position="absolute"
+    height="1.22px"
+    top="113px"
+    right="-750px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<H
+    nodeId="h9NIDUY6B"
+    position="absolute"
+    height="1.22px"
+    top="148px"
+    right="-750px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<H
+    nodeId="vwiDONgAi"
+    position="absolute"
+    height="1.22px"
+    top="182px"
+    right="-750px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<H
+    nodeId="SZQmiK_B7"
+    position="absolute"
+    height="1.22px"
+    top="216.5px"
+    right="-750px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<H
+    nodeId="VZpdvxgxb"
+    position="absolute"
+    height="1.22px"
+    right="-750px"
+    left="0px"
+    centerY="49%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<H
+    nodeId="cA_bZksP8"
+    position="absolute"
+    height="1.22px"
+    right="-750px"
+    bottom="222px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<H
+    nodeId="KID3i7BsR"
+    position="absolute"
+    height="1.22px"
+    right="-750px"
+    bottom="188px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<H
+    nodeId="t4WnbO2nf"
+    position="absolute"
+    height="1.22px"
+    right="-750px"
+    bottom="153px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<H
+    nodeId="RLydsHxDZ"
+    position="absolute"
+    height="1.22px"
+    right="-750px"
+    bottom="119px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<H
+    nodeId="aihDYz3Fs"
+    position="absolute"
+    height="1.22px"
+    right="-750px"
+    bottom="84px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<H
+    nodeId="ZV7aCiTDZ"
+    position="absolute"
+    height="1.22px"
+    right="-750px"
+    bottom="50px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(240, 217, 212, 1)"
+    borderRadius="0px"
+ />
+<Frame892
+    nodeId="XZ4FghAat"
+    position="absolute"
+    width="100%"
+    height="fit-content"
+    centerX="50%"
+    centerY="48%"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    gap="30px"
+    padding="38px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<Frame846
+    nodeId="IF3DxWRL1"
+    position="absolute"
+    width="122px"
+    height="fit-content"
+    top="0px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    borderRadius="0px"
+    borderWidth="0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    overflow="visible"
+    layout="stack"
+    gap="48px"
+    padding="9px 20px 9px 20px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<Frame891
+    nodeId="i2GYWoxEb"
+    position="absolute"
+    width="100%"
+    height="fit-content"
+    top="61px"
+    left="0px"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    gap="50px"
+    stackDirection="horizontal"
+    stackDistribution="space-between"
+    stackAlignment="center"
+ />
+<About
+    nodeId="f7M6vrlNl"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="12px"
+    left="31px"
+    <!-- project text style path, always starts with / -->
+    inlineTextStyle="/Text Styles/Heading 6"
+>
+</About>
+<CardFeedback
+    nodeId="sWXA77JvC"
+    position="absolute"
+    width="22%"
+    height="356px"
+    rotation="1"
+    top="11.166956407294492px"
+    left="278.3007491512667px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Card"
+    borderRadius="0px"
+    borderWidth="0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    overflow="visible"
+    layout="stack"
+    gap="13px"
+    padding="26px 20px 39px 20px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="start"
+ />
+<Top
+    nodeId="Sx6RpVF80"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    top="26.000477417035654px"
+    left="19.999664655821107px"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    gap="1px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<Form
+    nodeId="qb8ofMY_g"
+    position="absolute"
+    width="1fr"
+    height="163px"
+    top="0px"
+    left="0px"
+    overflow="hidden"
+    layout="stack"
+    gap="20px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="start"
+ />
+<H1
+    nodeId="t454tTlYr"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    top="0px"
+    left="0px"
+    font="CUSTOMV2;Nohemi Regular"
+>
+</H1>
+<Sub
+    nodeId="lo_AfC5nk"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    centerX="50%"
+    centerY="22%"
+    font="GF;IBM Plex Mono-regular"
+>
+</Sub>
+<ParallaxFloating
+    nodeId="rOzXGnBwT"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="away"
+    distance="6"
+    smoothing="14"
+ />
+<CardFeedback
+    nodeId="pe7k6YK50"
+    position="absolute"
+    width="22%"
+    height="356px"
+    rotation="-2"
+    top="11.166956407294492px"
+    left="278.3007491512667px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Card"
+    borderRadius="0px"
+    borderWidth="0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    overflow="visible"
+    layout="stack"
+    gap="13px"
+    padding="26px 20px 39px 20px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<Top
+    nodeId="oOlhDuHvx"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    top="26.000477417035654px"
+    left="19.999664655821107px"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    gap="1px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<H1
+    nodeId="QwIaYMngV"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    top="0px"
+    left="0px"
+    font="CUSTOMV2;Nohemi Regular"
+>
+</H1>
+<Sub
+    nodeId="ci7sDpm0K"
+    position="absolute"
+    width="1fr"
+    height="60px"
+    centerX="50%"
+    centerY="27%"
+    font="GF;IBM Plex Mono-regular"
+>
+</Sub>
+<Socials
+    nodeId="nFhWD4_TQ"
+    position="absolute"
+    width="113.5px"
+    height="fit-content"
+    top="36px"
+    left="29px"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    gap="20px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="start"
+ />
+<ParallaxFloating
+    nodeId="MLk58rx0J"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="toward"
+    distance="7"
+    smoothing="16"
+ />
+<CardFeedback
+    nodeId="Otgl66OSe"
+    position="absolute"
+    width="22%"
+    height="356px"
+    rotation="1.5"
+    top="39.84613124281168px"
+    left="567.16667432338px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Card"
+    borderRadius="0px"
+    borderWidth="0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    overflow="visible"
+    layout="stack"
+    gap="13px"
+    padding="25px 20px 39px 20px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<Top
+    nodeId="sJzFXzXXb"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    top="26.000476460971186px"
+    left="20.0004468751049px"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    gap="1px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<H1
+    nodeId="NHBueBpoC"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    top="0px"
+    left="0px"
+    font="CUSTOMV2;Nohemi Regular"
+>
+</H1>
+<Sub
+    nodeId="hog4S1GPh"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    top="64.00040227104728px"
+    left="20.000342672432453px"
+    font="GF;IBM Plex Mono-regular"
+>
+</Sub>
+<Sub
+    nodeId="yV9AGjeul"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    top="113.00004023540532px"
+    left="19.999673193855415px"
+    font="GF;IBM Plex Mono-regular"
+>
+</Sub>
+<ParallaxFloating
+    nodeId="ljcWuWHQD"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="away"
+    distance="7"
+    smoothing="16"
+ />
+<Frame
+    nodeId="PEk31KR7U"
+    position="absolute"
+    width="240px"
+    height="1fr"
+    bottom="18px"
+    centerX="50%"
+    overflow="visible"
+ />
+<Frame
+    nodeId="KMrmrFC_Q"
+    position="absolute"
+    width="90px"
+    height="91px"
+    centerX="61%"
+    centerY="34%"
+    overflow="visible"
+ />
+<Frame
+    nodeId="xqkxcDph3"
+    position="absolute"
+    width="99px"
+    height="100px"
+    centerX="48%"
+    centerY="53%"
+    borderWidth="0.94px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    overflow="visible"
+ />
+<CardFeedback
+    nodeId="qqwdMKPZk"
+    position="absolute"
+    width="22%"
+    height="356px"
+    rotation="-2"
+    left="940px"
+    centerY="50%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Card"
+    borderRadius="0px"
+    borderWidth="0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    overflow="visible"
+    layout="stack"
+    gap="10px"
+    padding="25px 20px 25px 20px"
+    stackDirection="vertical"
+    stackDistribution="end"
+    stackAlignment="center"
+ />
+<Top
+    nodeId="ONNaSZFFk"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    top="26.000477417033835px"
+    left="19.999664655821107px"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    gap="1px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<Stack
+    nodeId="pBYzKucj0"
+    position="absolute"
+    width="1fr"
+    height="86px"
+    top="61px"
+    centerX="50%"
+    overflow="visible"
+    layout="stack"
+    gap="10px"
+    stackDirection="vertical"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<H1
+    nodeId="eujQRNqKF"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    top="-1.8189894035458565e-12px"
+    left="0px"
+    minWidth="211px"
+    font="CUSTOMV2;Nohemi Regular"
+>
+</H1>
+<Frame
+    nodeId="IyrpQuIjf"
+    position="absolute"
+    width="104px"
+    height="33px"
+    bottom="11px"
+    centerX="50%"
+    overflow="visible"
+ />
+<Sub
+    nodeId="JjtWs2n9z"
+    position="absolute"
+    width="1fr"
+    height="35px"
+    centerX="50%"
+    centerY="31%"
+    font="GF;IBM Plex Mono-regular"
+>
+</Sub>
+<Form
+    nodeId="zei5fD5V6"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    top="0px"
+    left="0px"
+    overflow="hidden"
+    layout="stack"
+    gap="20px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="start"
+ />
+<Button2
+    nodeId="zJqwYlVnj"
+    position="absolute"
+    width="1fr"
+    height="44px"
+    top="0px"
+    left="0px"
+    <!-- the component id this instance uses -->
+    componentId="TxTLQ3OiV"
+    variant="Mj5HzKDy0"
+ />
+<Button2
+    nodeId="k8xYykT7a"
+    position="absolute"
+    width="1fr"
+    height="44px"
+    top="0px"
+    left="0px"
+    <!-- the component id this instance uses -->
+    componentId="TxTLQ3OiV"
+    variant="Mj5HzKDy0"
+ />
+<ParallaxFloating
+    nodeId="cxlzrGFUK"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="toward"
+    distance="6"
+    smoothing="14"
+ />
+<Stack
+    nodeId="Ptp7befHR"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    centerX="50%"
+    centerY="47%"
+    overflow="visible"
+    layout="stack"
+    gap="10px"
+    stackDirection="vertical"
+    stackDistribution="space-between"
+    stackAlignment="center"
+ />
+<CardFeedback
+    nodeId="rdsUIE0FA"
+    position="absolute"
+    width="262px"
+    height="356px"
+    rotation="1"
+    centerX="50%"
+    centerY="50%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(253, 254, 255, 1)"
+    borderRadius="0px"
+    borderWidth="0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    overflow="visible"
+    layout="stack"
+    gap="13px"
+    padding="26px 16px 39px 16px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="start"
+    gridFillWidth="false"
+ />
+<Top
+    nodeId="wqTa354Rv"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    top="26.000477417035654px"
+    left="19.999664655821107px"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    gap="1px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<H1
+    nodeId="IGgV7Gie4"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    top="0px"
+    left="0px"
+>
+</H1>
+<Sub
+    nodeId="nuIieYYvV"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    centerX="50%"
+    centerY="22%"
+    font="GF;IBM Plex Mono-regular"
+>
+</Sub>
+<ParallaxFloating
+    nodeId="lS973EbcL"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="away"
+    distance="6"
+    smoothing="14"
+ />
+<Form
+    nodeId="UZwizZKdr"
+    position="absolute"
+    width="1fr"
+    height="163px"
+    top="0px"
+    left="0px"
+    overflow="hidden"
+    layout="stack"
+    gap="20px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="start"
+ />
+<LinkedIn
+    nodeId="SNq9CxBA4"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    centerX="0%"
+    centerY="0%"
+    <!-- the component id this instance uses -->
+    componentId="np0rYdDLQ"
+ />
+<Button2
+    nodeId="rsgetTMq4"
+    position="absolute"
+    width="1fr"
+    height="44px"
+    top="0px"
+    left="0px"
+    <!-- the component id this instance uses -->
+    componentId="TxTLQ3OiV"
+    variant="Mj5HzKDy0"
+ />
+<CardFeedback
+    nodeId="r35m3hvxr"
+    position="absolute"
+    width="262px"
+    height="356px"
+    rotation="-2"
+    centerX="50%"
+    centerY="50%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(253, 254, 255, 1)"
+    borderRadius="0px"
+    borderWidth="0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    overflow="visible"
+    layout="stack"
+    gap="13px"
+    padding="26px 20px 39px 20px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+    gridFillWidth="false"
+ />
+<Top
+    nodeId="E6yRovfs1"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    top="26.000477417035654px"
+    left="19.999664655821107px"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    gap="1px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<H1
+    nodeId="NtsLl_XBm"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    top="0px"
+    left="0px"
+>
+</H1>
+<Sub
+    nodeId="u9Sn2_8rW"
+    position="absolute"
+    width="240px"
+    height="60px"
+    centerX="50%"
+    centerY="27%"
+    font="GF;IBM Plex Mono-regular"
+>
+</Sub>
+<ParallaxFloating
+    nodeId="H3n00ud7R"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="toward"
+    distance="7"
+    smoothing="16"
+ />
+<Socials
+    nodeId="in6c640aA"
+    position="absolute"
+    width="113.5px"
+    height="fit-content"
+    top="36px"
+    left="29px"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    gap="20px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="start"
+ />
+<LinkedIn
+    nodeId="D5Nxe1Za3"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    centerX="0%"
+    centerY="0%"
+    <!-- the component id this instance uses -->
+    componentId="np0rYdDLQ"
+ />
+<Stack
+    nodeId="QJTqdYTDx"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    centerX="101%"
+    centerY="47%"
+    overflow="visible"
+    layout="stack"
+    gap="10px"
+    stackDirection="horizontal"
+    stackDistribution="space-between"
+    stackAlignment="center"
+ />
+<CardFeedback
+    nodeId="kvkxi99q3"
+    position="absolute"
+    width="262px"
+    height="356px"
+    rotation="-1.5"
+    centerX="10%"
+    centerY="39%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    borderRadius="0px"
+    borderWidth="0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    overflow="visible"
+    layout="stack"
+    gap="13px"
+    padding="25px 20px 39px 20px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="start"
+    gridFillWidth="false"
+ />
+<Top
+    nodeId="ZO4ytfOfJ"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="26.000476460971186px"
+    left="20.0004468751049px"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    gap="1px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<H1
+    nodeId="uMXCIgAcC"
+    position="absolute"
+    width="93px"
+    height="fit-content"
+    top="0px"
+    left="0px"
+>
+</H1>
+<Sub
+    nodeId="C59ENGr8Y"
+    position="absolute"
+    width="240px"
+    height="fit-content"
+    top="64.00040227104728px"
+    left="20.000342672432453px"
+    font="GF;IBM Plex Mono-regular"
+>
+</Sub>
+<Sub
+    nodeId="k7Gf7MjyK"
+    position="absolute"
+    width="240px"
+    height="fit-content"
+    top="113.00004023540532px"
+    left="19.999673193855415px"
+    font="GF;IBM Plex Mono-regular"
+>
+</Sub>
+<ParallaxFloating
+    nodeId="OXr20dZ4u"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="away"
+    distance="7"
+    smoothing="16"
+ />
+<Frame
+    nodeId="qai53H8Kd"
+    position="absolute"
+    width="242px"
+    height="161px"
+    bottom="18px"
+    centerX="50%"
+    overflow="visible"
+ />
+<Frame
+    nodeId="UIehxkeFA"
+    position="absolute"
+    width="90.1px"
+    height="90.95px"
+    top="9.5px"
+    right="49px"
+    overflow="visible"
+ />
+<Frame
+    nodeId="b5MoSiknF"
+    position="absolute"
+    width="99px"
+    height="100.1px"
+    centerX="48%"
+    centerY="53%"
+    borderWidth="0.94px"
+    borderStyle="solid"
+    borderColor="/Colors/Text"
+    overflow="visible"
+ />
+<CardFeedback
+    nodeId="huVgmxbEu"
+    position="absolute"
+    width="262px"
+    height="356px"
+    rotation="2"
+    centerX="90%"
+    centerY="61%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(253, 254, 255, 1)"
+    borderRadius="0px"
+    borderWidth="0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    overflow="visible"
+    layout="stack"
+    gap="10px"
+    padding="25px 16px 25px 16px"
+    stackDirection="vertical"
+    stackDistribution="end"
+    stackAlignment="start"
+    gridFillWidth="false"
+ />
+<Top
+    nodeId="QkWjRkhAm"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="26.000477417033835px"
+    left="19.999664655821107px"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    gap="1px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<H1
+    nodeId="wjEK_yqp0"
+    position="absolute"
+    width="222px"
+    height="fit-content"
+    top="-1.8189894035458565e-12px"
+    left="0px"
+>
+</H1>
+<Frame890
+    nodeId="xdt8hSS8N"
+    position="absolute"
+    width="100%"
+    height="1fr"
+    top="61.99992831028976px"
+    left="20.000168263562955px"
+    borderRadius="0px"
+    overflow="visible"
+ />
+<Sub
+    nodeId="WZ4_HW2qs"
+    position="absolute"
+    width="231.32028198242188px"
+    height="82.55157470703125px"
+    top="-1.8189894035458565e-12px"
+    left="-1.8189894035458565e-12px"
+    font="GF;IBM Plex Mono-regular"
+>
+</Sub>
+<Behance
+    nodeId="UBbpjXUyh"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    centerX="0%"
+    centerY="0%"
+    <!-- the component id this instance uses -->
+    componentId="gZ408gq7V"
+ />
+<Behance
+    nodeId="MKUsGMmYC"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    centerX="0%"
+    centerY="0%"
+    <!-- the component id this instance uses -->
+    componentId="gZ408gq7V"
+ />
+<Email
+    nodeId="hJZ32AxUH"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    centerX="0%"
+    centerY="0%"
+    <!-- the component id this instance uses -->
+    componentId="PmBYHV1Pj"
+ />
+<Email
+    nodeId="LnAdNpFii"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    centerX="0%"
+    centerY="0%"
+    <!-- the component id this instance uses -->
+    componentId="PmBYHV1Pj"
+ />
+<Form
+    nodeId="ZT0Qgy85k"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    top="0px"
+    left="0px"
+    overflow="hidden"
+    layout="stack"
+    gap="20px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="start"
+ />
+<Button2
+    nodeId="ZDKlT5spm"
+    position="absolute"
+    width="1fr"
+    height="44px"
+    top="0px"
+    left="0px"
+    <!-- the component id this instance uses -->
+    componentId="TxTLQ3OiV"
+    variant="Mj5HzKDy0"
+ />
+<ParallaxFloating
+    nodeId="Dg01nnZNl"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="toward"
+    distance="6"
+    smoothing="14"
+ />
+<BottomBar
+    nodeId="A6TVVk2BC"
+    position="absolute"
+    width="100%"
+    height="fit-content"
+    top="476.693359375px"
+    left="0px"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    gap="24px"
+    padding="20px 29px 20px 29px"
+    stackDirection="horizontal"
+    stackDistribution="space-between"
+    stackAlignment="center"
+ />
+<Right
+    nodeId="KYHXXp8z1"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="46.5px"
+    left="772.99951171875px"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    gap="22px"
+    stackDirection="horizontal"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<SocialLinks
+    nodeId="U5jz8ghoX"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="0px"
+    left="0px"
+    overflow="clip"
+    layout="stack"
+    gap="10px"
+    stackDirection="horizontal"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<Copy
+    nodeId="TEJC1nmav"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="0px"
+    left="0px"
+    font="GF;IBM Plex Mono-regular"
+>
+</Copy>
+<LinkedIn
+    nodeId="zQlrAjrC9"
+    position="absolute"
+    height="fit-content"
+    top="0px"
+    right="0px"
+    left="0px"
+    link="https://www.linkedin.com/in/bhavika-rathore-bh4v1k4/"
+    linkOpenInNewTab="true"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    borderRadius="0px"
+    overflow="clip"
+    layout="stack"
+    gap="6px"
+    padding="10px 16px 10px 16px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<Linkedin
+    nodeId="z5Q_rDwy2"
+    position="absolute"
+    width="fit-content"
+    height="14px"
+    right="-100px"
+    bottom="-100px"
+    JW2ySfJQW="rgb(22, 38, 89)"
+ />
+<Behance
+    nodeId="azCty0ZN6"
+    position="absolute"
+    height="fit-content"
+    top="0px"
+    right="0px"
+    left="0px"
+    link="https://www.behance.net/bhavikarathore"
+    linkOpenInNewTab="true"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    borderRadius="0px"
+    overflow="clip"
+    layout="stack"
+    gap="6px"
+    padding="10px 16px 10px 16px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<Behance
+    nodeId="td0uaWtYD"
+    position="absolute"
+    width="fit-content"
+    height="14px"
+    right="-100px"
+    bottom="-100px"
+    JW2ySfJQW="rgb(22, 38, 89)"
+ />
+<Mail
+    nodeId="QR3KCN1wS"
+    position="absolute"
+    width="37px"
+    height="1fr"
+    top="0px"
+    left="0px"
+    link="mailto:bhavika.rathore175@gmail.com"
+    linkOpenInNewTab="true"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    borderRadius="0px"
+    overflow="clip"
+    layout="stack"
+    gap="6px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<Mail
+    nodeId="QaUYPUCRh"
+    position="absolute"
+    width="20px"
+    height="20px"
+    centerX="50%"
+    centerY="48%"
+    fICyAUQY1="rgb(22, 38, 89)"
+    lKf_CQTz5="1.5"
+    BKVe8Pgvw="1"
+ />
+<Resume
+    nodeId="Yb0uwvf9Q"
+    position="absolute"
+    width="83px"
+    height="1fr"
+    right="1px"
+    centerY="50%"
+    link="https://drive.google.com/file/d/1sJP7hzCwSzRk9RaClSENRd0o0TWRFrei/view?usp=drive_link"
+    linkOpenInNewTab="true"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    borderRadius="0px"
+    overflow="clip"
+    layout="stack"
+    gap="6px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<FileText
+    nodeId="TPjJs83DB"
+    position="absolute"
+    width="20px"
+    height="20px"
+    left="13px"
+    centerY="48%"
+    fICyAUQY1="rgb(22, 38, 89)"
+    lKf_CQTz5="1.5"
+    BKVe8Pgvw="1"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Mobile
+    nodeId="Yz0SOeb8d"
+    position="absolute"
+    width="615px"
+    height="fit-content"
+    top="0px"
+    left="3769px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    borderRadius="0px"
+    overflow="hidden"
+    layout="stack"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="start"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Tab
+    nodeId="l8PnMAv0q"
+    position="absolute"
+    width="774px"
+    height="fit-content"
+    top="664px"
+    left="2895px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    borderRadius="0px"
+    overflow="hidden"
+    layout="stack"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="start"
+ />
+<Resume
+    nodeId="jfowzE7a8"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-100px"
+    left="-100px"
+    font="GF;IBM Plex Sans-regular"
+>
+</Resume>
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Variant4
+    nodeId="lT2m_bvIW"
+    position="absolute"
+    width="360px"
+    height="fit-content"
+    top="0px"
+    left="4484px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    borderRadius="0px"
+    overflow="hidden"
+    layout="stack"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="start"
+ />
+<FollowEyes
+    nodeId="zqjXP6kwj"
+    position="absolute"
+    width="65px"
+    height="30px"
+    bottom="-10px"
+    centerX="50%"
+    <!-- the component id this instance uses -->
+    componentId="tlvNWEi"
+    eyeCount="two"
+    eyeColor="rgb(255, 255, 255)"
+    pupilColor="rgb(0, 0, 0)"
+    eyeSize="29"
+    pupilSize="10"
+    eyeSpacing="7"
+    trackingSpeed="230"
+    trackingRange="90"
+    enableBlinking="true"
+    blinkInterval="3000"
+ />
+<FollowEyes
+    nodeId="yhO8qFmCY"
+    position="absolute"
+    width="65px"
+    height="30px"
+    bottom="-10px"
+    centerX="50%"
+    <!-- the component id this instance uses -->
+    componentId="tlvNWEi"
+    eyeCount="two"
+    eyeColor="rgb(255, 255, 255)"
+    pupilColor="rgb(0, 0, 0)"
+    eyeSize="29"
+    pupilSize="10"
+    eyeSpacing="7"
+    trackingSpeed="230"
+    trackingRange="90"
+    enableBlinking="true"
+    blinkInterval="3000"
+ />

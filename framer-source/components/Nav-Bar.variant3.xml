@@ -1,0 +1,16 @@
+<Variant3
+    nodeId="uHx0gVuPq"
+    position="absolute"
+    width="400px"
+    height="83px"
+    top="0px"
+    left="2170px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    borderRadius="0px"
+    borderWidth="0px 0px 0.5px 0px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    overflow="visible"
+    gap="211px"
+ />

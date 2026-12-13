@@ -1,0 +1,15 @@
+<Variant1
+    nodeId="RyXt4ur0d"
+    position="absolute"
+    width="21px"
+    height="21px"
+    top="46px"
+    left="1px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Deselected"
+    borderRadius="0px"
+    borderWidth="0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Selected"
+    overflow="visible"
+ />

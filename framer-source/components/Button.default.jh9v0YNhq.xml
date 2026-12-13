@@ -1,0 +1,16 @@
+<Default
+    nodeId="jh9v0YNhq"
+    position="absolute"
+    width="240px"
+    height="40px"
+    top="280px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgb(51, 51, 51)"
+    borderRadius="10px"
+    overflow="visible"
+    layout="stack"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />

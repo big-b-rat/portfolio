@@ -1,0 +1,52 @@
+.grain {
+    position: fixed;
+    inset: 0;
+    z-index: 40;
+    overflow: clip;
+    pointer-events: none;
+    mix-blend-mode: color-burn;
+    filter: invert(1);
+}
+.grain__inner {
+    position: absolute;
+    inset: 0;
+    opacity: 0.07;
+    filter: contrast(2) invert(0);
+}
+.grain__texture {
+    --grain-tile: 62px; /* 96px texture x 0.65 */
+    --grain-strip: 624px; /* 10 frames */
+    position: absolute;
+    inset: 0;
+    background-image: url("/assets/grain.webp");
+    background-repeat: repeat;
+    background-size: var(--grain-tile) var(--grain-strip);
+    animation: grain-frames calc(10s / 12) steps(10) infinite;
+}
+@keyframes grain-frames {
+    from {
+        background-position: 0 0;
+    }
+    to {
+        background-position: 0 calc(-1 * var(--grain-strip));
+    }
+}
+.grain--home .grain__inner {
+    opacity: 0.08;
+    filter: contrast(1.65) invert(0);
+}
+@media (max-width: 773.98px) {
+    .grain--index .grain__inner {
+        opacity: 0.06;
+        filter: contrast(0) invert(0);
+    }
+    .grain--index .grain__texture {
+        --grain-tile: 48px; /* scale 0.5 */
+        --grain-strip: 480px;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .grain__texture {
+        animation: none;
+    }
+}

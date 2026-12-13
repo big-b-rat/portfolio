@@ -1,0 +1,21 @@
+<Disabled
+    nodeId="DPz0Fq5Bl"
+    opacity="0.5"
+    position="absolute"
+    width="fit-content"
+    height="40px"
+    top="0px"
+    left="680px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Deselected"
+    borderRadius="0px"
+    borderWidth="0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Text"
+    overflow="visible"
+    layout="stack"
+    padding="12px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />

@@ -1,0 +1,401 @@
+/* About: intro text | ID-card collage (58%) | photo column — a 700px band on desktop */
+.about {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    align-items: flex-start;
+    width: 100%;
+    height: 700px;
+    overflow: clip;
+}
+
+/* ---------- left: intro ---------- */
+.about__intro {
+    position: sticky;
+    top: 0;
+    flex: 1 0 0;
+    min-width: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    padding: 30px 0 40px;
+}
+.about__text {
+    width: 100%;
+    padding: 0 var(--edge);
+}
+.about__p {
+    font-family: var(--f-body);
+    font-size: 16px;
+    line-height: 1.52;
+    color: var(--c-text);
+}
+.about__merge,
+.about__merge .about__p + .about__p,
+.about__text > .about__p + .about__p,
+.about__merge + .about__p {
+    margin-top: 20px;
+}
+.about__actions {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+    padding: 29px var(--edge) 0;
+}
+.about__btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    width: 100%;
+    height: 46px;
+    background: var(--c-bg);
+    white-space: pre;
+    --hair: 1px;
+    transition: background-color 0.25s ease;
+}
+.about__btn:hover,
+.about__btn:focus-visible {
+    background: var(--c-deselected);
+}
+.about__btn--primary {
+    --bc: var(--c-text);
+    background: var(--c-deselected);
+}
+.about__btn--primary:hover,
+.about__btn--primary:focus-visible {
+    background: var(--c-selected);
+}
+
+/* ---------- centre: collage ---------- */
+.about__center {
+    flex: none;
+    width: 58%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: clip;
+}
+.collage {
+    --collage-scale: 1;
+    flex: none;
+    width: calc(694px * var(--collage-scale));
+    height: calc(700px * var(--collage-scale));
+}
+.collage__canvas {
+    position: relative;
+    width: 694px;
+    height: 700px;
+    overflow: hidden;
+    transform: scale(var(--collage-scale));
+    transform-origin: 0 0;
+}
+.collage__float {
+    position: absolute;
+    will-change: transform;
+}
+.collage__line {
+    overflow: clip;
+}
+.collage__line svg {
+    display: block;
+    overflow: visible;
+}
+.collage__stamp {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #fff;
+    border: 1px solid var(--c-ink);
+    font-family: var(--f-body);
+    font-size: 12px;
+    line-height: 1.52;
+    white-space: pre;
+    color: var(--c-text);
+}
+.collage__active {
+    color: var(--c-border);
+}
+.collage__photo {
+    overflow: clip;
+    border: 1px solid var(--c-ink);
+}
+.collage__photo--figure {
+    background: rgb(217, 217, 217);
+}
+.collage__photo--figure img {
+    width: 76px;
+    height: 131px;
+    margin: 0.5px 0 0 0;
+    object-fit: contain;
+}
+.collage__photo--portrait img {
+    position: absolute;
+    left: -3px;
+    top: 50%;
+    width: 79px;
+    height: 86.4px;
+    transform: translateY(-50%);
+}
+
+/* the ID card (430 x 230 content box inside a red frame) */
+.idcard > * {
+    position: absolute;
+}
+.idcard__outline {
+    left: -28px;
+    top: -25px;
+    width: 467px;
+    height: 280px;
+    border: 2px solid rgb(241, 85, 88);
+}
+.idcard__red {
+    left: -7px;
+    top: -7px;
+    width: 425px;
+    height: 244px;
+    background: rgb(241, 85, 88);
+}
+.idcard__panel {
+    border: 1px solid var(--c-ink);
+}
+.idcard__panel--info {
+    left: 166.34px;
+    top: 0;
+    width: 245px;
+    height: 230px;
+    background: #fff;
+}
+.idcard__panel--name {
+    left: 166.34px;
+    top: -1px;
+    width: 245px;
+    height: 51px;
+}
+.idcard__panel--photo {
+    left: 0;
+    top: 0;
+    width: 158px;
+    height: 164px;
+}
+.idcard__panel--photo img {
+    width: 100%;
+    height: 100%;
+}
+.idcard__portrait {
+    left: 1px;
+    top: 31.33px;
+    width: 156px;
+    height: 130.7px;
+}
+.idcard__panel--tools-head {
+    left: 0;
+    top: 173px;
+    width: 158px;
+    height: 24px;
+    background: rgb(250, 249, 247);
+}
+.idcard__panel--tools {
+    left: 0;
+    top: 192px;
+    width: 158px;
+    height: 38px;
+    background: #fff;
+}
+.idcard__panel--sign {
+    left: 167px;
+    top: 173px;
+    width: 168px;
+    height: 57px;
+}
+.idcard__mono {
+    font-family: var(--f-mono);
+    font-size: 10px;
+    line-height: 1.32;
+    white-space: pre;
+    color: var(--c-ink);
+}
+.idcard__sign-caption {
+    position: absolute;
+    left: 85.67px;
+    top: 32.8px;
+    transform: translateX(-50%);
+    font-weight: 500;
+}
+.idcard__tools-label {
+    left: 51px;
+    top: 176.8px;
+    font-weight: 500;
+}
+.idcard__tools {
+    left: 7px;
+    top: 199px;
+    width: 146px;
+    height: 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.idcard__tools img {
+    border-radius: 3px;
+    object-fit: cover;
+}
+.idcard__name {
+    left: 178px;
+    top: 7.6px;
+    font-family: var(--f-mono);
+    font-weight: 500;
+    font-size: 20px;
+    line-height: 1.32;
+    white-space: pre;
+    color: var(--c-ink);
+}
+.idcard__label,
+.idcard__value {
+    left: 178px;
+}
+.idcard__label {
+    color: rgb(198, 78, 78);
+}
+.idcard__label--tight {
+    letter-spacing: -0.7px;
+}
+.idcard__value {
+    font-weight: 500;
+}
+.idcard__signature {
+    font-family: "Vujahday Script", cursive;
+    font-size: 21.9px;
+    line-height: 1.32;
+    letter-spacing: -0.05em;
+    white-space: pre;
+    color: var(--c-ink);
+    transform: rotate(-3deg);
+}
+.idcard__sign-line {
+    left: 181px;
+    top: 202px;
+    width: 140px;
+    height: 1px;
+    background: #16265a;
+}
+.idcard__seal {
+    left: 373px;
+    top: 6px;
+    width: 33px;
+    height: 33px;
+    border-radius: 100%;
+    object-fit: cover;
+    transform: rotate(-11deg);
+}
+.idcard__figure {
+    left: 326px;
+    top: 25px;
+    width: 105px;
+    height: 197px;
+    object-fit: contain;
+}
+
+/* ---------- right: photos ---------- */
+.about__photos {
+    position: sticky;
+    top: 0;
+    flex: 1 0 24px;
+    min-width: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    padding: 30px 12px 40px;
+    border-left: var(--hair) solid var(--c-border);
+}
+.about__photo {
+    width: calc((100% - 24px) * 0.85);
+    height: 190px;
+}
+.about__photo--navy {
+    --bc: var(--c-text);
+}
+.about__photo img {
+    width: 100%;
+    height: 100%;
+}
+
+/* ---------- Tablet + phones: stacked, no photo column ---------- */
+@media (max-width: 1199.98px) {
+    .about {
+        flex-direction: column;
+        height: auto;
+    }
+    .about__intro {
+        position: relative;
+        flex: none;
+        width: 100%;
+        height: auto;
+        justify-content: center;
+    }
+    .about__center {
+        width: 100%;
+        height: 700px;
+    }
+    .about__photos {
+        display: none;
+    }
+    /* the tablet variant runs paragraphs two and three together */
+    .about__merge .about__p {
+        display: inline;
+        margin-top: 0 !important;
+    }
+}
+@media (max-width: 773.98px) {
+    .about__merge .about__p {
+        display: block;
+    }
+    .about__merge .about__p + .about__p {
+        margin-top: 20px !important;
+    }
+    .about__center {
+        height: 629px;
+    }
+    .collage {
+        --collage-scale: 0.892;
+    }
+}
+@media (max-width: 614.98px) {
+    .about__center {
+        height: 489px;
+    }
+    .collage {
+        --collage-scale: 0.7133;
+    }
+    /* The iPhone variant drops three callouts and pulls the outer ones in so they stay on screen.
+       (!important because the desktop positions are inline styles.) */
+    .collage__stamp--hey,
+    .collage__stamp--wild,
+    .collage__stamp--status,
+    .collage__line--hey,
+    .collage__line--wild,
+    .collage__line--status {
+        display: none;
+    }
+    .collage__line--toolkit {
+        left: 151.4px !important;
+        top: 437.4px !important;
+    }
+    .collage__stamp--toolkit {
+        left: 106.6px !important;
+        top: 521.6px !important;
+    }
+    .collage__stamp--stamp {
+        left: 469.7px !important;
+        top: 93.9px !important;
+    }
+    .collage__photo--figure {
+        left: 508.9px !important;
+    }
+}

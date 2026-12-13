@@ -1,0 +1,23 @@
+<Variant1
+    nodeId="Lc7FSpV7m"
+    position="absolute"
+    width="113.5px"
+    height="fit-content"
+    top="142.5px"
+    left="0px"
+    link="mailto:bhavika.rathore175@gmail.com"
+    linkOpenInNewTab="true"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Selected"
+    borderRadius="0px"
+    borderWidth="0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    overflow="visible"
+    layout="stack"
+    gap="4px"
+    padding="12px 16px 12px 16px"
+    stackDirection="horizontal"
+    stackDistribution="start"
+    stackAlignment="center"
+ />

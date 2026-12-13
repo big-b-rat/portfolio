@@ -1,0 +1,16 @@
+<Variant2
+    nodeId="LTFfMvxgF"
+    position="absolute"
+    width="770px"
+    height="83px"
+    top="0px"
+    left="1300px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    borderRadius="0px"
+    borderWidth="0px 0px 0.5px 0px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    overflow="visible"
+    gap="211px"
+ />

@@ -1,0 +1,2293 @@
+<Desktop
+    nodeId="SIIfn4ILb"
+    position="absolute"
+    width="1365px"
+    height="fit-content"
+    top="0px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    overflow="clip"
+    layout="stack"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<Stack
+    nodeId="YJ1nsUkX7"
+    locked="true"
+    position="absolute"
+    width="100%"
+    height="100vh"
+    centerX="50%"
+    centerY="50%"
+    zIndex="4"
+    overflow="clip"
+    layout="stack"
+    gap="10px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<BetterGrain
+    nodeId="Lfj5EOqzs"
+    opacity="0.07"
+    position="absolute"
+    width="1fr"
+    height="100vh"
+    top="117px"
+    left="234px"
+    quality="High"
+    motion="Subtle"
+    scale="0.65"
+ />
+<NavBar
+    nodeId="eA0vWR2X3"
+    position="absolute"
+    width="100%"
+    height="83px"
+    top="0px"
+    centerX="50%"
+    <!-- the component id this instance uses -->
+    componentId="MndnMMbiq"
+    variant="KKZgHOG7o"
+ />
+<Desktop22
+    nodeId="PLSox4f6h"
+    position="absolute"
+    width="1fr"
+    height="700px"
+    top="99px"
+    centerX="50%"
+    borderRadius="0px"
+    zIndex="1"
+    overflow="clip"
+    layout="stack"
+    stackDirection="horizontal"
+    stackDistribution="start"
+    stackAlignment="start"
+ />
+<Frame866
+    nodeId="ejTQvc69T"
+    position="absolute"
+    width="1fr"
+    height="700px"
+    top="0px"
+    left="0px"
+    borderRadius="0px"
+    borderWidth="0px 0.5px 0px 0px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    zIndex="1"
+    overflow="visible"
+    layout="stack"
+    gap="30px"
+    padding="30px 0px 40px 0px"
+    stackDirection="vertical"
+    stackDistribution="space-between"
+    stackAlignment="center"
+ />
+<Frame845
+    nodeId="rZg4bhEoU"
+    position="absolute"
+    width="1fr"
+    height="1fr"
+    bottom="-0.5px"
+    left="0px"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="start"
+ />
+<Frame841
+    nodeId="io_kbR0WN"
+    position="absolute"
+    width="1fr"
+    height="1fr"
+    top="-0.25px"
+    centerX="49%"
+    borderRadius="0px"
+    overflow="hidden"
+    layout="stack"
+    padding="0px 29px 0px 29px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<Stack
+    nodeId="rS7O8mP2c"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    bottom="29.5px"
+    left="0px"
+    overflow="clip"
+    layout="stack"
+    gap="10px"
+    padding="29px 29px 0px 29px"
+    stackDirection="vertical"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<ViewMyResume
+    nodeId="FgKnBey8t"
+    position="absolute"
+    width="1fr"
+    height="46px"
+    centerX="33%"
+    centerY="70%"
+    <!-- the component id this instance uses -->
+    componentId="jhb7LewK8"
+    variant="CrhRIknLd"
+ />
+<Faq
+    nodeId="z7SQc3P6Y"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    centerX="43%"
+    centerY="49%"
+    <!-- project text style path, always starts with / -->
+    inlineTextStyle="/Text Styles/Body 2"
+>
+</Faq>
+<ViewMyResume
+    nodeId="ZapPlI6Es"
+    position="absolute"
+    width="1fr"
+    height="46px"
+    centerX="33%"
+    centerY="70%"
+    <!-- the component id this instance uses -->
+    componentId="jhb7LewK8"
+    variant="hJxaXWkMn"
+ />
+<Stack
+    nodeId="FGPCvwITQ"
+    position="absolute"
+    width="58%"
+    height="1fr"
+    centerX="51%"
+    centerY="50%"
+    maxWidth="900px"
+    overflow="clip"
+    layout="stack"
+    gap="10px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<Frame824
+    nodeId="yywH1kP4R"
+    position="absolute"
+    width="694px"
+    height="1fr"
+    centerX="50%"
+    centerY="50%"
+    borderRadius="0px"
+    overflow="hidden"
+ />
+<Stack
+    nodeId="ZLvYKcXhd"
+    position="absolute"
+    width="3px"
+    height="fit-content"
+    bottom="437px"
+    left="178px"
+    overflow="clip"
+    layout="stack"
+    gap="10px"
+    stackDirection="vertical"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<ParallaxFloating
+    nodeId="XDUEx25Js"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="toward"
+    distance="24"
+    smoothing="22"
+ />
+<Vector43
+    nodeId="qJJULaorU"
+    position="absolute"
+    width="1fr"
+    height="167px"
+    top="-5px"
+    centerX="33%"
+    svg="<svg width="3" height="69" viewBox="-1 -1 3 69" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0.5 66.0557V0" stroke="#16265A"/>
+</svg>
+"
+ />
+<Frame
+    nodeId="dh_FK3ijp"
+    position="absolute"
+    width="3px"
+    top="93px"
+    bottom="477px"
+    left="340px"
+    overflow="clip"
+ />
+<Vector42
+    nodeId="hCLWLoZ_2"
+    position="absolute"
+    height="124%"
+    right="0px"
+    left="0px"
+    centerY="50%"
+    svg="<svg width="3" height="77" viewBox="-1 -1 3 77" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0.5 74.0625V0" stroke="#16265A"/>
+</svg>
+"
+ />
+<ParallaxFloating
+    nodeId="aPO7Bs6ml"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="away"
+    distance="14"
+    smoothing="22"
+ />
+<Frame
+    nodeId="oGcUMopNi"
+    position="absolute"
+    width="52px"
+    top="112px"
+    bottom="467px"
+    left="521px"
+    overflow="clip"
+ />
+<Vector41
+    nodeId="nUBR5umrM"
+    position="absolute"
+    width="42px"
+    height="119px"
+    bottom="0px"
+    left="0px"
+    svg="<svg width="41" height="69" viewBox="-1 -1 41 69" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 66.4434L38.3613 0" stroke="#16265A"/>
+</svg>
+"
+ />
+<ParallaxFloating
+    nodeId="eyI4xQvfv"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="toward"
+    distance="14"
+    smoothing="22"
+ />
+<Frame
+    nodeId="sTJwEqa4e"
+    position="absolute"
+    width="118px"
+    top="296px"
+    bottom="400px"
+    left="534px"
+    overflow="clip"
+ />
+<Vector40
+    nodeId="cW_Yc9Bgx"
+    position="absolute"
+    height="3px"
+    right="0px"
+    left="0px"
+    centerY="50%"
+    svg="<svg width="30" height="3" viewBox="-1 -1 30 3" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0.5H27.0234" stroke="#16265A"/>
+</svg>
+"
+ />
+<ParallaxFloating
+    nodeId="CiONg_fuq"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="away"
+    distance="14"
+    smoothing="22"
+ />
+<Frame
+    nodeId="jMqZkR3k4"
+    position="absolute"
+    width="121px"
+    height="4px"
+    bottom="265px"
+    left="514px"
+    overflow="clip"
+ />
+<Vector39
+    nodeId="IxeZylans"
+    position="absolute"
+    height="3px"
+    right="-21px"
+    left="-21px"
+    centerY="50%"
+    svg="<svg width="41" height="3" viewBox="-1 -1 41 3" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0.5H38.0332" stroke="#16265A"/>
+</svg>
+"
+ />
+<ParallaxFloating
+    nodeId="LIBpdOcWJ"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="toward"
+    distance="14"
+    smoothing="22"
+ />
+<Frame
+    nodeId="pcx32ZOhL"
+    position="absolute"
+    width="57px"
+    height="133px"
+    bottom="136px"
+    left="520px"
+    overflow="clip"
+ />
+<Vector36
+    nodeId="mHNarJ_EY"
+    position="absolute"
+    width="36px"
+    height="124px"
+    centerX="47%"
+    centerY="47%"
+    svg="<svg width="38" height="63" viewBox="-1 -1 38 63" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0L35.0776 60.7548" stroke="#16265A"/>
+</svg>
+"
+ />
+<ParallaxFloating
+    nodeId="Kel5vr4A8"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="away"
+    distance="24"
+    smoothing="22"
+ />
+<Frame
+    nodeId="RjVy44POI"
+    position="absolute"
+    width="2px"
+    height="113px"
+    bottom="142px"
+    left="390px"
+    overflow="clip"
+ />
+<Vector37
+    nodeId="yz4GcEr1g"
+    position="absolute"
+    height="110px"
+    top="0px"
+    right="0px"
+    left="-1px"
+    svg="<svg width="3" height="69" viewBox="-1 -1 3 69" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0.5 0V66.7197" stroke="#16265A"/>
+</svg>
+"
+ />
+<ParallaxFloating
+    nodeId="ZqbGLNbPF"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="away"
+    distance="14"
+    smoothing="22"
+ />
+<Frame
+    nodeId="AOIwdvEmZ"
+    position="absolute"
+    width="74px"
+    height="103px"
+    bottom="156px"
+    left="69px"
+    overflow="clip"
+ />
+<Vector38
+    nodeId="yVbElHAn2"
+    position="absolute"
+    width="47px"
+    height="88px"
+    top="0px"
+    right="0px"
+    svg="<svg width="40" height="59" viewBox="-1 -1 40 59" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M37.3633 0L0 56.7119" stroke="#16265A"/>
+</svg>
+"
+ />
+<ParallaxFloating
+    nodeId="pMgLp8W0C"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="away"
+    distance="14"
+    smoothing="22"
+ />
+<Frame
+    nodeId="gtWvWqW4P"
+    position="absolute"
+    width="126px"
+    height="5px"
+    bottom="331px"
+    left="56px"
+    overflow="clip"
+ />
+<Vector44
+    nodeId="OMVxMKo9f"
+    position="absolute"
+    height="3px"
+    right="-12px"
+    bottom="0.5px"
+    left="-11px"
+    svg="<svg width="45" height="3" viewBox="-1 -1 45 3" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.0352 0.5H0" stroke="#16265A"/>
+</svg>
+"
+ />
+<ParallaxFloating
+    nodeId="s6BVQnTh0"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="toward"
+    distance="14"
+    smoothing="22"
+ />
+<Group829
+    nodeId="C2J3b21ly"
+    position="absolute"
+    width="430.48828125px"
+    height="230.4593505859375px"
+    bottom="249px"
+    left="135px"
+    overflow="visible"
+ />
+<Frame885
+    nodeId="MzgCw896w"
+    position="absolute"
+    top="-24.9775390625px"
+    right="-8.982421875px"
+    bottom="-24.5631103515625px"
+    left="-27.529296875px"
+    borderRadius="0px"
+    overflow="visible"
+ />
+<Frame886
+    nodeId="tNzegdAgJ"
+    position="absolute"
+    width="425px"
+    height="244px"
+    centerX="50%"
+    centerY="50%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(241, 85, 88, 1)"
+    borderRadius="0px"
+    overflow="visible"
+ />
+<Rectangle1481
+    nodeId="x13hVcQZx"
+    position="absolute"
+    width="245.48399353027344px"
+    height="229.78228759765625px"
+    bottom="0.22882080078125px"
+    centerX="67%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(255, 255, 255, 1)"
+    borderRadius="0px"
+ />
+<Rectangle1483
+    nodeId="HQiM5S8n7"
+    position="absolute"
+    width="245.48399353027344px"
+    height="50.91015625px"
+    bottom="179.5491943359375px"
+    centerX="67%"
+    borderRadius="0px"
+ />
+<Rectangle1482
+    nodeId="Ama8aIbSG"
+    position="absolute"
+    width="157.74609375px"
+    height="163.6728515625px"
+    bottom="66.3382568359375px"
+    left="0px"
+    borderRadius="0px"
+    <!-- background image URL, if you pass a new image url, the image will be uploaded to Framer -->
+    backgroundImage="https://framerusercontent.com/images/37aJqiN9u0D5RfDgqQi6yEmdeEg.png"
+ />
+<Rectangle1479
+    nodeId="pGGvSazq_"
+    position="absolute"
+    width="157.7461395263672px"
+    height="23.916015625px"
+    bottom="32.6029052734375px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(250, 249, 247, 1)"
+    borderRadius="0px"
+ />
+<Rectangle1480
+    nodeId="E6cSa4QkE"
+    position="absolute"
+    width="157.74609375px"
+    height="37.701541900634766px"
+    bottom="0.22851181030273438px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(255, 255, 255, 1)"
+    borderRadius="0px"
+ />
+<Rectangle1484
+    nodeId="N7lUBD3ti"
+    position="absolute"
+    width="167.91796875px"
+    height="56.518924713134766px"
+    bottom="-0.000003814697265625px"
+    left="166.673828125px"
+    borderRadius="0px"
+ />
+<Group826
+    nodeId="O0Uwh_M02"
+    position="absolute"
+    width="146.08290100097656px"
+    height="47.05848693847656px"
+    top="176.7734375px"
+    left="7.283203125px"
+    overflow="visible"
+ />
+<UxDesigneRUxDesigner
+    nodeId="YWglbkTYb"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    bottom="10px"
+    centerX="51%"
+    font="GF;IBM Plex Mono-500"
+>
+</UxDesigneRUxDesigner>
+<TopTools
+    nodeId="QO2Fux5Gf"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    bottom="34.05848693847656px"
+    left="44.08984375px"
+    font="GF;IBM Plex Mono-500"
+>
+</TopTools>
+<Stack
+    nodeId="Zj46cY8cN"
+    position="absolute"
+    width="100%"
+    height="fit-content"
+    bottom="0.0584869384765625px"
+    left="0px"
+    overflow="clip"
+    layout="stack"
+    gap="10px"
+    stackDirection="horizontal"
+    stackDistribution="space-between"
+    stackAlignment="center"
+ />
+<Rectangle1493
+    nodeId="afnLoOzt6"
+    position="absolute"
+    width="24px"
+    height="24.5px"
+    centerX="8%"
+    centerY="52%"
+    aspectRatio="1"
+    borderRadius="3px"
+    <!-- background image URL, if you pass a new image url, the image will be uploaded to Framer -->
+    backgroundImage="https://framerusercontent.com/images/4rvZfpmOakUmg84BD4Dx1FGPABY.png"
+ />
+<Rectangle1494
+    nodeId="m8u2j3aLT"
+    position="absolute"
+    width="24.5px"
+    height="24.5px"
+    centerX="29%"
+    centerY="52%"
+    aspectRatio="1"
+    borderRadius="3px"
+    <!-- background image URL, if you pass a new image url, the image will be uploaded to Framer -->
+    backgroundImage="https://framerusercontent.com/images/88yHrSuq2Ii0edLCjdqXzDLiUo.png"
+ />
+<Rectangle1496
+    nodeId="sTQdiMpvm"
+    position="absolute"
+    width="24.5px"
+    height="24.5px"
+    top="0px"
+    left="0px"
+    aspectRatio="1"
+    borderRadius="3px"
+    <!-- background image URL, if you pass a new image url, the image will be uploaded to Framer -->
+    backgroundImage="https://framerusercontent.com/images/cu4MfUe9qRDMpZkhNA7m7eIhaM.png"
+ />
+<Rectangle1495
+    nodeId="LSGyJ6CdZ"
+    position="absolute"
+    width="24.5px"
+    height="24.5px"
+    centerX="50%"
+    centerY="52%"
+    aspectRatio="1"
+    borderRadius="3px"
+    <!-- background image URL, if you pass a new image url, the image will be uploaded to Framer -->
+    backgroundImage="https://framerusercontent.com/images/rxfc4YPiLQAlJNW9fb9tIw5cks.png"
+ />
+<Rectangle1497
+    nodeId="Jvsj_zKrX"
+    position="absolute"
+    width="24.5px"
+    height="24.5px"
+    centerX="92%"
+    centerY="52%"
+    aspectRatio="1"
+    borderRadius="3px"
+    <!-- background image URL, if you pass a new image url, the image will be uploaded to Framer -->
+    backgroundImage="https://framerusercontent.com/images/uINYiZIOIfZ0saiNNru5KxuoJac.png"
+ />
+<BhavikaRathore
+    nodeId="UwBU4g4Si"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    bottom="195.6810302734375px"
+    left="177.591796875px"
+    font="GF;IBM Plex Mono-500"
+>
+</BhavikaRathore>
+<UxDesigner
+    nodeId="JWkXZpzlT"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    bottom="143.7503662109375px"
+    left="177.591796875px"
+    font="GF;IBM Plex Mono-500"
+>
+</UxDesigner>
+<UnicornsThatStingBite
+    nodeId="mU5kwBgyw"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    bottom="111.6986083984375px"
+    left="177.591796875px"
+    font="GF;IBM Plex Mono-500"
+>
+</UnicornsThatStingBite>
+<BachelorOfDesignInteractionDesign
+    nodeId="GVy64_9Zh"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    bottom="65.3177490234375px"
+    left="177.591796875px"
+    font="GF;IBM Plex Mono-500"
+>
+</BachelorOfDesignInteractionDesign>
+<Role
+    nodeId="dLK8xE8EO"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    bottom="156.7503662109375px"
+    left="177.591796875px"
+    font="GF;IBM Plex Mono-regular"
+>
+</Role>
+<LoremIpsumDolorSitAmet
+    nodeId="ZmUtKqTX0"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    bottom="184.3099365234375px"
+    left="177.591796875px"
+    font="GF;IBM Plex Mono-regular"
+>
+</LoremIpsumDolorSitAmet>
+<BelievesIn
+    nodeId="OAZHz7aGc"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    bottom="123.3939208984375px"
+    left="177.591796875px"
+    font="GF;IBM Plex Mono-regular"
+>
+</BelievesIn>
+<Education
+    nodeId="BkAzCJM90"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    bottom="91.3177490234375px"
+    left="177.591796875px"
+    font="GF;IBM Plex Mono-regular"
+>
+</Education>
+<Bhavika
+    nodeId="o0UlfuOkt"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    rotation="-3"
+    bottom="21.18558275513351px"
+    left="187.04610651172698px"
+    font="GF;Vujahday Script-regular"
+>
+</Bhavika>
+<Vector48
+    nodeId="YlM8rSjDa"
+    position="absolute"
+    width="142px"
+    height="3px"
+    bottom="26px"
+    left="179.5px"
+    svg="<svg width="142" height="3" viewBox="-1 -1 142 3" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0.5H139.977" stroke="#16265A"/>
+</svg>
+"
+ />
+<Rathore
+    nodeId="Vx9Sjahva"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    rotation="-3"
+    bottom="24.06073647364974px"
+    left="252.93557238020003px"
+    font="GF;Vujahday Script-regular"
+>
+</Rathore>
+<Ellipse74
+    nodeId="JOYHSNdkB"
+    position="absolute"
+    width="33.125px"
+    height="33.125px"
+    rotation="-11"
+    bottom="191.1165771484375px"
+    left="372.873046875px"
+    borderRadius="100%"
+    <!-- background image URL, if you pass a new image url, the image will be uploaded to Framer -->
+    backgroundImage="https://framerusercontent.com/images/dYV2gCWsL1v4w4Vj09BCVrb8.png"
+ />
+<Image126
+    nodeId="KHgT3KtGN"
+    position="absolute"
+    width="105px"
+    height="197px"
+    bottom="8.096099853515625px"
+    left="325.8999137878418px"
+    <!-- background image URL, if you pass a new image url, the image will be uploaded to Framer -->
+    backgroundImage="https://framerusercontent.com/images/oo4lH8d71cIsnLCOJKPI54x9M0.png"
+ />
+<Image132
+    nodeId="BBFwbYv04"
+    position="absolute"
+    width="155.81640625px"
+    height="130.52456665039062px"
+    bottom="67.72970581054688px"
+    left="0.859375px"
+    aspectRatio="1.194"
+    borderRadius="0px"
+    <!-- background image URL, if you pass a new image url, the image will be uploaded to Framer -->
+    backgroundImage="https://framerusercontent.com/images/QSkAPVKx4pgHNqFCWoNdDSck.png"
+ />
+<ParallaxFloating
+    nodeId="mSFIUa9wb"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="away"
+    distance="5"
+    smoothing="22"
+ />
+<Frame
+    nodeId="XAMkwP_y7"
+    position="absolute"
+    width="78px"
+    height="134px"
+    bottom="40px"
+    left="520px"
+    overflow="clip"
+ />
+<ParallaxFloating
+    nodeId="WzgJRSumE"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-53px"
+    left="30px"
+    enabled="true"
+    direction="away"
+    distance="24"
+    smoothing="22"
+ />
+<Rectangle1489
+    nodeId="LU1uQU23O"
+    position="absolute"
+    top="0px"
+    right="0px"
+    bottom="0px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(217, 217, 217, 1)"
+    borderRadius="0px"
+ />
+<Image126
+    nodeId="DghRaDS2_"
+    position="absolute"
+    width="76px"
+    height="131px"
+    centerX="50%"
+    centerY="50%"
+    <!-- background image URL, if you pass a new image url, the image will be uploaded to Framer -->
+    backgroundImage="https://framerusercontent.com/images/YF7oa9fZDt7VOaUG5Zl3ViSw.png"
+ />
+<Frame
+    nodeId="v8AlfT0EO"
+    position="absolute"
+    width="107px"
+    top="91px"
+    bottom="579px"
+    left="530px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(255,255,255,1)"
+    borderWidth="1px"
+    borderStyle="solid"
+    borderColor="/Colors/Text"
+    overflow="clip"
+ />
+<ParallaxFloating
+    nodeId="z31j4_MA2"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="toward"
+    distance="14"
+    smoothing="22"
+ />
+<Rectangle1483
+    nodeId="d3LXzjf1h"
+    position="absolute"
+    width="62.05078125px"
+    top="83px"
+    bottom="587px"
+    left="310px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(255,255,255,1)"
+    borderRadius="0px"
+ />
+<Stamp
+    nodeId="v9Ga59Nku"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    centerX="51%"
+    centerY="48%"
+    font="GF;IBM Plex Sans-regular"
+>
+</Stamp>
+<ParallaxFloating
+    nodeId="SdcMqjpdP"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="away"
+    distance="14"
+    smoothing="22"
+ />
+<Rectangle1487
+    nodeId="m7DCEw9Ue"
+    position="absolute"
+    width="72px"
+    height="30px"
+    bottom="320px"
+    left="24px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(255,255,255,1)"
+    borderRadius="0px"
+ />
+<ParallaxFloating
+    nodeId="RGw0uJVX6"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="toward"
+    distance="14"
+    smoothing="22"
+ />
+<Stamp
+    nodeId="lolaIvrkA"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    centerX="51%"
+    centerY="48%"
+    font="GF;IBM Plex Sans-regular"
+>
+</Stamp>
+<Rectangle1490
+    nodeId="Pqu2ps7oi"
+    position="absolute"
+    width="69px"
+    height="30px"
+    bottom="253px"
+    left="594px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(255,255,255,1)"
+    borderRadius="0px"
+ />
+<ParallaxFloating
+    nodeId="mB1Mml5ju"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="toward"
+    distance="14"
+    smoothing="22"
+ />
+<Stamp
+    nodeId="I_4tGU9_8"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    centerX="50%"
+    centerY="47%"
+    font="GF;IBM Plex Sans-regular"
+>
+</Stamp>
+<Rectangle1484
+    nodeId="J8YHlMv2f"
+    position="absolute"
+    width="86px"
+    top="284px"
+    bottom="392px"
+    left="596px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(255,255,255,1)"
+    borderRadius="0px"
+ />
+<ParallaxFloating
+    nodeId="krjmvIPVS"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="away"
+    distance="14"
+    smoothing="22"
+ />
+<Stamp
+    nodeId="HfqZXDy9p"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    centerX="51%"
+    centerY="48%"
+    font="GF;IBM Plex Sans-regular"
+>
+</Stamp>
+<Rectangle1485
+    nodeId="OWdVr2fqg"
+    position="absolute"
+    width="80px"
+    height="30px"
+    bottom="135px"
+    left="350px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(255,255,255,1)"
+    borderRadius="0px"
+ />
+<ParallaxFloating
+    nodeId="Rw7YR9o9K"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="away"
+    distance="16"
+    smoothing="22"
+ />
+<Stamp
+    nodeId="D26J_1VwW"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    centerX="51%"
+    centerY="48%"
+    font="GF;IBM Plex Sans-regular"
+>
+</Stamp>
+<Rectangle1486
+    nodeId="q43lJNnP7"
+    position="absolute"
+    width="114.212890625px"
+    height="29.9208984375px"
+    bottom="147px"
+    left="24px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(255,255,255,1)"
+    borderRadius="0px"
+ />
+<ParallaxFloating
+    nodeId="RSC09DSkH"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="away"
+    distance="14"
+    smoothing="22"
+ />
+<Stamp
+    nodeId="SdblCiTPQ"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    centerX="51%"
+    centerY="48%"
+    font="GF;IBM Plex Sans-regular"
+>
+</Stamp>
+<Frame
+    nodeId="qz5kiy4I8"
+    position="absolute"
+    width="75px"
+    top="40px"
+    bottom="571px"
+    left="138px"
+    overflow="clip"
+ />
+<ParallaxFloating
+    nodeId="i6el77P6k"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="toward"
+    distance="24"
+    smoothing="22"
+ />
+<Stamp
+    nodeId="SitaSa_8k"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    centerX="51%"
+    centerY="48%"
+    font="GF;IBM Plex Sans-regular"
+>
+</Stamp>
+<Image132
+    nodeId="NItlZ2mvM"
+    position="absolute"
+    height="87.5px"
+    right="-2.5px"
+    left="-2.5px"
+    centerY="51%"
+    aspectRatio="0.914"
+    borderRadius="0px"
+    <!-- background image URL, if you pass a new image url, the image will be uploaded to Framer -->
+    backgroundImage="https://framerusercontent.com/images/3SSqy2WkGfXOrYieJ5tAqon1bMM.png"
+ />
+<Rectangle1488
+    nodeId="c8TGFLJYJ"
+    position="absolute"
+    top="0px"
+    right="0px"
+    bottom="0px"
+    left="0px"
+    borderRadius="0px"
+ />
+<Stack
+    nodeId="pm7ItQ9U8"
+    position="absolute"
+    width="3px"
+    height="fit-content"
+    bottom="-99px"
+    left="178px"
+    overflow="clip"
+    layout="stack"
+    gap="10px"
+    stackDirection="vertical"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<ParallaxFloating
+    nodeId="CA5xDg1l7"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="toward"
+    distance="24"
+    smoothing="22"
+ />
+<Vector43
+    nodeId="dRYiblx85"
+    position="absolute"
+    top="-21.5px"
+    right="0px"
+    bottom="-21.5px"
+    left="0px"
+    svg="<svg width="3" height="69" viewBox="-1 -1 3 69" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0.5 66.0557V0" stroke="#16265A"/>
+</svg>
+"
+ />
+<Frame
+    nodeId="am5pzNKVr"
+    position="absolute"
+    width="3px"
+    top="93px"
+    bottom="-23px"
+    left="340px"
+    overflow="clip"
+ />
+<Vector42
+    nodeId="EAk7Y_Tpd"
+    position="absolute"
+    height="124%"
+    right="0px"
+    left="0px"
+    centerY="50%"
+    svg="<svg width="3" height="77" viewBox="-1 -1 3 77" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0.5 74.0625V0" stroke="#16265A"/>
+</svg>
+"
+ />
+<ParallaxFloating
+    nodeId="btu7ercZA"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="away"
+    distance="14"
+    smoothing="22"
+ />
+<Frame
+    nodeId="iRV4TVgLq"
+    position="absolute"
+    width="52px"
+    top="112px"
+    bottom="-33px"
+    left="537px"
+    overflow="clip"
+ />
+<Vector41
+    nodeId="wVdK9diQO"
+    position="absolute"
+    width="42px"
+    height="119px"
+    bottom="0px"
+    left="0px"
+    svg="<svg width="41" height="69" viewBox="-1 -1 41 69" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 66.4434L38.3613 0" stroke="#16265A"/>
+</svg>
+"
+ />
+<ParallaxFloating
+    nodeId="F4BwMqRrZ"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="toward"
+    distance="14"
+    smoothing="22"
+ />
+<Frame
+    nodeId="IfMiLZnR6"
+    position="absolute"
+    width="118px"
+    top="296px"
+    bottom="-100px"
+    left="534px"
+    overflow="clip"
+ />
+<Vector40
+    nodeId="V0n6tz5Ct"
+    position="absolute"
+    height="3px"
+    right="0px"
+    left="0px"
+    centerY="50%"
+    svg="<svg width="30" height="3" viewBox="-1 -1 30 3" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0.5H27.0234" stroke="#16265A"/>
+</svg>
+"
+ />
+<ParallaxFloating
+    nodeId="sUEtRqb6W"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="away"
+    distance="14"
+    smoothing="22"
+ />
+<Frame
+    nodeId="WUeC7DDFp"
+    position="absolute"
+    width="63px"
+    height="4px"
+    bottom="265px"
+    left="543px"
+    overflow="clip"
+ />
+<Vector39
+    nodeId="t24yzI0fB"
+    position="absolute"
+    height="3px"
+    right="0px"
+    left="0px"
+    centerY="50%"
+    svg="<svg width="41" height="3" viewBox="-1 -1 41 3" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0.5H38.0332" stroke="#16265A"/>
+</svg>
+"
+ />
+<ParallaxFloating
+    nodeId="Etx34ItRz"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="toward"
+    distance="14"
+    smoothing="22"
+ />
+<Frame
+    nodeId="N7KBNfUoX"
+    position="absolute"
+    width="57px"
+    height="133px"
+    bottom="136px"
+    left="520px"
+    overflow="clip"
+ />
+<Vector36
+    nodeId="aM7gty14H"
+    position="absolute"
+    width="36px"
+    height="124px"
+    centerX="47%"
+    centerY="47%"
+    svg="<svg width="38" height="63" viewBox="-1 -1 38 63" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0L35.0776 60.7548" stroke="#16265A"/>
+</svg>
+"
+ />
+<ParallaxFloating
+    nodeId="eKAXdidh9"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="away"
+    distance="24"
+    smoothing="22"
+ />
+<Frame
+    nodeId="qX3a8_N4M"
+    position="absolute"
+    width="2px"
+    height="113px"
+    bottom="142px"
+    left="390px"
+    overflow="clip"
+ />
+<Vector37
+    nodeId="G11cY4Mbs"
+    position="absolute"
+    height="110px"
+    top="0px"
+    right="0px"
+    left="-1px"
+    svg="<svg width="3" height="69" viewBox="-1 -1 3 69" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0.5 0V66.7197" stroke="#16265A"/>
+</svg>
+"
+ />
+<ParallaxFloating
+    nodeId="g5G8Lf4OB"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="away"
+    distance="14"
+    smoothing="22"
+ />
+<Frame
+    nodeId="REpLxzhh0"
+    position="absolute"
+    width="74px"
+    height="103px"
+    bottom="156px"
+    left="69px"
+    overflow="clip"
+ />
+<Vector38
+    nodeId="JEoA6rAwu"
+    position="absolute"
+    width="47px"
+    height="88px"
+    top="0px"
+    right="0px"
+    svg="<svg width="40" height="59" viewBox="-1 -1 40 59" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M37.3633 0L0 56.7119" stroke="#16265A"/>
+</svg>
+"
+ />
+<ParallaxFloating
+    nodeId="uDDeg_P3B"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="away"
+    distance="14"
+    smoothing="22"
+ />
+<Frame
+    nodeId="f0i8BXZfi"
+    position="absolute"
+    width="84px"
+    height="5px"
+    bottom="93px"
+    left="59px"
+    overflow="clip"
+ />
+<Vector44
+    nodeId="mbBtqkJNy"
+    position="absolute"
+    height="3px"
+    right="-1px"
+    bottom="0.5px"
+    left="0px"
+    svg="<svg width="45" height="3" viewBox="-1 -1 45 3" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M42.0352 0.5H0" stroke="#16265A"/>
+</svg>
+"
+ />
+<ParallaxFloating
+    nodeId="Yr7I42OmH"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="toward"
+    distance="14"
+    smoothing="22"
+ />
+<Group829
+    nodeId="Cu60gltCi"
+    position="absolute"
+    width="430.48828125px"
+    height="230.4593505859375px"
+    bottom="-11px"
+    left="135px"
+    overflow="visible"
+ />
+<Frame885
+    nodeId="X1N1ElsN7"
+    position="absolute"
+    top="-24.9775390625px"
+    right="-8.982421875px"
+    bottom="-24.5631103515625px"
+    left="-27.529296875px"
+    borderRadius="0px"
+    overflow="visible"
+ />
+<Frame886
+    nodeId="STy9TS2Id"
+    position="absolute"
+    width="425px"
+    height="244px"
+    centerX="50%"
+    centerY="50%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(241, 85, 88, 1)"
+    borderRadius="0px"
+    overflow="visible"
+ />
+<Rectangle1481
+    nodeId="dVXmRRy_W"
+    position="absolute"
+    width="245.48399353027344px"
+    height="229.78228759765625px"
+    bottom="0.22882080078125px"
+    centerX="67%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(255, 255, 255, 1)"
+    borderRadius="0px"
+ />
+<Rectangle1483
+    nodeId="HyOBUCU6m"
+    position="absolute"
+    width="245.48399353027344px"
+    height="50.91015625px"
+    bottom="179.5491943359375px"
+    centerX="67%"
+    borderRadius="0px"
+ />
+<Rectangle1482
+    nodeId="AI0BZTCy0"
+    position="absolute"
+    width="157.74609375px"
+    height="163.6728515625px"
+    bottom="66.3382568359375px"
+    left="0px"
+    borderRadius="0px"
+    <!-- background image URL, if you pass a new image url, the image will be uploaded to Framer -->
+    backgroundImage="https://framerusercontent.com/images/37aJqiN9u0D5RfDgqQi6yEmdeEg.png"
+ />
+<Rectangle1479
+    nodeId="XRqN3cJo8"
+    position="absolute"
+    width="157.7461395263672px"
+    height="23.916015625px"
+    bottom="32.6029052734375px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(250, 249, 247, 1)"
+    borderRadius="0px"
+ />
+<Rectangle1480
+    nodeId="OLVmKOWvW"
+    position="absolute"
+    width="157.74609375px"
+    height="37.701541900634766px"
+    bottom="0.22851181030273438px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(255, 255, 255, 1)"
+    borderRadius="0px"
+ />
+<Rectangle1484
+    nodeId="FbN5fCqRe"
+    position="absolute"
+    width="167.91796875px"
+    height="56.518924713134766px"
+    bottom="-0.000003814697265625px"
+    left="166.673828125px"
+    borderRadius="0px"
+ />
+<Group826
+    nodeId="AnphA_AMN"
+    position="absolute"
+    width="146.08290100097656px"
+    height="47.05848693847656px"
+    top="176.7734375px"
+    left="7.283203125px"
+    overflow="visible"
+ />
+<Stack
+    nodeId="TimoC61pV"
+    position="absolute"
+    width="100%"
+    height="fit-content"
+    bottom="0.0584869384765625px"
+    left="0px"
+    overflow="clip"
+    layout="stack"
+    gap="10px"
+    stackDirection="horizontal"
+    stackDistribution="space-between"
+    stackAlignment="center"
+ />
+<UxDesigneRUxDesigner
+    nodeId="mvNXq1J6y"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    bottom="10px"
+    centerX="51%"
+    font="GF;IBM Plex Mono-500"
+>
+</UxDesigneRUxDesigner>
+<TopTools
+    nodeId="lnZKtNEHy"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    bottom="34.05848693847656px"
+    left="44.08984375px"
+    font="GF;IBM Plex Mono-500"
+>
+</TopTools>
+<Rectangle1493
+    nodeId="yOZGqFIqC"
+    position="absolute"
+    width="24px"
+    height="24.5px"
+    centerX="8%"
+    centerY="52%"
+    aspectRatio="1"
+    borderRadius="3px"
+    <!-- background image URL, if you pass a new image url, the image will be uploaded to Framer -->
+    backgroundImage="https://framerusercontent.com/images/4rvZfpmOakUmg84BD4Dx1FGPABY.png"
+ />
+<Rectangle1494
+    nodeId="KZoj35Gvh"
+    position="absolute"
+    width="24.5px"
+    height="24.5px"
+    centerX="29%"
+    centerY="52%"
+    aspectRatio="1"
+    borderRadius="3px"
+    <!-- background image URL, if you pass a new image url, the image will be uploaded to Framer -->
+    backgroundImage="https://framerusercontent.com/images/88yHrSuq2Ii0edLCjdqXzDLiUo.png"
+ />
+<Rectangle1496
+    nodeId="p2CYBCus6"
+    position="absolute"
+    width="24.5px"
+    height="24.5px"
+    top="0px"
+    left="0px"
+    aspectRatio="1"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgb(36, 29, 29)"
+    borderRadius="3px"
+ />
+<Rectangle1495
+    nodeId="lsbcs_soj"
+    position="absolute"
+    width="24.5px"
+    height="24.5px"
+    centerX="50%"
+    centerY="52%"
+    aspectRatio="1"
+    borderRadius="3px"
+    <!-- background image URL, if you pass a new image url, the image will be uploaded to Framer -->
+    backgroundImage="https://framerusercontent.com/images/rxfc4YPiLQAlJNW9fb9tIw5cks.png"
+ />
+<Rectangle1497
+    nodeId="gUKGUemuG"
+    position="absolute"
+    width="24.5px"
+    height="24.5px"
+    centerX="92%"
+    centerY="52%"
+    aspectRatio="1"
+    borderRadius="3px"
+    <!-- background image URL, if you pass a new image url, the image will be uploaded to Framer -->
+    backgroundImage="https://framerusercontent.com/images/uINYiZIOIfZ0saiNNru5KxuoJac.png"
+ />
+<BhavikaRathore
+    nodeId="wgGFAeT1w"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    bottom="195.6810302734375px"
+    left="177.591796875px"
+    font="GF;IBM Plex Mono-500"
+>
+</BhavikaRathore>
+<UxDesigner
+    nodeId="qH0WSdbnx"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    bottom="143.7503662109375px"
+    left="177.591796875px"
+    font="GF;IBM Plex Mono-500"
+>
+</UxDesigner>
+<UnicornsThatStingBite
+    nodeId="bNvtIpQ4J"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    bottom="111.6986083984375px"
+    left="177.591796875px"
+    font="GF;IBM Plex Mono-500"
+>
+</UnicornsThatStingBite>
+<BachelorOfDesignInteractionDesign
+    nodeId="dAbuO0bn7"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    bottom="65.3177490234375px"
+    left="177.591796875px"
+    font="GF;IBM Plex Mono-500"
+>
+</BachelorOfDesignInteractionDesign>
+<Role
+    nodeId="D9TUJ4xXi"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    bottom="156.7503662109375px"
+    left="177.591796875px"
+    font="GF;IBM Plex Mono-regular"
+>
+</Role>
+<LoremIpsumDolorSitAmet
+    nodeId="yOGH280w9"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    bottom="184.3099365234375px"
+    left="177.591796875px"
+    font="GF;IBM Plex Mono-regular"
+>
+</LoremIpsumDolorSitAmet>
+<BelievesIn
+    nodeId="TrKApRZdm"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    bottom="123.3939208984375px"
+    left="177.591796875px"
+    font="GF;IBM Plex Mono-regular"
+>
+</BelievesIn>
+<Education
+    nodeId="Re6Lw9J0F"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    bottom="91.3177490234375px"
+    left="177.591796875px"
+    font="GF;IBM Plex Mono-regular"
+>
+</Education>
+<Bhavika
+    nodeId="SJ4yOQC_X"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    rotation="-3"
+    bottom="21.18558275513351px"
+    left="187.04610651172698px"
+    font="GF;Vujahday Script-regular"
+>
+</Bhavika>
+<Vector48
+    nodeId="iRGwV6_TV"
+    position="absolute"
+    width="142px"
+    height="3px"
+    bottom="26px"
+    left="179.5px"
+    svg="<svg width="142" height="3" viewBox="-1 -1 142 3" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 0.5H139.977" stroke="#16265A"/>
+</svg>
+"
+ />
+<Ellipse74
+    nodeId="DlD9DxajU"
+    position="absolute"
+    width="33.125px"
+    height="33.125px"
+    bottom="191.1165771484375px"
+    left="372.873046875px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(241, 85, 88, 1)"
+    borderRadius="100%"
+ />
+<Rathore
+    nodeId="giubaJQi7"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    rotation="-3"
+    bottom="24.06073647364974px"
+    left="252.93557238020003px"
+    font="GF;Vujahday Script-regular"
+>
+</Rathore>
+<Image126
+    nodeId="se5cv9HCL"
+    position="absolute"
+    width="105px"
+    height="197px"
+    bottom="8.096099853515625px"
+    left="325.8999137878418px"
+    <!-- background image URL, if you pass a new image url, the image will be uploaded to Framer -->
+    backgroundImage="https://framerusercontent.com/images/oo4lH8d71cIsnLCOJKPI54x9M0.png"
+ />
+<Image132
+    nodeId="USazMOqVM"
+    position="absolute"
+    width="155.81640625px"
+    height="130.52456665039062px"
+    bottom="67.72970581054688px"
+    left="0.859375px"
+    aspectRatio="1.194"
+    borderRadius="0px"
+    <!-- background image URL, if you pass a new image url, the image will be uploaded to Framer -->
+    backgroundImage="https://framerusercontent.com/images/QSkAPVKx4pgHNqFCWoNdDSck.png"
+ />
+<ParallaxFloating
+    nodeId="D7Deb0aBI"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="away"
+    distance="5"
+    smoothing="22"
+ />
+<Frame
+    nodeId="tkqX_WKKJ"
+    position="absolute"
+    width="78px"
+    height="134px"
+    bottom="40px"
+    left="520px"
+    overflow="clip"
+ />
+<ParallaxFloating
+    nodeId="CaFR9Lkih"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-53px"
+    left="30px"
+    enabled="true"
+    direction="away"
+    distance="24"
+    smoothing="22"
+ />
+<Rectangle1489
+    nodeId="j2D66MyMI"
+    position="absolute"
+    top="0px"
+    right="0px"
+    bottom="0px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(217, 217, 217, 1)"
+    borderRadius="0px"
+ />
+<Image126
+    nodeId="Mb1Cu4s45"
+    position="absolute"
+    width="76px"
+    height="131px"
+    centerX="50%"
+    centerY="50%"
+    <!-- background image URL, if you pass a new image url, the image will be uploaded to Framer -->
+    backgroundImage="https://framerusercontent.com/images/YF7oa9fZDt7VOaUG5Zl3ViSw.png"
+ />
+<Frame
+    nodeId="AcHE26e8U"
+    position="absolute"
+    width="107px"
+    top="91px"
+    bottom="79px"
+    left="546px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(255,255,255,1)"
+    borderWidth="1px"
+    borderStyle="solid"
+    borderColor="/Colors/Text"
+    overflow="clip"
+ />
+<ParallaxFloating
+    nodeId="pWMUDPglR"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="toward"
+    distance="14"
+    smoothing="22"
+ />
+<Rectangle1483
+    nodeId="hSAl21_pl"
+    position="absolute"
+    width="62.05078125px"
+    top="83px"
+    bottom="87px"
+    left="310px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(255,255,255,1)"
+    borderRadius="0px"
+ />
+<Stamp
+    nodeId="zeprYeG2O"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    centerX="51%"
+    centerY="48%"
+    font="GF;IBM Plex Sans-regular"
+>
+</Stamp>
+<ParallaxFloating
+    nodeId="NYkPcw25L"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="away"
+    distance="14"
+    smoothing="22"
+ />
+<Rectangle1487
+    nodeId="nLcy9H0Gz"
+    position="absolute"
+    width="72px"
+    height="30px"
+    bottom="81px"
+    left="24px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(255,255,255,1)"
+    borderRadius="0px"
+ />
+<Stamp
+    nodeId="VWzf1Gmvn"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    centerX="51%"
+    centerY="48%"
+    font="GF;IBM Plex Sans-regular"
+>
+</Stamp>
+<ParallaxFloating
+    nodeId="HbWLfLi72"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="toward"
+    distance="14"
+    smoothing="22"
+ />
+<Rectangle1490
+    nodeId="mC2L508Xe"
+    position="absolute"
+    width="69px"
+    height="30px"
+    bottom="253px"
+    left="594px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(255,255,255,1)"
+    borderRadius="0px"
+ />
+<ParallaxFloating
+    nodeId="IBRY8sCZ7"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="toward"
+    distance="14"
+    smoothing="22"
+ />
+<Stamp
+    nodeId="WO94rle2x"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    centerX="50%"
+    centerY="47%"
+    font="GF;IBM Plex Sans-regular"
+>
+</Stamp>
+<Rectangle1484
+    nodeId="Z76WXpS6K"
+    position="absolute"
+    width="86px"
+    top="284px"
+    bottom="-108px"
+    left="596px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(255,255,255,1)"
+    borderRadius="0px"
+ />
+<ParallaxFloating
+    nodeId="R3hKLMZab"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="away"
+    distance="14"
+    smoothing="22"
+ />
+<Stamp
+    nodeId="eA8CRazmA"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    centerX="51%"
+    centerY="48%"
+    font="GF;IBM Plex Sans-regular"
+>
+</Stamp>
+<Rectangle1485
+    nodeId="u4OszBEQQ"
+    position="absolute"
+    width="136px"
+    height="30px"
+    bottom="135px"
+    left="322px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(255,255,255,1)"
+    borderRadius="0px"
+ />
+<ParallaxFloating
+    nodeId="QboCc42DE"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="away"
+    distance="16"
+    smoothing="22"
+ />
+<Stamp
+    nodeId="Cv4otVR7N"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    centerX="51%"
+    centerY="48%"
+    font="GF;IBM Plex Sans-regular"
+>
+</Stamp>
+<Rectangle1486
+    nodeId="bDriPbrQt"
+    position="absolute"
+    width="114.212890625px"
+    height="29.9208984375px"
+    bottom="147px"
+    left="24px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(255,255,255,1)"
+    borderRadius="0px"
+ />
+<ParallaxFloating
+    nodeId="da78UOvTb"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="away"
+    distance="14"
+    smoothing="22"
+ />
+<Stamp
+    nodeId="HYnPtn7mw"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    centerX="51%"
+    centerY="48%"
+    font="GF;IBM Plex Sans-regular"
+>
+</Stamp>
+<Frame
+    nodeId="aGN6BKpAI"
+    position="absolute"
+    width="75px"
+    top="40px"
+    bottom="71px"
+    left="138px"
+    overflow="clip"
+ />
+<ParallaxFloating
+    nodeId="wZShrBHwX"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="toward"
+    distance="24"
+    smoothing="22"
+ />
+<Stamp
+    nodeId="Ok5bxfozi"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    centerX="51%"
+    centerY="48%"
+    font="GF;IBM Plex Sans-regular"
+>
+</Stamp>
+<Rectangle1488
+    nodeId="UkGQciRa_"
+    position="absolute"
+    top="0px"
+    right="0px"
+    bottom="0px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(252, 223, 223, 1)"
+    borderRadius="0px"
+ />
+<Image132
+    nodeId="QegTGbJk6"
+    position="absolute"
+    width="73px"
+    height="80px"
+    centerX="49%"
+    centerY="54%"
+    aspectRatio="0.914"
+    borderRadius="0px"
+    <!-- background image URL, if you pass a new image url, the image will be uploaded to Framer -->
+    backgroundImage="https://framerusercontent.com/images/3SSqy2WkGfXOrYieJ5tAqon1bMM.png"
+ />
+<Frame865
+    nodeId="BaCbIfTE9"
+    position="absolute"
+    width="1fr"
+    height="700px"
+    centerX="88%"
+    centerY="50%"
+    borderRadius="0px"
+    borderWidth="0px 0px 0px 0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    zIndex="1"
+    overflow="visible"
+    layout="stack"
+    gap="30px"
+    padding="30px 12px 40px 12px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<Rectangle1475
+    nodeId="bCCnpUDsg"
+    position="absolute"
+    width="85%"
+    height="1fr"
+    bottom="41.5px"
+    centerX="50%"
+    borderRadius="0px"
+    <!-- background image URL, if you pass a new image url, the image will be uploaded to Framer -->
+    backgroundImage="https://framerusercontent.com/images/rFH8LbxtYkfmo9WZXWaPDsKNjCs.png"
+    borderWidth="0.39px"
+    borderStyle="solid"
+    borderColor="/Colors/Text"
+ />
+<Rectangle1473
+    nodeId="KHBBZLg15"
+    position="absolute"
+    width="85%"
+    height="1fr"
+    top="118.5px"
+    centerX="50%"
+    borderRadius="0px"
+    <!-- background image URL, if you pass a new image url, the image will be uploaded to Framer -->
+    backgroundImage="https://framerusercontent.com/images/fUjJ1JllAQlNfeRWb2TjQYgKR0.png"
+    borderWidth="0.39px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+ />
+<Rectangle1474
+    nodeId="PV3rTh4Rp"
+    position="absolute"
+    width="85%"
+    height="1fr"
+    centerX="50%"
+    centerY="54%"
+    borderRadius="0px"
+    <!-- background image URL, if you pass a new image url, the image will be uploaded to Framer -->
+    backgroundImage="https://framerusercontent.com/images/F6RRGOdlf6q76pGz6eMnFXXQEU.png"
+    borderWidth="0.39px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+ />
+<ContactGrid
+    nodeId="usB726dq_"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    centerX="0%"
+    centerY="0%"
+    <!-- the component id this instance uses -->
+    componentId="uuAoNN3OV"
+    variant="SqC1upCkv"
+ />
+<Screenshot20260621At123519Pm
+    nodeId="gi78WxXZr"
+    position="absolute"
+    width="356px"
+    height="335px"
+    top="830px"
+    left="-427px"
+    aspectRatio="1.063"
+    <!-- background image URL, if you pass a new image url, the image will be uploaded to Framer -->
+    backgroundImage="https://framerusercontent.com/images/fIm0xSgFBUOODmDwDySKs17af38.png"
+    overflow="visible"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Desktop2
+    nodeId="m7x8vjKEL"
+    position="absolute"
+    width="1200px"
+    height="fit-content"
+    top="0px"
+    left="1465px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    overflow="clip"
+    layout="stack"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Tablet
+    nodeId="tP912Yqto"
+    position="absolute"
+    width="774px"
+    height="fit-content"
+    top="0px"
+    left="2765px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    overflow="clip"
+    layout="stack"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Phone
+    nodeId="I2YmS5mz7"
+    position="absolute"
+    width="615px"
+    height="fit-content"
+    top="0px"
+    left="3639px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    overflow="clip"
+    layout="stack"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Iphones
+    nodeId="z6Z_92zxM"
+    position="absolute"
+    width="390px"
+    height="fit-content"
+    top="0px"
+    left="4354px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    overflow="clip"
+    layout="stack"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />

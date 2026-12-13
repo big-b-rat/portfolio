@@ -1,0 +1,23 @@
+<Variant2
+    nodeId="hJxaXWkMn"
+    position="absolute"
+    width="229.5px"
+    height="46px"
+    top="0px"
+    left="329.5px"
+    link="https://drive.google.com/file/d/1sJP7hzCwSzRk9RaClSENRd0o0TWRFrei/view?usp=drive_link"
+    linkOpenInNewTab="true"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    borderRadius="0px"
+    borderWidth="0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    overflow="visible"
+    layout="stack"
+    gap="5px"
+    padding="12.994694709777832px 31.558544158935547px 12.994694709777832px 31.558544158935547px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />

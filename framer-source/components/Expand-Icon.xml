@@ -1,0 +1,84 @@
+<ExpandIcon nodeId="wf4AZFn2b" />
+<Variant1
+    nodeId="xU0qeTpnE"
+    position="absolute"
+    width="21px"
+    height="21px"
+    top="0px"
+    left="0px"
+    borderRadius="0px"
+    borderWidth="0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    overflow="visible"
+ />
+<Horizontal
+    nodeId="pT1vEsbiu"
+    position="absolute"
+    width="1px"
+    height="12px"
+    rotation="-90"
+    centerX="48%"
+    centerY="48%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgb(0, 0, 0)"
+    overflow="hidden"
+ />
+<Vertical
+    nodeId="jautrsBR_"
+    position="absolute"
+    width="1px"
+    height="12px"
+    rotation="-180"
+    centerX="48%"
+    centerY="48%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgb(0, 0, 0)"
+    overflow="hidden"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Variant1
+    nodeId="RyXt4ur0d"
+    position="absolute"
+    width="21px"
+    height="21px"
+    top="46px"
+    left="1px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Deselected"
+    borderRadius="0px"
+    borderWidth="0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Selected"
+    overflow="visible"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Variant2
+    nodeId="GgpjTx15G"
+    position="absolute"
+    width="21px"
+    height="21px"
+    top="0px"
+    left="120px"
+    borderRadius="0px"
+    borderWidth="0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    overflow="visible"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Variant2
+    nodeId="f4cEI2HHe"
+    position="absolute"
+    width="21px"
+    height="21px"
+    top="120px"
+    left="120px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Deselected"
+    borderRadius="0px"
+    borderWidth="0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Selected"
+    overflow="visible"
+ />

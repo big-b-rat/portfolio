@@ -1,0 +1,15 @@
+<Desktop4
+    nodeId="BMAKpp7L6"
+    position="absolute"
+    width="1200px"
+    height="800px"
+    top="0px"
+    left="3900px"
+    overflow="clip"
+    layout="stack"
+    gap="8px"
+    padding="80px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />

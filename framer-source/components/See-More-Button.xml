@@ -1,0 +1,311 @@
+<SeeMoreButton nodeId="pbyiaFgQF" />
+<Variant1
+    nodeId="VsbGpM2fT"
+    position="absolute"
+    width="fit-content"
+    height="64px"
+    top="0px"
+    left="0px"
+    link="https://www.figma.com/proto/QPurmYWdVfrHe37IzG6LpR/Stylforge-Case-Study?node-id=0-13&p=f&viewport=619%2C163%2C0.03&t=ImZoMBdyZelUsp8y-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1"
+    linkOpenInNewTab="true"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(252, 254, 255, 0)"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    padding="21px 16px 21px 16px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<Frame
+    nodeId="Jg1Y4LGjO"
+    position="absolute"
+    width="21px"
+    height="21px"
+    right="4px"
+    centerY="50%"
+    aspectRatio="1"
+    overflow="visible"
+ />
+<ArrowUpRight
+    nodeId="OwnQEH59X"
+    position="absolute"
+    height="23px"
+    top="-3px"
+    right="-5px"
+    left="3px"
+    fICyAUQY1="rgb(20, 39, 77)"
+    lKf_CQTz5="1.5"
+    BKVe8Pgvw="1"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Variant1
+    nodeId="Q7JlbLwyu"
+    position="absolute"
+    width="fit-content"
+    height="64px"
+    top="164px"
+    left="0px"
+    link="https://www.figma.com/proto/QPurmYWdVfrHe37IzG6LpR/Stylforge-Case-Study?node-id=0-13&p=f&viewport=619%2C163%2C0.03&t=ImZoMBdyZelUsp8y-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1"
+    linkOpenInNewTab="true"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Deselected"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    padding="21px 16px 21px 16px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<SeeMore
+    nodeId="BBldUoB1k"
+    position="absolute"
+    width="fit-content"
+    height="22px"
+    top="21px"
+    left="10px"
+    <!-- project text style path, always starts with / -->
+    inlineTextStyle="/Text Styles/Heading 4"
+>
+</SeeMore>
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Variant2
+    nodeId="GB4_7aXKP"
+    position="absolute"
+    width="fit-content"
+    height="64px"
+    top="0px"
+    left="227px"
+    link="https://www.figma.com/proto/yJVXk6MAP0MomFqN5kwxaD/Untitled?node-id=1-1560&viewport=550%2C179%2C0.21&t=TAxdq9gObdi8Unql-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1"
+    linkOpenInNewTab="true"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(252, 254, 255, 0)"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    padding="21px 16px 21px 16px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Variant2
+    nodeId="aomZRWqW2"
+    position="absolute"
+    width="fit-content"
+    height="64px"
+    top="164px"
+    left="227px"
+    link="https://www.figma.com/proto/yJVXk6MAP0MomFqN5kwxaD/Untitled?node-id=1-1560&viewport=550%2C179%2C0.21&t=TAxdq9gObdi8Unql-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1"
+    linkOpenInNewTab="true"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Deselected"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    padding="21px 16px 21px 16px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Variant3
+    nodeId="rn47FLK4N"
+    position="absolute"
+    width="fit-content"
+    height="64px"
+    top="0px"
+    left="453.5px"
+    linkOpenInNewTab="true"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    padding="21px 16px 21px 16px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Variant4
+    nodeId="Us1JmVfYI"
+    position="absolute"
+    width="fit-content"
+    height="64px"
+    top="0px"
+    left="680px"
+    link="https://www.figma.com/proto/yJVXk6MAP0MomFqN5kwxaD/Untitled?node-id=1-1560&viewport=550%2C179%2C0.21&t=TAxdq9gObdi8Unql-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1"
+    linkOpenInNewTab="true"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(252, 254, 255, 0)"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    padding="21px 16px 21px 16px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Suave
+    nodeId="pABZqN1BQ"
+    position="absolute"
+    width="fit-content"
+    height="64px"
+    top="0px"
+    left="906.5px"
+    link="https://www.figma.com/proto/M0lOD2kB3iZZgKPz1E8Z7X/Suave?node-id=1-17&viewport=-229%2C1427%2C0.21&t=wfGnjEWbORrhShS8-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1"
+    linkOpenInNewTab="true"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(252, 254, 255, 0)"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    padding="21px 16px 21px 16px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Variant6
+    nodeId="lilYPBW87"
+    position="absolute"
+    width="126.5px"
+    height="64px"
+    top="0px"
+    left="1133px"
+    link="https://doddtu-studentportfolio.framer.website/"
+    linkOpenInNewTab="true"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(252, 254, 255, 0)"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    padding="21px 16px 21px 16px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Suave
+    nodeId="I7cvO3hYs"
+    position="absolute"
+    width="fit-content"
+    height="64px"
+    top="164px"
+    left="906.5px"
+    link="https://www.figma.com/proto/M0lOD2kB3iZZgKPz1E8Z7X/Suave?node-id=1-17&viewport=-229%2C1427%2C0.21&t=wfGnjEWbORrhShS8-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1"
+    linkOpenInNewTab="true"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Deselected"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    padding="21px 16px 21px 16px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Variant6
+    nodeId="yHTJI6Eur"
+    position="absolute"
+    width="126.5px"
+    height="64px"
+    top="164px"
+    left="1133px"
+    link="https://doddtu-studentportfolio.framer.website/"
+    linkOpenInNewTab="true"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Deselected"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    padding="21px 16px 21px 16px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Variant7
+    nodeId="E3rdboKDd"
+    position="absolute"
+    width="fit-content"
+    height="64px"
+    top="0px"
+    left="1359.5px"
+    link="https://www.figma.com/proto/qW3dnwd64i19jgVKqWIvTR/VLE-Playbook?node-id=1-2&viewport=501%2C155%2C0.08&t=o8DIonieNhJFFeEf-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1"
+    linkOpenInNewTab="true"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(252, 254, 255, 0)"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    padding="21px 16px 21px 16px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Vle
+    nodeId="pF6j1619u"
+    position="absolute"
+    width="fit-content"
+    height="64px"
+    top="0px"
+    left="1586px"
+    link="https://www.figma.com/proto/qW3dnwd64i19jgVKqWIvTR/VLE-Playbook?node-id=1-2&viewport=501%2C155%2C0.08&t=o8DIonieNhJFFeEf-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1"
+    linkOpenInNewTab="true"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(252, 254, 255, 0)"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    padding="21px 16px 21px 16px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Vle
+    nodeId="ozuN_MiF3"
+    position="absolute"
+    width="fit-content"
+    height="64px"
+    top="164px"
+    left="1586px"
+    link="https://www.figma.com/proto/qW3dnwd64i19jgVKqWIvTR/VLE-Playbook?node-id=1-2&viewport=501%2C155%2C0.08&t=o8DIonieNhJFFeEf-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1"
+    linkOpenInNewTab="true"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Deselected"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    padding="21px 16px 21px 16px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Variant7
+    nodeId="UTeENI0wg"
+    position="absolute"
+    width="fit-content"
+    height="64px"
+    top="164px"
+    left="1359.5px"
+    link="https://www.figma.com/proto/qW3dnwd64i19jgVKqWIvTR/VLE-Playbook?node-id=1-2&viewport=501%2C155%2C0.08&t=o8DIonieNhJFFeEf-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1"
+    linkOpenInNewTab="true"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Deselected"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    padding="21px 16px 21px 16px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />

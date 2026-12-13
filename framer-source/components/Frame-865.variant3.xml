@@ -1,0 +1,16 @@
+<Variant3
+    nodeId="bHJ8Nbimh"
+    position="absolute"
+    width="298.5px"
+    height="fit-content"
+    top="0px"
+    left="797px"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    gap="30px"
+    padding="25px 12px 40px 12px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />

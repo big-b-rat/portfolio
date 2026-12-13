@@ -1,0 +1,155 @@
+<Button nodeId="d0V_F1t4s" />
+<Default
+    nodeId="RW4LUkUoN"
+    position="absolute"
+    width="240px"
+    height="40px"
+    top="0px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgb(51, 51, 51)"
+    borderRadius="10px"
+    overflow="visible"
+    layout="stack"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<Conic
+    nodeId="nw7faIr4C"
+    position="absolute"
+    top="0px"
+    right="0px"
+    bottom="0px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="#4cf"
+    borderRadius="0px"
+    overflow="visible"
+ />
+<Rounding
+    nodeId="mY6xsijA7"
+    position="absolute"
+    width="2px"
+    height="2px"
+    top="0px"
+    centerX="50%"
+    aspectRatio="1"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgb(255, 255, 255)"
+    borderRadius="1px"
+    overflow="visible"
+ />
+<Submit
+    nodeId="ALoAFbvNN"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    centerX="50%"
+    centerY="50%"
+    font="Inter-SemiBold"
+>
+</Submit>
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Default
+    nodeId="IRlfN0i0S"
+    position="absolute"
+    width="240px"
+    height="40px"
+    top="140px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(51, 51, 51, 0.85)"
+    borderRadius="10px"
+    overflow="visible"
+    layout="stack"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Loading
+    nodeId="rcQ6cVVVQ"
+    position="absolute"
+    width="240px"
+    height="40px"
+    top="0px"
+    left="340px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgb(51, 51, 51)"
+    borderRadius="10px"
+    overflow="visible"
+    layout="stack"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Default
+    nodeId="jh9v0YNhq"
+    position="absolute"
+    width="240px"
+    height="40px"
+    top="280px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgb(51, 51, 51)"
+    borderRadius="10px"
+    overflow="visible"
+    layout="stack"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Disabled
+    nodeId="Cy7v6JLUs"
+    opacity="0.5"
+    position="absolute"
+    width="240px"
+    height="40px"
+    top="0px"
+    left="680px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgb(51, 51, 51)"
+    borderRadius="10px"
+    overflow="visible"
+    layout="stack"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Success
+    nodeId="DQ4NMftFq"
+    position="absolute"
+    width="240px"
+    height="40px"
+    top="0px"
+    left="1020px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgb(51, 51, 51)"
+    borderRadius="10px"
+    overflow="visible"
+    layout="stack"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<!-- This is a non-primary variant. To see children inside, call getNodeXml again on this nodeId. -->
+<Error
+    nodeId="jg6fOXXmO"
+    position="absolute"
+    width="240px"
+    height="40px"
+    top="0px"
+    left="1360px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(255, 34, 68, 0.15)"
+    borderRadius="10px"
+    overflow="visible"
+    layout="stack"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />

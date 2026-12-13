@@ -1,0 +1,23 @@
+<Variant1
+    nodeId="LowfH0QNC"
+    position="absolute"
+    width="113.5px"
+    height="fit-content"
+    top="142.5px"
+    left="0px"
+    link="https://www.linkedin.com/in/bhavika-rathore-bh4v1k4/"
+    linkOpenInNewTab="true"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Selected"
+    borderRadius="0px"
+    borderWidth="0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Black"
+    overflow="visible"
+    layout="stack"
+    gap="4px"
+    padding="12px 16px 12px 16px"
+    stackDirection="horizontal"
+    stackDistribution="start"
+    stackAlignment="center"
+ />

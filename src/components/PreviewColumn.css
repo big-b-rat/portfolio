@@ -1,0 +1,30 @@
+.preview {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 30px;
+    width: 100%;
+    padding: 25px 12px 40px;
+}
+.preview__frame {
+    width: 85%;
+    height: 211px;
+    overflow: hidden;
+}
+.preview__media {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transition: opacity 0.25s ease;
+}
+.preview__media[data-shown="true"] {
+    opacity: 1;
+}
+@media (prefers-reduced-motion: reduce) {
+    .preview__media {
+        transition: none;
+    }
+}

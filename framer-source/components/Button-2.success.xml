@@ -1,0 +1,20 @@
+<Success
+    nodeId="PaWGKJ6jG"
+    position="absolute"
+    width="fit-content"
+    height="40px"
+    top="0px"
+    left="1020px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Deselected"
+    borderRadius="0px"
+    borderWidth="0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Text"
+    overflow="visible"
+    layout="stack"
+    padding="12px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />

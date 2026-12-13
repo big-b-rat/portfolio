@@ -1,0 +1,118 @@
+<Desktop
+    nodeId="Dh7FtmZAd"
+    position="absolute"
+    width="1200px"
+    height="fit-content"
+    top="0px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    overflow="clip"
+    layout="stack"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<Frame
+    nodeId="Hv6Etet01"
+    position="absolute"
+    width="1fr"
+    height="1fr"
+    top="0px"
+    left="0px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/Deselected"
+ />
+<Frame
+    nodeId="VwtliPajB"
+    position="absolute"
+    width="471px"
+    height="108px"
+    centerX="50%"
+    centerY="51%"
+    overflow="clip"
+ />
+<ParallaxFloating
+    nodeId="AAnx39xjl"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="-54px"
+    left="28px"
+    enabled="true"
+    direction="away"
+    distance="46"
+    smoothing="13"
+ />
+<Hbnbjnbjnk
+    nodeId="CKhfBUsQ4"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    centerX="50%"
+    centerY="50%"
+    font="Inter"
+>
+</Hbnbjnbjnk>
+<NavBar
+    nodeId="SWdFCiqIW"
+    position="absolute"
+    width="1fr"
+    height="83px"
+    centerX="50%"
+    centerY="99%"
+    <!-- the component id this instance uses -->
+    componentId="MndnMMbiq"
+    variant="T5aM4rDI5"
+ />
+<Rayo02Hero
+    nodeId="tlNHT3VyW"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    centerX="50%"
+    centerY="35%"
+    <!-- the component id this instance uses -->
+    componentId="FaGO4hv"
+    revealDelay="1750"
+    caption1="Powering next gen projects."
+    caption2="No creative limits."
+    captionColor="rgb(20, 39, 77)"
+    captionMutedColor="rgb(241, 95, 95)"
+    captionFontSize="24"
+    row1="["Innovations","Creativity"]"
+    row2="["Experience","Competence","Passion"]"
+    row3="["UI/UX"]"
+    row4="["Development"]"
+    showScroll="true"
+    scrollText="Scroll"
+    linksNewTab="true"
+    marquee="https://framerusercontent.com/images/SdXpPjDkNokv8lzWe5PcYnoTvc.jpeg"
+ />
+<Stack
+    nodeId="uaKqTaKMx"
+    position="absolute"
+    width="1fr"
+    height="161px"
+    centerX="50%"
+    centerY="96%"
+    overflow="clip"
+    layout="stack"
+    gap="10px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<ScrollingArrow
+    nodeId="WRYkyvFYJ"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="5073px"
+    left="1585px"
+    color="rgb(0, 0, 0)"
+    startHeight="200"
+    thickness="2"
+    headSize="20"
+    scale="1"
+ />

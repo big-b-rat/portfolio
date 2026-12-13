@@ -1,0 +1,221 @@
+/* ---------- Design tokens (Framer colour + text styles) ---------- */
+:root {
+    --c-selected: rgb(241, 95, 95); /* Selected  #F15F5F */
+    --c-deselected: rgb(243, 145, 145); /* Deselected #F39191 */
+    --c-border: rgb(184, 59, 59); /* "Black" — the border red */
+    --c-bg: rgb(244, 241, 237); /* White / Card — cream */
+    --c-text: rgb(20, 39, 77); /* navy */
+    --c-text-soft: rgb(46, 66, 105); /* tag labels */
+    --c-ink: rgb(22, 38, 89); /* mono paragraphs, icons */
+    --c-hero-accent: rgb(240, 86, 86); /* marquee */
+    --c-grid: rgb(240, 217, 212); /* contact board grid lines */
+
+    --f-heading: "Nohemi", "Helvetica Neue", Arial, sans-serif;
+    --f-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
+    --f-body: "IBM Plex Sans", "Helvetica Neue", Arial, sans-serif;
+
+    --hair: 0.5px; /* Framer's sub-pixel borders (0.39–0.75px) */
+    --nav-h: 83px;
+    --edge: 29px; /* page gutter used by nav, hero and footer */
+
+    --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    /* the live site hides the page scrollbar */
+    scrollbar-width: none;
+}
+html::-webkit-scrollbar {
+    display: none;
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    background: var(--c-bg);
+    color: var(--c-text);
+    font-family: var(--f-body);
+    font-size: 16px;
+    line-height: 1.4;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p {
+    margin: 0;
+    font-weight: inherit;
+    font-size: inherit;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    font: inherit;
+    color: inherit;
+    background: none;
+    border: 0;
+    padding: 0;
+    margin: 0;
+    border-radius: 0;
+    cursor: pointer;
+    -webkit-tap-highlight-color: transparent;
+}
+
+input,
+textarea {
+    font: inherit;
+    color: inherit;
+    background: none;
+    border: 0;
+    border-radius: 0;
+    margin: 0;
+    padding: 0;
+    outline: 0;
+}
+
+img,
+video {
+    display: block;
+    max-width: none;
+}
+
+/* set by the inline script in index.html, cleared when the loader mounts */
+html.intro-pending body {
+    background: var(--c-deselected);
+}
+
+::selection {
+    background: var(--c-selected);
+    color: var(--c-bg);
+}
+
+:focus-visible {
+    outline: 2px solid var(--c-text);
+    outline-offset: 2px;
+}
+
+/* A fine pointer gets the custom cursor component instead of the system one. */
+@media (hover: hover) and (pointer: fine) {
+    html.has-custom-cursor,
+    html.has-custom-cursor * {
+        cursor: none !important;
+    }
+}
+
+/* ---------- Hairline borders ----------
+   Framer draws borders on an ::after overlay so they never change layout.
+   .b does the same; set which sides with the modifiers. */
+.b {
+    position: relative;
+    /* reset per element: custom properties inherit, and a parent's sides must not leak into nested .b boxes */
+    --bt: 0;
+    --br: 0;
+    --bb: 0;
+    --bl: 0;
+}
+.b::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-style: solid;
+    border-color: var(--bc, var(--c-border));
+    border-width: var(--bt, 0) var(--br, 0) var(--bb, 0) var(--bl, 0);
+    pointer-events: none;
+}
+.b-all {
+    --bt: var(--hair);
+    --br: var(--hair);
+    --bb: var(--hair);
+    --bl: var(--hair);
+}
+.b-t {
+    --bt: var(--hair);
+}
+.b-b {
+    --bb: var(--hair);
+}
+.b-x {
+    --bl: var(--hair);
+    --br: var(--hair);
+}
+.b-r {
+    --br: var(--hair);
+}
+
+/* ---------- Text styles ---------- */
+.t-h1 {
+    /* Heading 1 — the name in the nav */
+    font-family: var(--f-heading);
+    font-weight: 300;
+    font-size: 20px;
+    line-height: 1.32;
+    letter-spacing: 0.01em;
+    color: var(--c-text);
+}
+.t-h4 {
+    /* Heading 4 — buttons */
+    font-family: var(--f-heading);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.32;
+    letter-spacing: 0.01em;
+    color: var(--c-text);
+}
+.t-h6 {
+    /* Heading 6 — uppercase mono labels */
+    font-family: var(--f-mono);
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 1.32;
+    letter-spacing: -0.01em;
+    text-transform: uppercase;
+    color: var(--c-text);
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* Section label box ("DETAILS", "WORK", "PREVIEW", "CONTACT") */
+.label-box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 122px;
+    padding: 12px 20px;
+    white-space: pre;
+}
+
+/* Honeypot field: off-screen for people, visible to naive bots */
+.hp-field {
+    position: absolute;
+    left: -9999px;
+    width: 1px;
+    height: 1px;
+    opacity: 0;
+    pointer-events: none;
+}

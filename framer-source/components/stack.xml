@@ -1,0 +1,179 @@
+<Stack nodeId="FS8lllaZx" />
+<Variant1
+    nodeId="Q8VVvMyVt"
+    position="absolute"
+    width="925px"
+    height="1653px"
+    top="0px"
+    left="0px"
+    overflow="clip"
+ />
+<Frame863
+    nodeId="c0ccFtDK_"
+    position="absolute"
+    width="68%"
+    height="fit-content"
+    top="0px"
+    left="0.5px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(255, 255, 255, 1)"
+    borderRadius="0px"
+    overflow="hidden"
+    layout="stack"
+    gap="53px"
+    padding="36px 50px 36px 50px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<Frame862
+    nodeId="LWx_OhC9u"
+    position="absolute"
+    width="100%"
+    height="fit-content"
+    top="36px"
+    left="50px"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    gap="31px"
+    padding="0px 0px 32px 0px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<Frame846
+    nodeId="dEoABj16m"
+    position="absolute"
+    width="122px"
+    height="fit-content"
+    top="0px"
+    left="225px"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    gap="48px"
+    padding="12px 20px 12px 20px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<Work
+    nodeId="G9VtSQJh7"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="12px"
+    left="35.5px"
+    font="GF;Poppins-regular"
+>
+</Work>
+<ProjectPreview
+    nodeId="JwCfXg_40"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    centerX="50%"
+    centerY="0%"
+    <!-- the component id this instance uses -->
+    componentId="a_pPYIPRr"
+    variant="JNVuOMwsr"
+ />
+<ProjectPreview
+    nodeId="soXH2NGjV"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    centerX="50%"
+    centerY="0%"
+    <!-- the component id this instance uses -->
+    componentId="a_pPYIPRr"
+    variant="JNVuOMwsr"
+ />
+<ProjectPreview
+    nodeId="Y493yOBLB"
+    position="absolute"
+    width="1fr"
+    height="fit-content"
+    centerX="50%"
+    centerY="0%"
+    <!-- the component id this instance uses -->
+    componentId="a_pPYIPRr"
+    variant="JNVuOMwsr"
+ />
+<Frame844
+    nodeId="v2Y3nArSJ"
+    position="absolute"
+    width="122px"
+    height="fit-content"
+    top="1531px"
+    left="225px"
+    borderRadius="0px"
+    overflow="visible"
+    layout="stack"
+    gap="48px"
+    padding="12px 20px 12px 20px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
+<ViewMore
+    nodeId="dTJHZPY1K"
+    position="absolute"
+    width="fit-content"
+    height="fit-content"
+    top="12px"
+    left="8px"
+    font="GF;Poppins-regular"
+>
+</ViewMore>
+<Frame865
+    nodeId="Io4i9BOOe"
+    position="absolute"
+    width="298.5px"
+    height="800px"
+    top="0px"
+    right="0px"
+    borderRadius="0px"
+    zIndex="1"
+    overflow="visible"
+    layout="stack"
+    gap="10px"
+    padding="36px 12px 36px 12px"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="center"
+ />
+<Rectangle1473
+    nodeId="XJWm8OJl1"
+    position="absolute"
+    width="85%"
+    height="247px"
+    top="36px"
+    centerX="50%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(217, 217, 217, 1)"
+    borderRadius="0px"
+ />
+<Rectangle1474
+    nodeId="G_PH7IKPE"
+    position="absolute"
+    width="85%"
+    height="247px"
+    centerX="50%"
+    centerY="50%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(217, 217, 217, 1)"
+    borderRadius="0px"
+ />
+<Rectangle1475
+    nodeId="Ld2Mvqx8A"
+    position="absolute"
+    width="85%"
+    height="247px"
+    bottom="36px"
+    centerX="50%"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(217, 217, 217, 1)"
+    borderRadius="0px"
+ />

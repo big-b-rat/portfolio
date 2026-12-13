@@ -1,0 +1,16 @@
+<Mobile
+    nodeId="Yz0SOeb8d"
+    position="absolute"
+    width="615px"
+    height="fit-content"
+    top="0px"
+    left="3769px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="/Colors/White"
+    borderRadius="0px"
+    overflow="hidden"
+    layout="stack"
+    stackDirection="vertical"
+    stackDistribution="start"
+    stackAlignment="start"
+ />

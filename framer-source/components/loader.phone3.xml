@@ -1,0 +1,15 @@
+<Phone3
+    nodeId="EaRaLjvkv"
+    position="absolute"
+    width="390px"
+    height="800px"
+    top="1342px"
+    left="1110px"
+    overflow="clip"
+    layout="stack"
+    gap="8px"
+    padding="80px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />

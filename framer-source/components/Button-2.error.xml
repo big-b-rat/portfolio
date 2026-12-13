@@ -1,0 +1,20 @@
+<Error
+    nodeId="bNAhRGoXq"
+    position="absolute"
+    width="fit-content"
+    height="40px"
+    top="0px"
+    left="1360px"
+    <!-- background color string or project color style path (if starts with /) -->
+    backgroundColor="rgba(255, 34, 68, 0.15)"
+    borderRadius="0px"
+    borderWidth="0.5px"
+    borderStyle="solid"
+    borderColor="/Colors/Text"
+    overflow="visible"
+    layout="stack"
+    padding="12px"
+    stackDirection="horizontal"
+    stackDistribution="center"
+    stackAlignment="center"
+ />
