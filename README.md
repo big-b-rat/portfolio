@@ -39,10 +39,14 @@ Serves the built `dist/` on http://localhost:4173.
 
 ## Deploy
 
+**Live:** https://vika-rat.github.io/portfolio/ (GitHub Pages, served from the `gh-pages` branch).
+
+To publish changes: `npm run deploy`. It builds with `BASE_PATH=/portfolio/` and force-pushes `dist/` to `gh-pages`, and Pages updates about a minute later. Pushing to `main` does **not** redeploy.
+
 `dist/` is a plain static site. Upload it to any static host (Netlify, Vercel, Cloudflare Pages, GitHub Pages, S3, …) with build command `npm run build` and output directory `dist`.
 
 - `/home` and `/about` exist as real files, so deep links work without rewrite rules. `404.html` covers hosts that fall back to it.
-- The site assumes it is served from the domain root. For a sub-path (for example `user.github.io/portfolio/`), set `base` in `vite.config.ts` and `basename` on `BrowserRouter` in `src/App.tsx`, and update the `/assets/...` paths in `index.html` and `src/styles/fonts.css`.
+- The base path comes from the `BASE_PATH` env var (default `/`). Assets, CSS `url()`s and the router `basename` all follow it, so another host or sub-path only needs a different `BASE_PATH` at build time.
 
 ## What is stubbed
 

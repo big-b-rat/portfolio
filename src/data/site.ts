@@ -1,6 +1,6 @@
 /** Site-wide copy, links and project data. Copy is taken verbatim from the live site. */
 
-export const asset = (file: string) => `/assets/${file}`
+export const asset = (file: string) => `${import.meta.env.BASE_URL}assets/${file}`
 
 export const LINKS = {
     email: "mailto:bhavika.rathore175@gmail.com",

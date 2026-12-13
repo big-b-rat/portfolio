@@ -7,6 +7,7 @@
     "dev": "vite",
     "build": "tsc --noEmit && vite build && node scripts/postbuild.mjs",
     "preview": "vite preview",
+    "deploy": "BASE_PATH=/portfolio/ npm run build && node scripts/deploy-pages.mjs",
     "capture": "node scripts/capture.mjs",
     "compare": "node scripts/compare.mjs",
     "smoke": "node scripts/smoke.mjs"
