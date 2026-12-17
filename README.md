@@ -39,7 +39,7 @@ Serves the built `dist/` on http://localhost:4173.
 
 ## Deploy
 
-**Live:** https://vika-rat.github.io/portfolio/ (GitHub Pages, served from the `gh-pages` branch).
+**Live:** https://big-b-rat.github.io/portfolio/ (GitHub Pages, served from the `gh-pages` branch).
 
 To publish changes: `npm run deploy`. It builds with `BASE_PATH=/portfolio/` and force-pushes `dist/` to `gh-pages`, and Pages updates about a minute later. Pushing to `main` does **not** redeploy.
 
