@@ -1,10 +1,13 @@
 import type { Project } from "../data/site"
 import { asset } from "../data/site"
+import { track } from "../lib/analytics"
 import { ArrowUpRight } from "./icons"
 import "./ProjectCard.css"
 
 type ProjectCardProps = {
     project: Project
+    /** 1-based place in the Work list; the first card also sends its own analytics event. */
+    position: number
     /** Called with the project while the card is hovered/focused, and null when it is left. */
     onActiveChange?: (project: Project | null) => void
 }
@@ -16,14 +19,20 @@ const CtaArrow = () => (
 )
 
 /** One case-study card: numbered cover, title + call to action, description. The whole card is a link. */
-export default function ProjectCard({ project, onActiveChange }: ProjectCardProps) {
+export default function ProjectCard({ project, position, onActiveChange }: ProjectCardProps) {
     const { cover } = project
+    const onOpen = () => {
+        track("open_case_study", { project_name: project.title, position })
+        if (position === 1) track("open_first_case_study", { project_name: project.title })
+    }
     return (
         <a
             className="pcard"
             href={project.href}
             target="_blank"
             rel="noopener noreferrer"
+            onClick={onOpen}
+            onAuxClick={(e) => e.button === 1 && onOpen()}
             onMouseEnter={() => onActiveChange?.(project)}
             onMouseLeave={() => onActiveChange?.(null)}
             onFocus={() => onActiveChange?.(project)}

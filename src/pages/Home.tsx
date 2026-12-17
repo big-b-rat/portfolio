@@ -43,8 +43,8 @@ export default function Home({ withIntro = false }: HomeProps) {
                             <h2 className="t-h6">Work</h2>
                         </div>
                         <div className="work__list">
-                            {projects.map((p) => (
-                                <ProjectCard key={p.id} project={p} onActiveChange={setActiveProject} />
+                            {projects.map((p, i) => (
+                                <ProjectCard key={p.id} project={p} position={i + 1} onActiveChange={setActiveProject} />
                             ))}
                             <a className="work__more b b-all t-h4" href={LINKS.behance} target="_blank" rel="noopener noreferrer">
                                 View Behance Projects
