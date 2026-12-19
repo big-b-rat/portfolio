@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Bhavika Rathore · The desk</title>
+<meta name="claude:search" content="The opening view of a designer's portfolio: a closed kraft case file lying on a messy desk seen from above, among a laptop, glasses, pens, a newspaper, notepads, a red camera, an earphone case and photos. Clicking the file pushes everything else off the desk, moves in on the file and opens it." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700;800&family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&family=Reenie+Beanie&display=swap" rel="stylesheet" />
+<style>
+:root { --ink: #211c18; --cream: #f8f4ea; --white: #fdfcf8; --yellow: #ffd62a; --red: #b3271c; --desk: #3b2218; --plain: #fbfaf6; --shc: 52,38,22; --grade: none;
+  --grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .25  0 0 0 0 .18  0 0 0 0 .1  0 0 0 .11 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>"); }
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; overflow: hidden; background: var(--desk); color: var(--ink); font-family: "Albert Sans", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+img { display: block; }
+.caps { font-weight: 600; letter-spacing: .13em; text-transform: uppercase; }
+/* The desk is a 1440 x 900 board, first laid out in Figma (frame "Final"), scaled to cover the window. */
+/* The desk fills the window. #pan holds everything and shifts a few pixels with the pointer; it is a little bigger than the window so its edges never show. */
+.desk { position: fixed; inset: 0; overflow: hidden; }
+#pan { position: absolute; inset: -26px; }
+.wood, #fgwrap { will-change: translate; }
+#stage { position: absolute; left: 26px; top: 26px; right: 26px; bottom: 26px; }
+#stage > .lamp, #stage > .falloff, #stage > .wash, #stage > .grainall, #stage > .dark, #stage > .torchwrap, #stage > .off { inset: -26px; }
+#fgwrap { position: absolute; left: 0; top: 0; width: 0; height: 0; transform-origin: 0 0; }
+/* LIGHT. One lamp, above the top left corner. Three things follow from it:
+   1. every object throws its shadow down and to the right, and how far depends on how tall the object is (set per object in the list below);
+   2. the desk is brightest near the lamp and falls off towards the bottom right (.lamp and .falloff);
+   3. the objects are graded to the same warmth, so cut-outs from different photos sit in one light (--grade). */
+/* the desk itself: a photograph of a walnut top, grain running left to right */
+.wood { position: absolute; inset: 0; background: url(img/desk/wood.webp) center / cover; }
+#things { position: absolute; inset: 0; isolation: isolate; }
+.o { position: absolute; left: 0; top: 0; pointer-events: none; }
+/* while the window is being dragged to a new size the shadows are left out: they are the costly part, and they come back the moment it stops */
+html.resizing .o, html.resizing .sh { filter: none !important; }
+.o > * { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.o img { width: 100%; height: 100%; filter: var(--grade); }
+.cover-fit img { object-fit: cover; }
+.o.more { display: none; }
+html[data-paper="more"] .o.more { display: block; }
+.under img { filter: sepia(.5) saturate(.6) brightness(.9) contrast(.98); }
+.o img[src*="sheet-graph"] { filter: sepia(.25) saturate(1.2) brightness(1.02); }
+.under img[src*="sheet-graph"] { filter: sepia(.3) saturate(1.2) brightness(.95); }
+.under2 img { filter: sepia(.25) saturate(1.15) brightness(.9) contrast(1.12); }
+/* the scanned sheets are very white: bring their folds and creases forward */
+.o img[src*="sheet-fold"] { filter: sepia(.38) saturate(.6) brightness(1.02); }
+.under img[src*="sheet-fold"] { filter: sepia(.45) saturate(.6) brightness(.95); }
+.paperwarm img { filter: sepia(.42) saturate(.55) brightness(1.045) contrast(.98); }
+.alu img { filter: sepia(.16) saturate(.9) var(--grade); }
+.grey img { filter: grayscale(.87) var(--grade); }
+.bright img { filter: brightness(1.22) contrast(1.3); }
+.mult { mix-blend-mode: multiply; }
+.fsheet { position: absolute; left: 0; top: 0; width: 504.3px; height: 348.6px; transform-origin: 0 0; transform: matrix(-.048, .999, -.999, -.048, 317.6, 161.1); }
+.lamp, .falloff, .grainall, .wash { position: absolute; inset: 0; pointer-events: none; }
+/* the same fine grain over every object, the file and the desk */
+.grainall { background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='320'><filter id='g'><feTurbulence type='fractalNoise' baseFrequency='1.25' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='1 0 0 0 0  1 0 0 0 0  1 0 0 0 0  0 0 0 0 1'/></filter><rect width='100%25' height='100%25' filter='url(%23g)'/></svg>"); mix-blend-mode: overlay; opacity: .2; }
+/* the colour of the lamp, laid over everything (only used by the evening version) */
+.wash { background: #ffd9a3; mix-blend-mode: multiply; opacity: 0; }
+/* NIGHT. The desk is dark. Two lights cut through it: the lamp, fixed on the file, and a second pool that follows the pointer
+   (and wanders by itself when nobody is moving it), so looking around the desk is something you do. Add #day to the address for the flat daylight desk.
+   The dark and the lamp never repaint. The moving pool is one element moved by transform, blended so that it undoes the dark where it passes. */
+.dark { display: none; position: absolute; inset: 0; pointer-events: none; background: rgba(8,5,4,.6);
+  -webkit-mask-image: radial-gradient(ellipse calc(470px * var(--s, 1)) calc(520px * var(--s, 1)) at var(--fx, 50%) var(--fy, 55%), transparent 0, transparent 46%, #000 100%);
+  mask-image: radial-gradient(ellipse calc(470px * var(--s, 1)) calc(520px * var(--s, 1)) at var(--fx, 50%) var(--fy, 55%), transparent 0, transparent 46%, #000 100%); }
+.torchwrap { display: none; position: absolute; inset: 0; pointer-events: none; mix-blend-mode: color-dodge;
+  -webkit-mask-image: radial-gradient(ellipse calc(470px * var(--s, 1)) calc(520px * var(--s, 1)) at var(--fx, 50%) var(--fy, 55%), transparent 0, transparent 46%, #000 100%);
+  mask-image: radial-gradient(ellipse calc(470px * var(--s, 1)) calc(520px * var(--s, 1)) at var(--fx, 50%) var(--fy, 55%), transparent 0, transparent 46%, #000 100%); }
+.torch { position: absolute; left: 0; top: 0; width: calc(780px * var(--s, 1)); height: calc(780px * var(--s, 1)); margin: calc(-390px * var(--s, 1)) 0 0 calc(-390px * var(--s, 1)); border-radius: 50%;
+  background: radial-gradient(circle closest-side, rgba(146,146,146,1) 0, rgba(146,146,146,.86) 20%, rgba(146,146,146,.32) 60%, rgba(146,146,146,0) 100%); will-change: transform; }
+#things { will-change: transform; }
+html.eve .dark, html.eve .torchwrap { display: block; }
+/* the lamp comes on as the page loads: dark, one catch, then steady */
+.off { display: none; position: absolute; inset: 0; pointer-events: none; background: #06050c; opacity: 0; }
+html.eve .off { display: block; opacity: .94; }
+html.eve.lit .off { animation: lampon 1.15s ease-out both; }
+@keyframes lampon { 0%, 22% { opacity: .94; } 34% { opacity: .3; } 44% { opacity: .78; } 100% { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { html.eve .off { animation: none; } }
+html.eve .wash { opacity: .2; }
+html.eve .falloff { background: none; }
+html.eve .lamp { background: radial-gradient(ellipse calc(430px * var(--s, 1)) calc(480px * var(--s, 1)) at var(--fx, 50%) var(--fy, 55%), rgba(255,226,170,.5), rgba(255,226,170,0) 100%); mix-blend-mode: soft-light; }
+html.eve .grainall { opacity: .3; }
+.lamp { background: radial-gradient(1150px 820px at 10% -4%, rgba(255,246,226,.5), rgba(255,246,226,0) 68%); mix-blend-mode: soft-light; }
+.falloff { background: radial-gradient(1500px 1150px at 6% -8%, rgba(20,14,8,0) 52%, rgba(20,14,8,.26) 100%); mix-blend-mode: multiply; }
+
+/* sticky note: made here */
+/* a proper sticky note: square, glue strip along the top, the free corner lifting a little */
+.note { position: absolute; width: 184px; height: 184px; transform: rotate(1.6deg); background: linear-gradient(178deg, #e9d56c 0, #f2e07f 13%, #f5e489 58%, #efdb76 100%); border-bottom-right-radius: 30px 7px;
+  box-shadow: 0 .6px 1px rgba(var(--shc), .4), 0 9px 10px -8px rgba(var(--shc), .6), 6px 16px 16px -14px rgba(var(--shc), .5); }
+.note::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 36px; background: linear-gradient(180deg, rgba(120,95,10,.17), rgba(120,95,10,0)); }
+.note::after { content: ""; position: absolute; right: 0; bottom: 0; width: 70px; height: 46px; background: linear-gradient(318deg, rgba(255,255,255,.4), rgba(255,255,255,0) 58%); border-bottom-right-radius: 30px 7px; }
+.note img { position: absolute; left: 7%; top: 9%; width: 86%; mix-blend-mode: multiply; }
+
+/* the card inside the ID holder */
+.idc { position: relative; background: var(--white); overflow: hidden; border-radius: 4px; }
+.idc u { position: absolute; left: 0; right: 0; top: 0; height: 9%; background: var(--yellow); }
+.idc img { position: absolute; left: 17% !important; top: 18% !important; width: 66% !important; height: 49% !important; object-fit: cover; object-position: 50% 18%; border-radius: 2px; }
+.idc b { position: absolute; left: 0; right: 0; top: 75%; text-align: center; font: 500 7.4px/1 "IBM Plex Serif", serif; letter-spacing: -.005em; white-space: nowrap; }
+.idc::after { content: ""; position: absolute; inset: 0; background: linear-gradient(115deg, rgba(255,255,255,.28), rgba(255,255,255,0) 40%); }
+
+/* The file, closed. It is the open folder on the home page folded shut: the back has its tab on the upper right, the cover has its tab on the lower right.
+   A file for A4 paper is about 24 by 31 cm, so the cover is 500 by 640 with a 28 px tab, and it is only ever scaled whole. */
+.fg { position: absolute; left: 0; top: 0; width: 1440px; height: 800px; transform-origin: 0 0; perspective: 2400px; pointer-events: none; }
+.file { position: absolute; left: 0; top: 0; width: 528px; height: 640px; transform-origin: 0 0; }
+.swing { position: absolute; left: 0; top: 0; width: 1440px; height: 800px; transform-origin: 0 0; }
+.hit { position: absolute; left: 0; top: 0; width: 528px; height: 640px; transform-origin: 0 0; pointer-events: auto; cursor: pointer; border-radius: 4px 10px 10px 4px; }
+.hit:focus-visible { outline: 3px solid var(--ink); outline-offset: 6px; }
+.sh { filter: drop-shadow(.4px .6px .9px rgba(var(--shc), .6)) drop-shadow(2.2px 3px 4px rgba(var(--shc), .55)) drop-shadow(7px 10px 13px rgba(var(--shc), .42)) drop-shadow(0 0 22px rgba(var(--shc), .2)); }
+.funion { position: absolute; left: 0; top: 0; width: 528px; height: 640px; background: #a47a55; border-radius: 0 12px 12px 0; }
+.fback { position: absolute; left: 0; top: 0; width: 528px; height: 640px; background: #a47a55 url(img/kraft-file.webp) -590px 0 / 1180px auto; filter: brightness(.94); clip-path: path("M0,0 H516 Q528,0 528,12 V298 C528,322 500,316 500,340 V628 Q500,640 488,640 H0 Z"); }
+.fcover, .finside { position: absolute; left: 0; top: 0; width: 528px; height: 640px; background: #b98a62 url(img/kraft-file.webp) 0 0 / 1180px auto; clip-path: path("M0,0 H488 Q500,0 500,12 V298 C500,322 528,316 528,340 V628 Q528,640 516,640 H0 Z"); }
+.fcover::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(520px 620px at 50% 46%, rgba(255,246,230,.12), rgba(255,246,230,0) 70%), linear-gradient(90deg, rgba(60,30,5,.3), rgba(60,30,5,0) 12px); }
+.finside { background-position: -590px 0; filter: brightness(1.04); opacity: 0; }
+.finside::after { content: ""; position: absolute; inset: 0; background: linear-gradient(270deg, rgba(60,30,5,.34), rgba(60,30,5,0) 22px); }
+.ftab { position: absolute; left: 505px; top: 34px; width: 16px; height: 150px; background-color: var(--white); background-image: var(--grain); display: grid; place-items: center; box-shadow: 0 .5px 1px rgba(40,20,0,.35); }
+.ftab span { writing-mode: vertical-rl; font-size: 7.5px; font-weight: 600; white-space: nowrap; letter-spacing: .16em; text-transform: uppercase; }
+/* THE COVER. Three directions; add #cover=a, b or d to the address. Each keeps her doodle note and the clip, and carries the same three facts:
+   who she is, what she does, what she is looking for. There is no button on any of them: the whole file is the way in. */
+.cv { position: absolute; left: 0; top: 0; width: 500px; height: 640px; }
+.ink { color: #1a1410; mix-blend-mode: multiply; opacity: .9; }
+/* The printed cover, as she set it in Figma: a double frame, a centred heading, two entries filled in by hand, a ruled box, and a box where her note is stuck. */
+.cv .frame { position: absolute; left: 30px; top: 48px; width: 440px; height: 562px; border: 1.6px solid #1a1410; outline: .8px solid #1a1410; outline-offset: -5px; font-family: "IBM Plex Serif", Georgia, serif; }
+.cv .frame > div { position: absolute; left: 5px; right: 5px; border-bottom: .9px solid #1a1410; }
+.cv .lb { position: absolute; left: 13px; top: 10px; font-family: "Albert Sans", sans-serif; font-style: normal; font-size: 6.8px; font-weight: 700; letter-spacing: .28em; text-transform: uppercase; white-space: nowrap; }
+.cv .lb.r { left: auto; right: 13px; }
+.cv p { margin: 0; }
+.cv .hw { position: absolute; left: 13px; font-family: "Reenie Beanie", cursive; color: #14100c; white-space: nowrap; }
+.cv .hd { top: 5px; height: 84px; text-align: center; border-bottom: 3px double #1a1410 !important; }
+.cv .hd b { display: block; margin-top: 17px; font-weight: 600; font-size: 8.6px; letter-spacing: .3em; text-transform: uppercase; }
+.cv .hd u { display: block; width: 96px; height: 5px; margin: 9px auto 0; text-decoration: none; background: linear-gradient(#1a1410, #1a1410) 0 50% / 38px .9px no-repeat, linear-gradient(#1a1410, #1a1410) 100% 50% / 38px .9px no-repeat, radial-gradient(circle, #1a1410 0 1.8px, transparent 2px) 50% 50% / 6px 6px no-repeat; }
+.cv .hd strong { display: block; margin-top: 9px; font-weight: 500; font-size: 18px; letter-spacing: .46em; text-indent: .46em; text-transform: uppercase; }
+.cv .r2 { top: 92px; height: 79px; }
+.cv .r2 .hw { top: 30px; font-size: 36px; line-height: 38px; }
+.cv .r3 { top: 171px; height: 71px; }
+.cv .r3 .hw { top: 22px; font-size: 31px; line-height: 34px; }
+.cv .r4 { top: 242px; height: 89px; }
+.cv .r4 i { position: absolute; left: 13px; right: 13px; height: 0; border-top: 1.6px dashed #1a1410; }
+.cv .r4 i:nth-of-type(1) { top: 44px; } .cv .r4 i:nth-of-type(2) { top: 70px; }
+.cv .r5 { top: 331px; bottom: 5px; border-bottom: 0 !important; }
+#fileCover { transition: filter .25s ease; }
+.hit:hover ~ .swing #fileCover, .hit:focus-visible ~ .swing #fileCover { filter: drop-shadow(5px 3px 7px rgba(var(--shc), .26)); }
+body.opening #fileCover { filter: none !important; transition: none; }
+.onf { position: absolute; left: 0; top: 0; width: 528px; height: 640px; }
+.clipS { position: absolute; left: 98px; top: -72px; width: 125px; filter: drop-shadow(.3px .4px .8px rgba(var(--shc), .22)) drop-shadow(2.8px 3.8px 5px rgba(var(--shc), .3)) drop-shadow(7px 10px 11px rgba(var(--shc), .17)); }
+.clipS img { width: 100%; filter: brightness(1.22) contrast(1.3); }
+/* LOADING. Shown until every picture on the desk has arrived (or eight seconds have passed), so the desk never builds up piece by piece. */
+.loader { position: fixed; inset: 0; z-index: 20; display: grid; place-content: center; justify-items: center; gap: 14px; background: #120b08; color: #e9dfcd; transition: opacity .45s ease; }
+.loader p { margin: 0; font-size: 10px; font-weight: 700; letter-spacing: .3em; text-transform: uppercase; }
+.loader i { display: block; width: 168px; height: 1.5px; background: rgba(233,223,205,.22); }
+.loader b { display: block; height: 100%; width: 0; background: #e9dfcd; transition: width .25s ease; }
+.loader.done { opacity: 0; pointer-events: none; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+@media (prefers-reduced-motion: reduce) { .loader, .loader b { transition: none; } }
+.veil { position: fixed; inset: 0; background: #3b2218 url(img/desk/wood.webp) center / cover; opacity: 0; pointer-events: none; }
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="4" result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" /><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="1" seed="9" result="g" /><feComposite in="SourceGraphic" in2="g" operator="in" /></filter></svg>
+<main class="desk" id="desk" aria-label="A walnut desk seen from above, with a closed case file in the middle">
+  <div id="pan">
+    <div class="wood" id="wood"></div>
+    <div id="stage">
+      <div id="things"></div>
+      <div id="fgwrap"><div class="fg" id="fg">
+        <div class="file sh" id="fileUnder"><img class="fsheet" src="img/desk/sheet-old-brown.webp" alt="" /><div class="funion" id="funion"></div><div class="fback"></div><div class="ftab"><span>Rathore, B. · BR·27</span></div></div>
+        <a class="hit" id="hit" href="file.html" aria-label="Case file. In the matter of Bhavika Rathore, product designer. Open the file."></a>
+        <div class="swing" id="swing">
+          <div class="file" id="fileCover">
+            <div class="finside" id="inside"></div>
+            <div class="fcover" id="cover"></div>
+            <div class="onf" id="onfile">
+              <div class="cv">
+                <div class="ink"><div class="frame">
+                  <div class="hd"><b>The Department of Making Things Click</b><u></u><strong>Case File</strong></div>
+                  <div class="r2"><em class="lb">In the matter of</em><em class="lb r">No. BR·27</em><p class="hw">Bhavika Rathore</p></div>
+                  <div class="r3"><em class="lb">Seeking</em><p class="hw">Product Designer</p></div>
+                  <div class="r4"><em class="lb">Exhibit A</em><i></i><i></i></div>
+                  <div class="r5"><em class="lb">Exhibit A</em></div>
+                </div></div>
+                <div class="note" style="left:165px;top:405px"><img src="img/desk/doodle.webp" alt="A doodle self-portrait" /></div>
+                <div class="clipS" style="left:338px"><img src="img/clip-silver.webp" alt="" /></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div></div>
+      <div class="lamp" id="lamp"></div><div class="falloff" id="falloff"></div><div class="dark" id="dark"></div><div class="torchwrap" id="torchwrap"><div class="torch" id="torch"></div></div><div class="off" id="off"></div>
+    </div>
+  </div>
+</main>
+<div class="loader" id="loader" role="status" aria-live="polite"><p>Case file · BR·27</p><i><b id="bar"></b></i><span class="sr">Loading</span></div>
+<div class="veil" id="veil"></div>
+<script>
+// THE DESK. Every row is one object, in stacking order, taken from her Figma frame "centre (mac browser window size)".
+// The design box is 1440 x 800. [picture, width, height, matrix a, b, c, d, x, y, HEIGHT off the desk in px (sets its shadow), class, ANCHOR]
+// ANCHOR says what the object holds on to when the window is not the design shape: "" = the middle (with the file),
+// "l" / "r" / "t" / "b" = that edge of the window (her Figma group "Group 837" in the frame "windows laptop").
+const T = [
+  ["desk/sheet-cream.webp", 312.00, 441.04, 0.993, 0.116, -0.116, 0.993, 1210.52, -120.85, 1.6, "", "tr"],
+  ["desk/sheet-kraft.webp", 334.08, 472.16, 1, 0.017, -0.017, 1, 669.14, 148.00, 1.6, "", ""],
+  ["desk/notepad-kraft.webp", 422.48, 384.00, 1, 0, 0, 1, 1128.63, 473.12, 9, "", "r"],
+  ["desk/sheet-fibre.webp", 312.00, 441.04, 0.974, -0.225, 0.225, 0.974, -161.60, 351.85, 1.6, "", "l"],
+  ["desk/sheet-beige.webp", 312.00, 441.04, 0.99, -0.139, 0.139, 0.99, -99.17, 370.97, 1.6, "", "l"],
+  ["desk/paper-lined.webp", 300.00, 492.00, 0.999, -0.052, 0.052, 0.999, -56.67, 317.80, 1.6, "", ""],
+  ["desk/sheet-aged-1.webp", 330.00, 511.04, 0.998, 0.07, -0.07, 0.998, 27.22, 261.22, 1.6, "", ""],
+  ["desk/card-aged.webp", 330.00, 216.00, 0.988, -0.156, 0.156, 0.988, 12.14, 358.75, 1.8, "", ""],
+  ["desk/note-taped.webp", 250.00, 444.00, 0.966, -0.259, 0.259, 0.966, -66.20, 648.73, 1.6, "", ""],
+  ["desk/pencil-red.webp", 286.00, 85.04, 0.982, -0.19, 0.19, 0.982, 77.29, 502.57, 7, "", ""],
+  ["desk/laptop.webp", 682.48, 627.60, 0.999, 0.035, -0.035, 0.999, -221.53, -263.21, 15, "alu", ""],
+  ["desk/novel.webp", 380.00, 244.00, 0.946, -0.326, 0.326, 0.946, 352.34, -64.89, 20, "", ""],
+  ["desk/sketch-wall.webp", 322.00, 195.20, 0.996, 0.085, -0.085, 0.996, 122.75, 641.91, 1.6, "", ""],
+  ["desk/clip-a.webp", 72.00, 66.48, -0.966, 0.258, -0.258, -0.966, 341.53, 437.43, 11, "", ""],
+  ["desk/newspaper.webp", 380.95, 416.00, 1, 0, 0, 1, 1189.15, -147.42, 8, "", "tr"],
+  ["desk/pen-navy.webp", 153.60, 263.28, 0.688, -0.725, 0.725, 0.688, 756.35, -17.56, 9, "", ""],
+  ["desk/pen-wood.webp", 275.04, 37.52, 0.914, 0.407, -0.407, 0.914, 720.72, -25.71, 9, "", ""],
+  ["desk/pen-black.webp", 182.00, 300.00, 0.33, -0.944, 0.944, 0.33, 35.60, 633.39, 8, "", ""],
+  ["desk/earphone-case-brown.webp", 170.08, 300.24, 0.982, -0.187, 0.187, 0.982, 67.63, 343.49, 26, "", ""],
+  ["desk/earbud-1.webp", 69.52, 65.84, 0.963, 0.268, -0.268, 0.963, 60.75, 505.20, 9, "", ""],
+  ["desk/earbud-2.webp", 66.80, 47.68, 0.812, -0.584, 0.584, 0.812, 26.58, 425.67, 9, "", ""],
+  ["desk/glasses.webp", 196.40, 267.52, -0.978, -0.208, -0.208, 0.978, 462.66, 58.18, 24, "", ""],
+  ["desk/id-strap.webp", 220.00, 16.16, 0.37, 0.929, 0.929, -0.37, 1118.80, -158.48, 2, "", "tr"],
+  ["desk/id-holder.webp", 276.88, 140.80, 0.37, 0.929, 0.929, -0.37, 1087.61, 84.24, 5, "", "tr"],
+  ["@id", 69.84, 102.80, 0.995, 0.101, -0.101, 0.995, 1199.50, 184.51, 0, "", "tr"],
+  ["desk/brat-card.webp", 126.32, 170.88, 0.988, 0.152, -0.152, 0.988, 1265.49, 570.27, 2, "", "r"],
+  ["@green", 98.96, 100.96, 0.987, 0.161, -0.161, 0.987, 1276.53, 608.34, 0, "", "r"],
+  ["@brat", 66.40, 30.40, 0.987, 0.161, -0.161, 0.987, 1287.57, 644.76, 0, "", "r"],
+  ["desk/journal-leather.webp", 350.00, 239.04, 0.974, -0.225, 0.225, 0.974, 1150.60, 754.88, 14, "", "br"],
+  ["desk/pencil-cup.webp", 174.00, 128.00, 0.999, -0.034, 0.034, 0.999, 1046.30, -37.86, 64, "", ""],
+  ["desk/clip-a.webp", 72.00, 66.48, 0.953, -0.303, 0.303, 0.953, 1110.23, 120.88, 11, "", ""],
+  ["desk/sheet-aged-2.webp", 330.00, 502.00, 0.995, 0.105, -0.105, 0.995, 784.11, 159.31, 1.6, "", ""],
+  ["desk/photo-print.webp", 155.84, 204.00, -0.906, -0.422, 0.422, -0.906, 1311.79, 596.95, 1.8, "grey", ""],
+  ["desk/camera-red.webp", 255.84, 255.84, 0.964, 0.266, -0.266, 0.964, 1130.44, 294.04, 26, "", ""],
+  ["desk/ribbon.webp", 176.00, 107.13, 0.992, 0.127, -0.127, 0.992, 1164.76, 420.74, 2.5, "", ""],
+];
+const v = { shc: "12,7,4", grade: "sepia(.13) saturate(.93) contrast(.97)", rest: { cx: 741.2, cy: 473.2, r: -3, s: .9 }, brat: ["#ffd62a", "#17130f"] };
+const HASH = location.hash.slice(1), NIGHT = !/(^|&)day/.test(HASH);
+if (NIGHT) document.documentElement.classList.add("eve");
+addEventListener("hashchange", () => location.reload());
+const root = document.documentElement;
+root.style.setProperty("--shc", v.shc); root.style.setProperty("--grade", v.grade);
+
+// A shadow from an object's height: a faint line where it meets the desk, a soft core beside it, a wider, fainter spread. Light from the top left.
+const L = [.6, .8];
+const shadow = (h) => h <= 0 ? "none" : h < 3
+  ? [`drop-shadow(.3px .5px .6px rgba(var(--shc), .55))`, `drop-shadow(${(h * .5 * L[0]).toFixed(2)}px ${(h * .5 * L[1]).toFixed(2)}px 1.6px rgba(var(--shc), .5))`, `drop-shadow(${(h * 1.6 * L[0]).toFixed(2)}px ${(h * 1.6 * L[1]).toFixed(2)}px 5px rgba(var(--shc), .38))`].join(" ")
+  : [`drop-shadow(.4px .6px .8px rgba(var(--shc), .6))`,
+    `drop-shadow(${(h * .4 * L[0]).toFixed(2)}px ${(h * .4 * L[1]).toFixed(2)}px ${Math.max(1.8, h * .4).toFixed(2)}px rgba(var(--shc), .62))`,
+    `drop-shadow(${(h * 1.05 * L[0]).toFixed(2)}px ${(h * 1.05 * L[1]).toFixed(2)}px ${Math.max(4, h * .9).toFixed(2)}px rgba(var(--shc), .46))`,
+    h >= 12 ? `drop-shadow(0 0 ${(h * 1.1).toFixed(1)}px rgba(var(--shc), .26))` : ""].join(" ");
+const inner = (src) => src === "@green" ? `<div style="width:100%;height:100%;background:${v.brat[0]}"></div>` : src === "@brat" ? `<div style="width:100%;height:100%;font:30px/30px Arial, Helvetica, sans-serif;text-align:center;color:${v.brat[1]};white-space:nowrap">b.rat</div>` : src === "@id" ? `<div class="idc" style="width:100%;height:100%"><u></u><img src="img/portrait.webp" alt="Bhavika's ID photo" /><b>Bhavika Rathore</b></div>` : `<img src="img/${src}" alt="" />`;
+const things = document.getElementById("things");
+things.innerHTML = T.map((row, i) => `<div class="o ${row[10] || ""}" style="z-index:${i * 10}"><div style="width:${row[1]}px;height:${row[2]}px">${inner(row[0])}</div></div>`).join("");
+const els = [...things.children];
+
+const desk = document.getElementById("desk"), pan = document.getElementById("pan"), stage = document.getElementById("stage"), fgwrap = document.getElementById("fgwrap"), fg = document.getElementById("fg"), swing = document.getElementById("swing"), hit = document.getElementById("hit"), torch = document.getElementById("torch");
+const REST = v.rest, PAD = 26;
+const pose = (p) => `translate(${p.cx}px, ${p.cy}px) rotate(${p.r}deg) scale(${p.s}) translate(-250px, -320px)`;
+["fileUnder", "fileCover", "hit"].forEach((id) => { document.getElementById(id).style.transform = pose(REST); });
+
+// LAYOUT. The design is 1440 x 800 and is scaled to fit the window; things in the middle stay with the file, things on an edge stay on that edge.
+let W = 1440, H = 800, S = 1, FX = 720, FY = 400;
+const ax = (cx, a) => a.includes("r") ? W - (1440 - cx) * S : a.includes("l") ? cx * S : W / 2 + (cx - 720) * S;
+const ay = (cy, a) => a.includes("t") ? cy * S : a.includes("b") ? H - (800 - cy) * S : H / 2 + (cy - 400) * S;
+let SH = 0;                                                     // the scale the shadows were last drawn for
+const shadows = () => { SH = S; T.forEach((row, i) => { els[i].style.filter = shadow(row[9] * S); }); };
+function fit() {
+  W = innerWidth; H = innerHeight;
+  S = Math.min(W / 1440, H / 780);
+  if (W < 760) S = Math.max(S, Math.min(W * .9 / 476, H * .8 / 576));   // on a phone the file itself must stay readable
+  root.style.setProperty("--s", S.toFixed(4));
+  T.forEach((row, i) => { const [, w, h, a, b, c, d, x, y, , , anc] = row, cx = a * w / 2 + c * h / 2 + x, cy = b * w / 2 + d * h / 2 + y;
+    els[i].firstElementChild.style.transform = `translate(${ax(cx, anc || "").toFixed(2)}px, ${ay(cy, anc || "").toFixed(2)}px) scale(${S.toFixed(4)}) translate(${-cx}px, ${-cy}px) matrix(${a},${b},${c},${d},${x},${y})`; });
+  fgwrap.style.transform = `translate(${(W / 2).toFixed(2)}px, ${(H / 2).toFixed(2)}px) scale(${S.toFixed(4)}) translate(-720px, -400px)`;
+  FX = W / 2 + (REST.cx - 720) * S; FY = H / 2 + (REST.cy - 400) * S;
+  stage.style.setProperty("--fx", (FX + PAD).toFixed(1) + "px"); stage.style.setProperty("--fy", (FY + PAD).toFixed(1) + "px");
+}
+// resizing: one layout per frame at most; the shadows (the costly part) are redrawn only after the window has stopped changing
+let raf = 0, settle = 0;
+addEventListener("resize", () => { root.classList.add("resizing"); if (!raf) raf = requestAnimationFrame(() => { raf = 0; fit(); }); clearTimeout(settle); settle = setTimeout(() => { if (Math.abs(S - SH) / SH > .04) shadows(); root.classList.remove("resizing"); }, 220); });
+fit(); shadows();
+
+
+const calm = matchMedia("(prefers-reduced-motion: reduce)");
+let opening = false, lifted = 0;
+const off = document.getElementById("off"); off.addEventListener("animationend", () => off.remove());
+{ const loader = document.getElementById("loader"), bar = document.getElementById("bar");
+  const urls = [...new Set([...document.images].map((im) => im.currentSrc || im.src).concat(["img/desk/wood.webp", "img/kraft-file.webp"]))];
+  let n = 0, shown = false; const step = () => { n++; bar.style.width = Math.round(n / urls.length * 100) + "%"; };
+  const ready = () => { if (shown) return; shown = true; loader.classList.add("done"); root.classList.add("lit"); setTimeout(() => loader.remove(), 700);
+    const l = document.createElement("link"); l.rel = "prefetch"; l.href = hit.getAttribute("href"); document.head.appendChild(l); };   // the open file, ready for the click
+  Promise.all(urls.map((u) => new Promise((res) => { const im = new Image(); im.onload = im.onerror = () => { step(); res(); }; im.src = u; }))).then(() => document.fonts.ready).then(ready);
+  setTimeout(ready, 8000); }
+
+// THE POINTER. It carries a second pool of light, and the scene shifts against it in layers, the way a near thing moves more than a far one:
+// the wood least, the objects more, the file most. Small, eased, and it settles back when the pointer leaves the window.
+// Until the pointer is first used (and on touch screens) the light drifts by itself; after that it stays with the pointer.
+{ let tx = FX + 380 * S, ty = FY + 60 * S, lx = tx, ly = ty, nx = 0, ny = 0, cxp = 0, cyp = 0, used = false; const t0 = performance.now();
+  const wood = document.getElementById("wood");
+  const m = HASH.match(/light=(-?\d+),(-?\d+)/); if (m) { tx = lx = +m[1]; ty = ly = +m[2]; used = true; }
+  addEventListener("pointermove", (e) => { if (e.pointerType === "touch") return; used = true; tx = e.clientX; ty = e.clientY; nx = e.clientX / W - .5; ny = e.clientY / H - .5; });
+  document.documentElement.addEventListener("pointerleave", () => { nx = 0; ny = 0; });
+  const tick = (now) => { if (!used && !calm.matches) { const t = (now - t0) / 1000; tx = W / 2 + Math.cos(t * .21 - .5) * W * .37; ty = H / 2 + Math.sin(t * .33 + .4) * H * .34; }
+    if (opening) { nx = 0; ny = 0; }
+    lx += (tx - lx) * .16; ly += (ty - ly) * .16; cxp += (nx - cxp) * .09; cyp += (ny - cyp) * .09;
+    if (Math.abs(tx - lx) > .05 || Math.abs(ty - ly) > .05 || !torch.style.transform) torch.style.transform = `translate3d(${(lx + PAD).toFixed(1)}px, ${(ly + PAD).toFixed(1)}px, 0)`;
+    if (!calm.matches && (Math.abs(nx - cxp) > .0004 || Math.abs(ny - cyp) > .0004)) { const far = 10, mid = 24, near = 34;
+      wood.style.translate = `${(-cxp * far).toFixed(2)}px ${(-cyp * far * .7).toFixed(2)}px`;
+      things.style.translate = `${(-cxp * mid).toFixed(2)}px ${(-cyp * mid * .7).toFixed(2)}px`;
+      fgwrap.style.translate = `${(-cxp * near).toFixed(2)}px ${(-cyp * near * .7).toFixed(2)}px`; }
+    requestAnimationFrame(tick); };
+  requestAnimationFrame(tick); }
+
+// THE COVER turns on its spine. Hovering lifts its free edge a little, and it lifts once by itself shortly after the page loads: that is the invitation to open it.
+const ang = REST.r * Math.PI / 180, hx = REST.cx + REST.s * (-250 * Math.cos(ang) + 320 * Math.sin(ang)), hy = REST.cy + REST.s * (-250 * Math.sin(ang) - 320 * Math.cos(ang));
+fg.style.perspectiveOrigin = `${REST.cx - REST.s * 250 * Math.cos(ang)}px ${REST.cy - REST.s * 250 * Math.sin(ang)}px`;
+const hinge = (deg) => `translate(${hx}px, ${hy}px) rotate(${REST.r}deg) rotateY(${deg}deg) rotate(${-REST.r}deg) translate(${-hx}px, ${-hy}px)`;
+const lift = (deg, ms) => { if (opening || calm.matches) return; swing.animate([{ transform: hinge(lifted) }, { transform: hinge(deg) }], { duration: ms, easing: "cubic-bezier(.3,.7,.2,1)", fill: "forwards" }); lifted = deg; };
+hit.addEventListener("pointerenter", () => lift(-10, 260)); hit.addEventListener("pointerleave", () => lift(0, 340));
+hit.addEventListener("focus", () => lift(-10, 260)); hit.addEventListener("blur", () => lift(0, 340));
+setTimeout(() => { if (lifted) return; lift(-10, 320); setTimeout(() => { if (!hit.matches(":hover")) lift(0, 460); }, 620); }, 1500);
+
+// OPENING. Everything else is pushed off the desk, the lights come up, the view moves in on the file, and the cover swings open. The wood stays.
+hit.addEventListener("click", (e) => { if (calm.matches || opening) return; e.preventDefault(); opening = true; open(); });
+function open() {
+  const PUSH = 760, MOVE = 900, SWING = 820, ease = "cubic-bezier(.55,0,.2,1)";
+  document.body.classList.add("opening");
+  // 1. push the objects out, away from the file, nearest first
+  const far = Math.hypot(W, H) * .95;
+  els.forEach((o) => { const b = o.firstElementChild.getBoundingClientRect(), x = b.left + b.width / 2 - FX, y = b.top + b.height / 2 - FY, len = Math.hypot(x, y) || 1;
+    o.animate([{ transform: "translate(0px, 0px) rotate(0deg)" }, { transform: `translate(${x / len * far}px, ${y / len * far}px) rotate(${(x > 0 ? 1 : -1) * 14}deg)` }], { duration: PUSH + len * .35 / S, delay: Math.min(260, len * .28 / S), easing: "cubic-bezier(.6,.02,.85,.5)", fill: "forwards" }); });
+  // 2. the lamp-lit dark lifts; the desk itself stays
+  const slow = { duration: PUSH, delay: 120, easing: "ease-in-out", fill: "forwards" };
+  ["lamp", "falloff", "dark", "torchwrap"].forEach((id) => { const el = document.getElementById(id); el.animate([{ opacity: getComputedStyle(el).opacity }, { opacity: 0 }], slow); });
+  // 3. move in on the file: it straightens, grows, and its spine comes to the middle so the cover can open to the left
+  const s = Math.min(1.25, (W - 40) / 1180, (H - 96) / 700) / S, to = { cx: 720 + 250 * s, cy: 400, s };
+  fg.animate([{ transform: `translate(${REST.cx}px, ${REST.cy}px) scale(1) rotate(0deg) translate(${-REST.cx}px, ${-REST.cy}px)` }, { transform: `translate(${to.cx}px, ${to.cy}px) scale(${to.s / REST.s}) rotate(${-REST.r}deg) translate(${-REST.cx}px, ${-REST.cy}px)` }], { duration: MOVE, delay: 180, easing: ease, fill: "forwards" });
+  // 4. the cover swings open on its spine, taking the note and the clip with it
+  const at = 180 + MOVE * .72;
+  swing.animate([{ transform: hinge(lifted), easing: "cubic-bezier(.5,0,.9,.6)" }, { transform: hinge(-90), offset: .5, easing: "cubic-bezier(.1,.4,.3,1)" }, { transform: hinge(-180) }], { duration: SWING, delay: at, fill: "forwards" });
+  const flip = { duration: SWING, delay: at, fill: "forwards", easing: "linear" }, gone = [{ opacity: 1 }, { opacity: 1, offset: .499 }, { opacity: 0, offset: .5 }, { opacity: 0 }];
+  document.getElementById("cover").animate(gone, flip);
+  document.getElementById("onfile").animate(gone, flip);
+  document.getElementById("funion").animate([{ opacity: 1 }, { opacity: 0 }], { duration: 120, delay: at, fill: "forwards" });
+  document.getElementById("inside").animate([{ opacity: 0 }, { opacity: 0, offset: .499 }, { opacity: 1, offset: .5 }, { opacity: 1 }], flip);
+  // 5. hand over to the open file, wood to wood
+  const veil = document.getElementById("veil").animate([{ opacity: 0 }, { opacity: 1 }], { duration: 260, delay: at + SWING + 120, easing: "ease-in", fill: "forwards" });
+  veil.finished.then(() => { location.href = hit.getAttribute("href"); });
+}
+addEventListener("pageshow", (e) => { if (e.persisted) location.reload(); });
+
+</script>
+</body>
+</html>
