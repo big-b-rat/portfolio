@@ -18,7 +18,8 @@ img { display: block; }
 /* The desk is a 1440 x 900 board, first laid out in Figma (frame "Final"), scaled to cover the window. */
 /* The desk fills the window. #pan holds everything and shifts a few pixels with the pointer; it is a little bigger than the window so its edges never show. */
 .desk { position: fixed; inset: 0; overflow: hidden; }
-#pan { position: absolute; inset: -26px; will-change: transform; }
+#pan { position: absolute; inset: -26px; }
+.wood, #fgwrap { will-change: translate; }
 #stage { position: absolute; left: 26px; top: 26px; right: 26px; bottom: 26px; }
 #stage > .lamp, #stage > .falloff, #stage > .wash, #stage > .grainall, #stage > .dark, #stage > .torchwrap, #stage > .off { inset: -26px; }
 #fgwrap { position: absolute; left: 0; top: 0; width: 0; height: 0; transform-origin: 0 0; }
@@ -27,9 +28,11 @@ img { display: block; }
    2. the desk is brightest near the lamp and falls off towards the bottom right (.lamp and .falloff);
    3. the objects are graded to the same warmth, so cut-outs from different photos sit in one light (--grade). */
 /* the desk itself: a photograph of a walnut top, grain running left to right */
-.wood { position: absolute; inset: 0; background: url(img/desk/wood.jpg) center / cover; }
+.wood { position: absolute; inset: 0; background: url(img/desk/wood.webp) center / cover; }
 #things { position: absolute; inset: 0; isolation: isolate; }
 .o { position: absolute; left: 0; top: 0; pointer-events: none; }
+/* while the window is being dragged to a new size the shadows are left out: they are the costly part, and they come back the moment it stops */
+html.resizing .o, html.resizing .sh { filter: none !important; }
 .o > * { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
 .o img { width: 100%; height: 100%; filter: var(--grade); }
 .cover-fit img { object-fit: cover; }
@@ -68,7 +71,8 @@ html[data-paper="more"] .o.more { display: block; }
 html.eve .dark, html.eve .torchwrap { display: block; }
 /* the lamp comes on as the page loads: dark, one catch, then steady */
 .off { display: none; position: absolute; inset: 0; pointer-events: none; background: #06050c; opacity: 0; }
-html.eve .off { display: block; animation: lampon 1.15s ease-out both; }
+html.eve .off { display: block; opacity: .94; }
+html.eve.lit .off { animation: lampon 1.15s ease-out both; }
 @keyframes lampon { 0%, 22% { opacity: .94; } 34% { opacity: .3; } 44% { opacity: .78; } 100% { opacity: 0; } }
 @media (prefers-reduced-motion: reduce) { html.eve .off { animation: none; } }
 html.eve .wash { opacity: .2; }
@@ -87,11 +91,11 @@ html.eve .grainall { opacity: .3; }
 .note img { position: absolute; left: 7%; top: 9%; width: 86%; mix-blend-mode: multiply; }
 
 /* the card inside the ID holder */
-.idc { position: relative; background: var(--white); overflow: hidden; border-radius: 3px; }
-.idc u { display: block; height: 11%; background: var(--yellow); }
-.idc img { display: block; width: 72% !important; height: 56% !important; margin: 7% auto 0; object-fit: cover; object-position: 50% 20%; border-radius: 2px; }
-.idc b { display: block; margin-top: 7%; text-align: center; font: 500 8.4px/1 "IBM Plex Serif", serif; letter-spacing: -.01em; white-space: nowrap; }
-.idc::after { content: ""; position: absolute; inset: 0; background: linear-gradient(115deg, rgba(255,255,255,.3), rgba(255,255,255,0) 40%); }
+.idc { position: relative; background: var(--white); overflow: hidden; border-radius: 4px; }
+.idc u { position: absolute; left: 0; right: 0; top: 0; height: 9%; background: var(--yellow); }
+.idc img { position: absolute; left: 17% !important; top: 18% !important; width: 66% !important; height: 49% !important; object-fit: cover; object-position: 50% 18%; border-radius: 2px; }
+.idc b { position: absolute; left: 0; right: 0; top: 75%; text-align: center; font: 500 7.4px/1 "IBM Plex Serif", serif; letter-spacing: -.005em; white-space: nowrap; }
+.idc::after { content: ""; position: absolute; inset: 0; background: linear-gradient(115deg, rgba(255,255,255,.28), rgba(255,255,255,0) 40%); }
 
 /* The file, closed. It is the open folder on the home page folded shut: the back has its tab on the upper right, the cover has its tab on the lower right.
    A file for A4 paper is about 24 by 31 cm, so the cover is 500 by 640 with a 28 px tab, and it is only ever scaled whole. */
@@ -100,10 +104,10 @@ html.eve .grainall { opacity: .3; }
 .swing { position: absolute; left: 0; top: 0; width: 1440px; height: 800px; transform-origin: 0 0; }
 .hit { position: absolute; left: 0; top: 0; width: 528px; height: 640px; transform-origin: 0 0; pointer-events: auto; cursor: pointer; border-radius: 4px 10px 10px 4px; }
 .hit:focus-visible { outline: 3px solid var(--ink); outline-offset: 6px; }
-.sh { filter: drop-shadow(.3px .5px .8px rgba(var(--shc), .3)) drop-shadow(1.6px 2.2px 3px rgba(var(--shc), .3)) drop-shadow(5px 7px 9px rgba(var(--shc), .2)) drop-shadow(0 0 16px rgba(var(--shc), .08)); }
+.sh { filter: drop-shadow(.4px .6px .9px rgba(var(--shc), .6)) drop-shadow(2.2px 3px 4px rgba(var(--shc), .55)) drop-shadow(7px 10px 13px rgba(var(--shc), .42)) drop-shadow(0 0 22px rgba(var(--shc), .2)); }
 .funion { position: absolute; left: 0; top: 0; width: 528px; height: 640px; background: #a47a55; border-radius: 0 12px 12px 0; }
-.fback { position: absolute; left: 0; top: 0; width: 528px; height: 640px; background: #a47a55 url(img/kraft-file.jpg) -590px 0 / 1180px auto; filter: brightness(.94); clip-path: path("M0,0 H516 Q528,0 528,12 V298 C528,322 500,316 500,340 V628 Q500,640 488,640 H0 Z"); }
-.fcover, .finside { position: absolute; left: 0; top: 0; width: 528px; height: 640px; background: #b98a62 url(img/kraft-file.jpg) 0 0 / 1180px auto; clip-path: path("M0,0 H488 Q500,0 500,12 V298 C500,322 528,316 528,340 V628 Q528,640 516,640 H0 Z"); }
+.fback { position: absolute; left: 0; top: 0; width: 528px; height: 640px; background: #a47a55 url(img/kraft-file.webp) -590px 0 / 1180px auto; filter: brightness(.94); clip-path: path("M0,0 H516 Q528,0 528,12 V298 C528,322 500,316 500,340 V628 Q500,640 488,640 H0 Z"); }
+.fcover, .finside { position: absolute; left: 0; top: 0; width: 528px; height: 640px; background: #b98a62 url(img/kraft-file.webp) 0 0 / 1180px auto; clip-path: path("M0,0 H488 Q500,0 500,12 V298 C500,322 528,316 528,340 V628 Q528,640 516,640 H0 Z"); }
 .fcover::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(520px 620px at 50% 46%, rgba(255,246,230,.12), rgba(255,246,230,0) 70%), linear-gradient(90deg, rgba(60,30,5,.3), rgba(60,30,5,0) 12px); }
 .finside { background-position: -590px 0; filter: brightness(1.04); opacity: 0; }
 .finside::after { content: ""; position: absolute; inset: 0; background: linear-gradient(270deg, rgba(60,30,5,.34), rgba(60,30,5,0) 22px); }
@@ -138,7 +142,15 @@ body.opening #fileCover { filter: none !important; transition: none; }
 .onf { position: absolute; left: 0; top: 0; width: 528px; height: 640px; }
 .clipS { position: absolute; left: 98px; top: -72px; width: 125px; filter: drop-shadow(.3px .4px .8px rgba(var(--shc), .22)) drop-shadow(2.8px 3.8px 5px rgba(var(--shc), .3)) drop-shadow(7px 10px 11px rgba(var(--shc), .17)); }
 .clipS img { width: 100%; filter: brightness(1.22) contrast(1.3); }
-.veil { position: fixed; inset: 0; background: #3b2218 url(img/desk/wood.jpg) center / cover; opacity: 0; pointer-events: none; }
+/* LOADING. Shown until every picture on the desk has arrived (or eight seconds have passed), so the desk never builds up piece by piece. */
+.loader { position: fixed; inset: 0; z-index: 20; display: grid; place-content: center; justify-items: center; gap: 14px; background: #120b08; color: #e9dfcd; transition: opacity .45s ease; }
+.loader p { margin: 0; font-size: 10px; font-weight: 700; letter-spacing: .3em; text-transform: uppercase; }
+.loader i { display: block; width: 168px; height: 1.5px; background: rgba(233,223,205,.22); }
+.loader b { display: block; height: 100%; width: 0; background: #e9dfcd; transition: width .25s ease; }
+.loader.done { opacity: 0; pointer-events: none; }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+@media (prefers-reduced-motion: reduce) { .loader, .loader b { transition: none; } }
+.veil { position: fixed; inset: 0; background: #3b2218 url(img/desk/wood.webp) center / cover; opacity: 0; pointer-events: none; }
 </style>
 </head>
 <body>
@@ -149,7 +161,7 @@ body.opening #fileCover { filter: none !important; transition: none; }
     <div id="stage">
       <div id="things"></div>
       <div id="fgwrap"><div class="fg" id="fg">
-        <div class="file sh" id="fileUnder"><img class="fsheet" src="img/desk/sheet-old-brown.png" alt="" /><div class="funion" id="funion"></div><div class="fback"></div><div class="ftab"><span>Rathore, B. · BR·27</span></div></div>
+        <div class="file sh" id="fileUnder"><img class="fsheet" src="img/desk/sheet-old-brown.webp" alt="" /><div class="funion" id="funion"></div><div class="fback"></div><div class="ftab"><span>Rathore, B. · BR·27</span></div></div>
         <a class="hit" id="hit" href="file.html" aria-label="Case file. In the matter of Bhavika Rathore, product designer. Open the file."></a>
         <div class="swing" id="swing">
           <div class="file" id="fileCover">
@@ -164,17 +176,18 @@ body.opening #fileCover { filter: none !important; transition: none; }
                   <div class="r4"><em class="lb">Exhibit A</em><i></i><i></i></div>
                   <div class="r5"><em class="lb">Exhibit A</em></div>
                 </div></div>
-                <div class="note" style="left:165px;top:405px"><img src="img/desk/doodle.png" alt="A doodle self-portrait" /></div>
-                <div class="clipS" style="left:338px"><img src="img/clip-silver.png" alt="" /></div>
+                <div class="note" style="left:165px;top:405px"><img src="img/desk/doodle.webp" alt="A doodle self-portrait" /></div>
+                <div class="clipS" style="left:338px"><img src="img/clip-silver.webp" alt="" /></div>
               </div>
             </div>
           </div>
         </div>
       </div></div>
-      <div class="lamp" id="lamp"></div><div class="falloff" id="falloff"></div><div class="wash" id="wash"></div><div class="dark" id="dark"></div><div class="torchwrap" id="torchwrap"><div class="torch" id="torch"></div></div><div class="grainall" id="grainall"></div><div class="off" id="off"></div>
+      <div class="lamp" id="lamp"></div><div class="falloff" id="falloff"></div><div class="dark" id="dark"></div><div class="torchwrap" id="torchwrap"><div class="torch" id="torch"></div></div><div class="off" id="off"></div>
     </div>
   </div>
 </main>
+<div class="loader" id="loader" role="status" aria-live="polite"><p>Case file · BR·27</p><i><b id="bar"></b></i><span class="sr">Loading</span></div>
 <div class="veil" id="veil"></div>
 <script>
 // THE DESK. Every row is one object, in stacking order, taken from her Figma frame "centre (mac browser window size)".
@@ -182,42 +195,41 @@ body.opening #fileCover { filter: none !important; transition: none; }
 // ANCHOR says what the object holds on to when the window is not the design shape: "" = the middle (with the file),
 // "l" / "r" / "t" / "b" = that edge of the window (her Figma group "Group 837" in the frame "windows laptop").
 const T = [
-  ["desk/sheet-cream.jpg", 312.00, 441.04, 0.993, 0.116, -0.116, 0.993, 1210.52, -120.85, 1.6, "", "tr"],
-  ["desk/sheet-kraft.jpg", 334.08, 472.16, 1, 0.017, -0.017, 1, 669.14, 148.00, 1.6, "", ""],
-  ["desk/notepad-kraft.png", 422.48, 384.00, 1, 0, 0, 1, 1128.63, 473.12, 9, "", "r"],
-  ["desk/sheet-fibre.jpg", 312.00, 441.04, 0.974, -0.225, 0.225, 0.974, -161.60, 351.85, 1.6, "", "l"],
-  ["desk/sheet-beige.jpg", 312.00, 441.04, 0.99, -0.139, 0.139, 0.99, -99.17, 370.97, 1.6, "", "l"],
-  ["desk/paper-lined.png", 300.00, 492.00, 0.999, -0.052, 0.052, 0.999, -56.67, 317.80, 1.6, "", ""],
-  ["desk/sheet-aged-1.png", 330.00, 511.04, 0.998, 0.07, -0.07, 0.998, 27.22, 261.22, 1.6, "", ""],
-  ["desk/card-aged.png", 330.00, 216.00, 0.988, -0.156, 0.156, 0.988, 12.14, 358.75, 1.8, "", ""],
-  ["desk/note-taped.png", 250.00, 444.00, 0.966, -0.259, 0.259, 0.966, -66.20, 648.73, 1.6, "", ""],
-  ["desk/pencil-red.png", 286.00, 85.04, 0.982, -0.19, 0.19, 0.982, 77.29, 502.57, 7, "", ""],
-  ["desk/laptop.png", 682.48, 627.60, 0.999, 0.035, -0.035, 0.999, -221.53, -263.21, 15, "alu", ""],
-  ["desk/novel.png", 380.00, 244.00, 0.946, -0.326, 0.326, 0.946, 352.34, -64.89, 20, "", ""],
-  ["desk/sketch-wall.png", 322.00, 195.20, 0.996, 0.085, -0.085, 0.996, 122.75, 641.91, 1.6, "", ""],
-  ["desk/clip-a.png", 72.00, 66.48, -0.966, 0.258, -0.258, -0.966, 341.53, 437.43, 11, "", ""],
-  ["desk/book-bundle.png", 150.00, 205.84, 0.97, 0.242, -0.242, 0.97, 1334.40, -102.40, 10, "", "tr"],
-  ["desk/newspaper.png", 293.04, 320.00, 1, 0, 0, 1, 1189.15, -51.42, 8, "", "tr"],
-  ["desk/pen-navy.png", 153.60, 263.28, 0.688, -0.725, 0.725, 0.688, 756.35, -17.56, 9, "", ""],
-  ["desk/pen-wood.png", 275.04, 37.52, 0.914, 0.407, -0.407, 0.914, 720.72, -25.71, 9, "", ""],
-  ["desk/pen-black.png", 182.00, 300.00, 0.33, -0.944, 0.944, 0.33, 35.60, 633.39, 8, "", ""],
-  ["desk/earphone-case-brown.png", 170.08, 300.24, 0.982, -0.187, 0.187, 0.982, 67.63, 343.49, 26, "", ""],
-  ["desk/earbud-1.png", 69.52, 65.84, 0.963, 0.268, -0.268, 0.963, 60.75, 505.20, 9, "", ""],
-  ["desk/earbud-2.png", 66.80, 47.68, 0.812, -0.584, 0.584, 0.812, 26.58, 425.67, 9, "", ""],
-  ["desk/glasses.png", 196.40, 267.52, -0.978, -0.208, -0.208, 0.978, 462.66, 58.18, 24, "", ""],
-  ["desk/id-strap.png", 220.00, 16.16, 0.37, 0.929, 0.929, -0.37, 1118.80, -158.48, 2, "", "tr"],
-  ["desk/id-holder.png", 276.88, 140.80, 0.37, 0.929, 0.929, -0.37, 1087.61, 84.24, 5, "", "tr"],
+  ["desk/sheet-cream.webp", 312.00, 441.04, 0.993, 0.116, -0.116, 0.993, 1210.52, -120.85, 1.6, "", "tr"],
+  ["desk/sheet-kraft.webp", 334.08, 472.16, 1, 0.017, -0.017, 1, 669.14, 148.00, 1.6, "", ""],
+  ["desk/notepad-kraft.webp", 422.48, 384.00, 1, 0, 0, 1, 1128.63, 473.12, 9, "", "r"],
+  ["desk/sheet-fibre.webp", 312.00, 441.04, 0.974, -0.225, 0.225, 0.974, -161.60, 351.85, 1.6, "", "l"],
+  ["desk/sheet-beige.webp", 312.00, 441.04, 0.99, -0.139, 0.139, 0.99, -99.17, 370.97, 1.6, "", "l"],
+  ["desk/paper-lined.webp", 300.00, 492.00, 0.999, -0.052, 0.052, 0.999, -56.67, 317.80, 1.6, "", ""],
+  ["desk/sheet-aged-1.webp", 330.00, 511.04, 0.998, 0.07, -0.07, 0.998, 27.22, 261.22, 1.6, "", ""],
+  ["desk/card-aged.webp", 330.00, 216.00, 0.988, -0.156, 0.156, 0.988, 12.14, 358.75, 1.8, "", ""],
+  ["desk/note-taped.webp", 250.00, 444.00, 0.966, -0.259, 0.259, 0.966, -66.20, 648.73, 1.6, "", ""],
+  ["desk/pencil-red.webp", 286.00, 85.04, 0.982, -0.19, 0.19, 0.982, 77.29, 502.57, 7, "", ""],
+  ["desk/laptop.webp", 682.48, 627.60, 0.999, 0.035, -0.035, 0.999, -221.53, -263.21, 15, "alu", ""],
+  ["desk/novel.webp", 380.00, 244.00, 0.946, -0.326, 0.326, 0.946, 352.34, -64.89, 20, "", ""],
+  ["desk/sketch-wall.webp", 322.00, 195.20, 0.996, 0.085, -0.085, 0.996, 122.75, 641.91, 1.6, "", ""],
+  ["desk/clip-a.webp", 72.00, 66.48, -0.966, 0.258, -0.258, -0.966, 341.53, 437.43, 11, "", ""],
+  ["desk/newspaper.webp", 380.95, 416.00, 1, 0, 0, 1, 1189.15, -147.42, 8, "", "tr"],
+  ["desk/pen-navy.webp", 153.60, 263.28, 0.688, -0.725, 0.725, 0.688, 756.35, -17.56, 9, "", ""],
+  ["desk/pen-wood.webp", 275.04, 37.52, 0.914, 0.407, -0.407, 0.914, 720.72, -25.71, 9, "", ""],
+  ["desk/pen-black.webp", 182.00, 300.00, 0.33, -0.944, 0.944, 0.33, 35.60, 633.39, 8, "", ""],
+  ["desk/earphone-case-brown.webp", 170.08, 300.24, 0.982, -0.187, 0.187, 0.982, 67.63, 343.49, 26, "", ""],
+  ["desk/earbud-1.webp", 69.52, 65.84, 0.963, 0.268, -0.268, 0.963, 60.75, 505.20, 9, "", ""],
+  ["desk/earbud-2.webp", 66.80, 47.68, 0.812, -0.584, 0.584, 0.812, 26.58, 425.67, 9, "", ""],
+  ["desk/glasses.webp", 196.40, 267.52, -0.978, -0.208, -0.208, 0.978, 462.66, 58.18, 24, "", ""],
+  ["desk/id-strap.webp", 220.00, 16.16, 0.37, 0.929, 0.929, -0.37, 1118.80, -158.48, 2, "", "tr"],
+  ["desk/id-holder.webp", 276.88, 140.80, 0.37, 0.929, 0.929, -0.37, 1087.61, 84.24, 5, "", "tr"],
   ["@id", 69.84, 102.80, 0.995, 0.101, -0.101, 0.995, 1199.50, 184.51, 0, "", "tr"],
-  ["desk/brat-card.png", 126.32, 170.88, 0.988, 0.152, -0.152, 0.988, 1265.49, 570.27, 2, "", "r"],
+  ["desk/brat-card.webp", 126.32, 170.88, 0.988, 0.152, -0.152, 0.988, 1265.49, 570.27, 2, "", "r"],
   ["@green", 98.96, 100.96, 0.987, 0.161, -0.161, 0.987, 1276.53, 608.34, 0, "", "r"],
   ["@brat", 66.40, 30.40, 0.987, 0.161, -0.161, 0.987, 1287.57, 644.76, 0, "", "r"],
-  ["desk/journal-leather.png", 350.00, 239.04, 0.974, -0.225, 0.225, 0.974, 1150.60, 754.88, 14, "", "br"],
-  ["desk/pencil-cup.png", 174.00, 128.00, 0.999, -0.034, 0.034, 0.999, 1046.30, -37.86, 64, "", ""],
-  ["desk/clip-a.png", 72.00, 66.48, 0.953, -0.303, 0.303, 0.953, 1110.23, 120.88, 11, "", ""],
-  ["desk/sheet-aged-2.png", 330.00, 502.00, 0.995, 0.105, -0.105, 0.995, 784.11, 159.31, 1.6, "", ""],
-  ["desk/photo-print.png", 155.84, 204.00, -0.906, -0.422, 0.422, -0.906, 1311.79, 596.95, 1.8, "grey", ""],
-  ["desk/camera-red.png", 255.84, 255.84, 0.964, 0.266, -0.266, 0.964, 1130.44, 294.04, 26, "", ""],
-  ["desk/ribbon.png", 189.28, 116.16, 0.992, 0.127, -0.127, 0.992, 1158.08, 416.08, 2.5, "", ""],
+  ["desk/journal-leather.webp", 350.00, 239.04, 0.974, -0.225, 0.225, 0.974, 1150.60, 754.88, 14, "", "br"],
+  ["desk/pencil-cup.webp", 174.00, 128.00, 0.999, -0.034, 0.034, 0.999, 1046.30, -37.86, 64, "", ""],
+  ["desk/clip-a.webp", 72.00, 66.48, 0.953, -0.303, 0.303, 0.953, 1110.23, 120.88, 11, "", ""],
+  ["desk/sheet-aged-2.webp", 330.00, 502.00, 0.995, 0.105, -0.105, 0.995, 784.11, 159.31, 1.6, "", ""],
+  ["desk/photo-print.webp", 155.84, 204.00, -0.906, -0.422, 0.422, -0.906, 1311.79, 596.95, 1.8, "grey", ""],
+  ["desk/camera-red.webp", 255.84, 255.84, 0.964, 0.266, -0.266, 0.964, 1130.44, 294.04, 26, "", ""],
+  ["desk/ribbon.webp", 176.00, 107.13, 0.992, 0.127, -0.127, 0.992, 1164.76, 420.74, 2.5, "", ""],
 ];
 const v = { shc: "12,7,4", grade: "sepia(.13) saturate(.93) contrast(.97)", rest: { cx: 741.2, cy: 473.2, r: -3, s: .9 }, brat: ["#ffd62a", "#17130f"] };
 const HASH = location.hash.slice(1), NIGHT = !/(^|&)day/.test(HASH);
@@ -229,12 +241,12 @@ root.style.setProperty("--shc", v.shc); root.style.setProperty("--grade", v.grad
 // A shadow from an object's height: a faint line where it meets the desk, a soft core beside it, a wider, fainter spread. Light from the top left.
 const L = [.6, .8];
 const shadow = (h) => h <= 0 ? "none" : h < 3
-  ? [`drop-shadow(.2px .4px .5px rgba(var(--shc), .2))`, `drop-shadow(${(h * .32 * L[0]).toFixed(2)}px ${(h * .32 * L[1]).toFixed(2)}px 1.2px rgba(var(--shc), .2))`, `drop-shadow(${(h * 1.1 * L[0]).toFixed(2)}px ${(h * 1.1 * L[1]).toFixed(2)}px 3.4px rgba(var(--shc), .13))`].join(" ")
-  : [`drop-shadow(.3px .4px .8px rgba(var(--shc), .22))`,
-    `drop-shadow(${(h * .34 * L[0]).toFixed(2)}px ${(h * .34 * L[1]).toFixed(2)}px ${Math.max(1.6, h * .42).toFixed(2)}px rgba(var(--shc), .3))`,
-    `drop-shadow(${(h * .9 * L[0]).toFixed(2)}px ${(h * .9 * L[1]).toFixed(2)}px ${Math.max(3, h * .85).toFixed(2)}px rgba(var(--shc), .17))`,
-    h >= 12 ? `drop-shadow(0 0 ${h.toFixed(1)}px rgba(var(--shc), .08))` : ""].join(" ");
-const inner = (src) => src === "@green" ? `<div style="width:100%;height:100%;background:${v.brat[0]}"></div>` : src === "@brat" ? `<div style="width:100%;height:100%;font:30px/30px Arial, Helvetica, sans-serif;text-align:center;color:${v.brat[1]};white-space:nowrap">b.rat</div>` : src === "@id" ? `<div class="idc" style="width:100%;height:100%"><u></u><img src="img/portrait.jpg" alt="Bhavika's ID photo" /><b>Bhavika Rathore</b></div>` : `<img src="img/${src}" alt="" />`;
+  ? [`drop-shadow(.3px .5px .6px rgba(var(--shc), .55))`, `drop-shadow(${(h * .5 * L[0]).toFixed(2)}px ${(h * .5 * L[1]).toFixed(2)}px 1.6px rgba(var(--shc), .5))`, `drop-shadow(${(h * 1.6 * L[0]).toFixed(2)}px ${(h * 1.6 * L[1]).toFixed(2)}px 5px rgba(var(--shc), .38))`].join(" ")
+  : [`drop-shadow(.4px .6px .8px rgba(var(--shc), .6))`,
+    `drop-shadow(${(h * .4 * L[0]).toFixed(2)}px ${(h * .4 * L[1]).toFixed(2)}px ${Math.max(1.8, h * .4).toFixed(2)}px rgba(var(--shc), .62))`,
+    `drop-shadow(${(h * 1.05 * L[0]).toFixed(2)}px ${(h * 1.05 * L[1]).toFixed(2)}px ${Math.max(4, h * .9).toFixed(2)}px rgba(var(--shc), .46))`,
+    h >= 12 ? `drop-shadow(0 0 ${(h * 1.1).toFixed(1)}px rgba(var(--shc), .26))` : ""].join(" ");
+const inner = (src) => src === "@green" ? `<div style="width:100%;height:100%;background:${v.brat[0]}"></div>` : src === "@brat" ? `<div style="width:100%;height:100%;font:30px/30px Arial, Helvetica, sans-serif;text-align:center;color:${v.brat[1]};white-space:nowrap">b.rat</div>` : src === "@id" ? `<div class="idc" style="width:100%;height:100%"><u></u><img src="img/portrait.webp" alt="Bhavika's ID photo" /><b>Bhavika Rathore</b></div>` : `<img src="img/${src}" alt="" />`;
 const things = document.getElementById("things");
 things.innerHTML = T.map((row, i) => `<div class="o ${row[10] || ""}" style="z-index:${i * 10}"><div style="width:${row[1]}px;height:${row[2]}px">${inner(row[0])}</div></div>`).join("");
 const els = [...things.children];
@@ -248,34 +260,52 @@ const pose = (p) => `translate(${p.cx}px, ${p.cy}px) rotate(${p.r}deg) scale(${p
 let W = 1440, H = 800, S = 1, FX = 720, FY = 400;
 const ax = (cx, a) => a.includes("r") ? W - (1440 - cx) * S : a.includes("l") ? cx * S : W / 2 + (cx - 720) * S;
 const ay = (cy, a) => a.includes("t") ? cy * S : a.includes("b") ? H - (800 - cy) * S : H / 2 + (cy - 400) * S;
+let SH = 0;                                                     // the scale the shadows were last drawn for
+const shadows = () => { SH = S; T.forEach((row, i) => { els[i].style.filter = shadow(row[9] * S); }); };
 function fit() {
   W = innerWidth; H = innerHeight;
   S = Math.min(W / 1440, H / 780);
   if (W < 760) S = Math.max(S, Math.min(W * .9 / 476, H * .8 / 576));   // on a phone the file itself must stay readable
   root.style.setProperty("--s", S.toFixed(4));
-  T.forEach((row, i) => { const [, w, h, a, b, c, d, x, y, ht, , anc] = row, cx = a * w / 2 + c * h / 2 + x, cy = b * w / 2 + d * h / 2 + y;
-    els[i].style.filter = shadow(ht * S);
+  T.forEach((row, i) => { const [, w, h, a, b, c, d, x, y, , , anc] = row, cx = a * w / 2 + c * h / 2 + x, cy = b * w / 2 + d * h / 2 + y;
     els[i].firstElementChild.style.transform = `translate(${ax(cx, anc || "").toFixed(2)}px, ${ay(cy, anc || "").toFixed(2)}px) scale(${S.toFixed(4)}) translate(${-cx}px, ${-cy}px) matrix(${a},${b},${c},${d},${x},${y})`; });
   fgwrap.style.transform = `translate(${(W / 2).toFixed(2)}px, ${(H / 2).toFixed(2)}px) scale(${S.toFixed(4)}) translate(-720px, -400px)`;
   FX = W / 2 + (REST.cx - 720) * S; FY = H / 2 + (REST.cy - 400) * S;
   stage.style.setProperty("--fx", (FX + PAD).toFixed(1) + "px"); stage.style.setProperty("--fy", (FY + PAD).toFixed(1) + "px");
 }
-addEventListener("resize", fit); fit();
+// resizing: one layout per frame at most; the shadows (the costly part) are redrawn only after the window has stopped changing
+let raf = 0, settle = 0;
+addEventListener("resize", () => { root.classList.add("resizing"); if (!raf) raf = requestAnimationFrame(() => { raf = 0; fit(); }); clearTimeout(settle); settle = setTimeout(() => { if (Math.abs(S - SH) / SH > .04) shadows(); root.classList.remove("resizing"); }, 220); });
+fit(); shadows();
+
 
 const calm = matchMedia("(prefers-reduced-motion: reduce)");
 let opening = false, lifted = 0;
 const off = document.getElementById("off"); off.addEventListener("animationend", () => off.remove());
+{ const loader = document.getElementById("loader"), bar = document.getElementById("bar");
+  const urls = [...new Set([...document.images].map((im) => im.currentSrc || im.src).concat(["img/desk/wood.webp", "img/kraft-file.webp"]))];
+  let n = 0, shown = false; const step = () => { n++; bar.style.width = Math.round(n / urls.length * 100) + "%"; };
+  const ready = () => { if (shown) return; shown = true; loader.classList.add("done"); root.classList.add("lit"); setTimeout(() => loader.remove(), 700);
+    const l = document.createElement("link"); l.rel = "prefetch"; l.href = hit.getAttribute("href"); document.head.appendChild(l); };   // the open file, ready for the click
+  Promise.all(urls.map((u) => new Promise((res) => { const im = new Image(); im.onload = im.onerror = () => { step(); res(); }; im.src = u; }))).then(() => document.fonts.ready).then(ready);
+  setTimeout(ready, 8000); }
 
-// THE POINTER. It carries a second pool of light, and the whole desk shifts a few pixels the other way, so you look around rather than at a picture.
-// Left alone for a while, the light drifts over the desk by itself.
-{ let tx = FX + 380 * S, ty = FY + 60 * S, lx = tx, ly = ty, px = 0, py = 0, tpx = 0, tpy = 0, moved = -1e9; const t0 = performance.now();
-  const m = HASH.match(/light=(-?\d+),(-?\d+)/); if (m) { tx = lx = +m[1]; ty = ly = +m[2]; }
-  addEventListener("pointermove", (e) => { if (e.pointerType === "touch") return; tx = e.clientX; ty = e.clientY; moved = performance.now(); tpx = -(e.clientX / W - .5) * 2 * 14; tpy = -(e.clientY / H - .5) * 2 * 10; });
-  const tick = (now) => { if (!m && !calm.matches && now - moved > 2600) { const t = (now - t0) / 1000; tx = W / 2 + Math.cos(t * .21 - .5) * W * .37; ty = H / 2 + Math.sin(t * .33 + .4) * H * .34; tpx *= .96; tpy *= .96; }
-    if (opening) { tpx = 0; tpy = 0; }
-    lx += (tx - lx) * .07; ly += (ty - ly) * .07; px += (tpx - px) * .06; py += (tpy - py) * .06;
-    torch.style.transform = `translate3d(${(lx + PAD).toFixed(1)}px, ${(ly + PAD).toFixed(1)}px, 0)`;
-    if (!calm.matches) pan.style.transform = `translate3d(${px.toFixed(2)}px, ${py.toFixed(2)}px, 0)`;
+// THE POINTER. It carries a second pool of light, and the scene shifts against it in layers, the way a near thing moves more than a far one:
+// the wood least, the objects more, the file most. Small, eased, and it settles back when the pointer leaves the window.
+// Until the pointer is first used (and on touch screens) the light drifts by itself; after that it stays with the pointer.
+{ let tx = FX + 380 * S, ty = FY + 60 * S, lx = tx, ly = ty, nx = 0, ny = 0, cxp = 0, cyp = 0, used = false; const t0 = performance.now();
+  const wood = document.getElementById("wood");
+  const m = HASH.match(/light=(-?\d+),(-?\d+)/); if (m) { tx = lx = +m[1]; ty = ly = +m[2]; used = true; }
+  addEventListener("pointermove", (e) => { if (e.pointerType === "touch") return; used = true; tx = e.clientX; ty = e.clientY; nx = e.clientX / W - .5; ny = e.clientY / H - .5; });
+  document.documentElement.addEventListener("pointerleave", () => { nx = 0; ny = 0; });
+  const tick = (now) => { if (!used && !calm.matches) { const t = (now - t0) / 1000; tx = W / 2 + Math.cos(t * .21 - .5) * W * .37; ty = H / 2 + Math.sin(t * .33 + .4) * H * .34; }
+    if (opening) { nx = 0; ny = 0; }
+    lx += (tx - lx) * .16; ly += (ty - ly) * .16; cxp += (nx - cxp) * .09; cyp += (ny - cyp) * .09;
+    if (Math.abs(tx - lx) > .05 || Math.abs(ty - ly) > .05 || !torch.style.transform) torch.style.transform = `translate3d(${(lx + PAD).toFixed(1)}px, ${(ly + PAD).toFixed(1)}px, 0)`;
+    if (!calm.matches && (Math.abs(nx - cxp) > .0004 || Math.abs(ny - cyp) > .0004)) { const far = 10, mid = 24, near = 34;
+      wood.style.translate = `${(-cxp * far).toFixed(2)}px ${(-cyp * far * .7).toFixed(2)}px`;
+      things.style.translate = `${(-cxp * mid).toFixed(2)}px ${(-cyp * mid * .7).toFixed(2)}px`;
+      fgwrap.style.translate = `${(-cxp * near).toFixed(2)}px ${(-cyp * near * .7).toFixed(2)}px`; }
     requestAnimationFrame(tick); };
   requestAnimationFrame(tick); }
 
@@ -299,7 +329,7 @@ function open() {
     o.animate([{ transform: "translate(0px, 0px) rotate(0deg)" }, { transform: `translate(${x / len * far}px, ${y / len * far}px) rotate(${(x > 0 ? 1 : -1) * 14}deg)` }], { duration: PUSH + len * .35 / S, delay: Math.min(260, len * .28 / S), easing: "cubic-bezier(.6,.02,.85,.5)", fill: "forwards" }); });
   // 2. the lamp-lit dark lifts; the desk itself stays
   const slow = { duration: PUSH, delay: 120, easing: "ease-in-out", fill: "forwards" };
-  ["lamp", "falloff", "wash", "grainall", "dark", "torchwrap"].forEach((id) => { const el = document.getElementById(id); el.animate([{ opacity: getComputedStyle(el).opacity }, { opacity: 0 }], slow); });
+  ["lamp", "falloff", "dark", "torchwrap"].forEach((id) => { const el = document.getElementById(id); el.animate([{ opacity: getComputedStyle(el).opacity }, { opacity: 0 }], slow); });
   // 3. move in on the file: it straightens, grows, and its spine comes to the middle so the cover can open to the left
   const s = Math.min(1.25, (W - 40) / 1180, (H - 96) / 700) / S, to = { cx: 720 + 250 * s, cy: 400, s };
   fg.animate([{ transform: `translate(${REST.cx}px, ${REST.cy}px) scale(1) rotate(0deg) translate(${-REST.cx}px, ${-REST.cy}px)` }, { transform: `translate(${to.cx}px, ${to.cy}px) scale(${to.s / REST.s}) rotate(${-REST.r}deg) translate(${-REST.cx}px, ${-REST.cy}px)` }], { duration: MOVE, delay: 180, easing: ease, fill: "forwards" });
