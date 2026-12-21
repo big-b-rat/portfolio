@@ -151,6 +151,91 @@ body.opening #fileCover { filter: none !important; transition: none; }
 .onf { position: absolute; left: 0; top: 0; width: 528px; height: 640px; }
 .clipS { position: absolute; left: 98px; top: -72px; width: 125px; filter: drop-shadow(.3px .4px .8px rgba(var(--shc), .22)) drop-shadow(2.8px 3.8px 5px rgba(var(--shc), .3)) drop-shadow(7px 10px 11px rgba(var(--shc), .17)); }
 .clipS img { width: 100%; filter: brightness(1.22) contrast(1.3); }
+/* THE OPEN FILE. What lies inside once the cover has swung open, in the file's own units (1 unit is about 1 px on a laptop).
+   The spine is x = 0: the left page runs from -500 to 0 (the inside of the cover), the right page from 0 to 500.
+   Everything is a physical thing with its own paper, lit from the top left like the desk. No buttons, no stamps. */
+.inner { position: absolute; left: 0; top: 0; width: 528px; height: 640px; transform-origin: 0 0; display: none; pointer-events: none; }
+body.open .inner { display: block; }
+.inner a, .inner .live { pointer-events: auto; }
+.el { position: absolute; left: var(--x); top: var(--y); rotate: var(--r, 0deg); }
+.mono { font-family: "IBM Plex Mono", ui-monospace, monospace; }
+.serif { font-family: "IBM Plex Serif", Georgia, serif; }
+.hand { font-family: "Reenie Beanie", cursive; font-weight: 400; }
+.sh1 { box-shadow: 0 .5px .8px rgba(var(--shc), .45), 1.5px 2.5px 3px rgba(var(--shc), .32), 5px 9px 14px -4px rgba(var(--shc), .38); }
+
+/* ID card: PVC, a yellow band, her photo, laminate sheen; the silver clip holds it to the cover */
+.idk { width: 214px; height: 346px; border-radius: 11px; background: #f7f5ef var(--grain); overflow: visible; color: var(--ink); }
+.idk::after { content: ""; position: absolute; inset: 0; border-radius: 11px; pointer-events: none; background: linear-gradient(118deg, rgba(255,255,255,.55) 0, rgba(255,255,255,0) 32%, rgba(255,255,255,0) 64%, rgba(255,255,255,.22) 76%, rgba(255,255,255,0) 90%); }
+.idk .band { height: 38px; border-radius: 11px 11px 0 0; background: #ffd62a var(--grain); display: flex; align-items: flex-end; justify-content: space-between; padding: 0 12px 7px; font: 600 6.6px/1 "Albert Sans", sans-serif; letter-spacing: .16em; text-transform: uppercase; }
+.idk .slot { position: absolute; left: 50%; top: 9px; width: 38px; height: 7px; margin-left: -19px; border-radius: 4px; background: #4a3b16; box-shadow: inset 0 1.5px 2px rgba(0,0,0,.6); opacity: .85; }
+.idk .top { display: flex; gap: 12px; padding: 13px 12px 0; }
+.idk .photo { width: 92px; height: 112px; object-fit: cover; object-position: 50% 22%; border-radius: 4px; filter: saturate(.92) contrast(.98); box-shadow: inset 0 0 0 1px rgba(0,0,0,.08); }
+.idk .no { margin: 4px 0 0; display: flex; flex-direction: column; align-items: flex-end; flex: 1; font: 600 6.4px/1.5 "Albert Sans", sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #3d3630; }
+.idk .no b { font: 400 31px/1 "IBM Plex Serif", serif; letter-spacing: -.01em; color: var(--ink); margin: 3px 0 9px; text-transform: none; }
+.idk h2 { margin: 13px 12px 0; font: 500 21px/1.05 "IBM Plex Serif", serif; letter-spacing: -.01em; }
+.idk .role { margin: 4px 12px 0; padding-bottom: 7px; border-bottom: 1.4px solid var(--ink); font: 600 7.4px/1 "Albert Sans", sans-serif; letter-spacing: .16em; text-transform: uppercase; }
+.idk dl { margin: 0 12px; font-size: 8.2px; line-height: 1.3; }
+.idk dl div { display: grid; grid-template-columns: 56px 1fr; padding: 5px 0 4px; border-bottom: .8px solid rgba(33,28,24,.22); }
+.idk dt { font: 600 5.8px/1.7 "Albert Sans", sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #5b534b; }
+.idk dd { margin: 0; }
+.idk .foot { display: flex; justify-content: space-between; align-items: flex-end; margin: 9px 12px 0; }
+.idk .bars { width: 82px; height: 22px; background: repeating-linear-gradient(90deg, #1a1612 0 1.4px, transparent 1.4px 2.6px, #1a1612 2.6px 3.4px, transparent 3.4px 4.6px, #1a1612 4.6px 6.6px, transparent 6.6px 7.6px); }
+.idk .sig { font: 26px/1 "Reenie Beanie", cursive; rotate: -6deg; translate: 0 2px; }
+.idk .iclip { position: absolute; left: 66px; top: -44px; width: 82px; filter: brightness(1.18) contrast(1.25) drop-shadow(.4px .6px .8px rgba(var(--shc), .4)) drop-shadow(3px 5px 5px rgba(var(--shc), .32)); }
+
+/* the index: a typed sheet of crumpled cream paper, taped down; the case being looked at is circled in pencil */
+.idx { width: 226px; height: 356px; padding: 30px 16px 0 20px; background: #efe6d2 url(img/desk/sheet-cream.webp) 30% 20% / 420px auto; color: #231d17; }
+.idx::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, transparent 13px, rgba(190,60,50,.35) 13px 14px, transparent 14px); pointer-events: none; }
+.idx .tape { position: absolute; left: 70px; top: -15px; width: 92px; rotate: -3deg; opacity: .92; }
+.idx header { display: flex; justify-content: space-between; font: 500 7.4px/1 "IBM Plex Mono", monospace; letter-spacing: .2em; text-transform: uppercase; padding-bottom: 8px; border-bottom: 1.2px solid #231d17; margin-bottom: 4px; }
+.idx ol { list-style: none; margin: 0; padding: 0; }
+.idx li a { position: relative; display: grid; grid-template-columns: 1fr auto; align-items: end; column-gap: 6px; padding: 10px 0 9px; text-decoration: none; color: inherit; border-bottom: .8px dashed rgba(35,29,23,.28); cursor: pointer; }
+.idx .nm { position: relative; justify-self: start; font: 400 19.5px/1 "IBM Plex Serif", serif; letter-spacing: -.01em; }
+.idx .nm.hand { font: 27px/.8 "Reenie Beanie", cursive; }
+.idx .pg { font: 500 9px/1 "IBM Plex Mono", monospace; color: #6a5f53; }
+.idx .mt { grid-column: 1 / -1; margin-top: 5px; font: 400 7px/1 "IBM Plex Mono", monospace; letter-spacing: .14em; text-transform: uppercase; color: #6a5f53; }
+.idx .ring { position: absolute; left: -9px; top: -8px; width: calc(100% + 20px); height: calc(100% + 15px); overflow: visible; pointer-events: none; }
+.idx .ring path { fill: none; stroke: #2b2622; stroke-width: 1.5; stroke-linecap: round; opacity: .82; stroke-dasharray: 1 2; stroke-dashoffset: 1; }
+.idx li.on .ring path { animation: ring .5s cubic-bezier(.5,0,.3,1) forwards; }
+@keyframes ring { to { stroke-dashoffset: 0; } }
+.idx .hint { position: absolute; left: 20px; bottom: 14px; margin: 0; font: 22px/1 "Reenie Beanie", cursive; color: #6a5f53; rotate: -1.5deg; }
+
+/* business card: thick cotton card, pressed type */
+.bcd { width: 268px; height: 156px; padding: 18px 20px 0 20px; background: #f4efe3 var(--grain); border-radius: 2px; color: #1f1a15; }
+.bcd::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(120% 90% at 20% 0, rgba(255,255,255,.35), rgba(255,255,255,0) 60%); }
+.bcd .dot { position: absolute; right: 18px; top: 18px; width: 11px; height: 11px; border-radius: 50%; background: #ffd62a; box-shadow: inset 0 -1px 1px rgba(120,90,0,.35); }
+.bcd b { display: block; font: 500 19px/1 "IBM Plex Serif", serif; letter-spacing: -.01em; text-shadow: 0 .6px 0 rgba(255,255,255,.7); }
+.bcd .rl { display: block; margin: 5px 0 11px; padding-bottom: 9px; border-bottom: .8px solid rgba(31,26,21,.4); font: 600 6.8px/1 "Albert Sans", sans-serif; letter-spacing: .18em; text-transform: uppercase; color: #4b433b; }
+.bcd a { display: block; width: fit-content; font: 400 9.4px/1.75 "IBM Plex Mono", monospace; color: inherit; text-decoration: none; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .25s ease; }
+.bcd a:hover, .bcd a:focus-visible { background-size: 100% 1px; outline: none; }
+
+/* her sticky note */
+.stk { width: 150px; height: 148px; padding: 16px 13px 0 14px; background: linear-gradient(178deg, #e9d56c 0, #f2e07f 13%, #f5e489 58%, #efdb76 100%); border-bottom-right-radius: 26px 6px; font: 23px/.98 "Reenie Beanie", cursive; color: #1d1812; margin: 0;
+  box-shadow: 0 .6px 1px rgba(var(--shc), .4), 0 9px 10px -8px rgba(var(--shc), .6), 6px 16px 16px -14px rgba(var(--shc), .5); }
+
+/* THE RIGHT PAGE: the case the index points at, as a little pile of prints */
+.pv { position: absolute; left: 0; top: 0; width: 500px; height: 640px; }
+.pv .pc { position: absolute; left: var(--x); top: var(--y); rotate: var(--r, 0deg); }
+.slip { width: 280px; padding: 13px 18px 13px; background: #f1ead9 url(img/desk/sheet-beige.webp) 40% 30% / 520px auto; color: #1f1a15; }
+.slip small { display: flex; justify-content: space-between; font: 500 7.2px/1 "IBM Plex Mono", monospace; letter-spacing: .2em; text-transform: uppercase; color: #5e5449; }
+.slip strong { display: block; margin: 8px 0 7px; font: 400 38px/.95 "IBM Plex Serif", serif; letter-spacing: -.02em; }
+.slip span { font: 400 7.4px/1 "IBM Plex Mono", monospace; letter-spacing: .16em; text-transform: uppercase; color: #5e5449; }
+.print { display: block; padding: 9px 9px 9px; background: #fbfaf6; border-radius: 1.5px; color: inherit; text-decoration: none; }
+.print img, .print video { display: block; width: 100%; height: auto; background: #ddd5c6; }
+.print::after { content: ""; position: absolute; inset: 9px; pointer-events: none; background: linear-gradient(125deg, rgba(255,255,255,.22), rgba(255,255,255,0) 34%); }
+.print .tp { position: absolute; width: 92px; left: -26px; top: -14px; rotate: -32deg; opacity: .9; z-index: 1; }
+a.print { transition: translate .25s ease, box-shadow .25s ease; }
+a.print:hover { translate: 0 -3px; }
+.strip { width: 300px; padding: 9px 13px 8px; background: #fdfcf8 var(--grain); font: 400 11px/1.45 "IBM Plex Mono", monospace; color: #221c16; margin: 0; }
+.ann { margin: 0; width: 158px; font: 27px/.86 "Reenie Beanie", cursive; color: #a3261b; }
+.ann svg { position: absolute; left: 4px; top: calc(100% + 2px); width: 40px; height: 34px; overflow: visible; }
+.ann path { fill: none; stroke: #a3261b; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.go { font: 30px/1 "Reenie Beanie", cursive; color: #1d1812; text-decoration: none; white-space: nowrap; }
+.go::after { content: ""; display: block; height: 7px; margin-top: -2px; background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 8' preserveAspectRatio='none'><path d='M2 5 C 30 2, 60 7, 90 4 S 112 3, 118 4' fill='none' stroke='%231d1812' stroke-width='1.6' stroke-linecap='round'/></svg>") 0 0 / 100% 100% no-repeat; transform-origin: 0 50%; transition: transform .3s ease; transform: scaleX(.92); }
+.go:hover::after, .go:focus-visible::after { transform: scaleX(1.04); }
+.go:focus-visible { outline: none; }
+.go.soon { margin: 0; color: #5e5449; font-size: 27px; }
+.go.soon::after { opacity: 0; }
 /* TABLETS. When the window is squarer than the desk, some objects are only shown there, to fill the wood that opens up (see EXTRA in the script). */
 .o.xtra { display: none; }
 html[data-mode="land"] .o.xland, html[data-mode="port"] .o.xport { display: block; }
@@ -191,6 +276,34 @@ body.opening .hit { pointer-events: none; cursor: default; }
               </div>
             </div>
           </div>
+        </div>
+        <div class="inner" id="inner">
+          <!-- the left page (inside the cover): who she is, the index, how to reach her -->
+          <article class="el idk sh1 live" style="--x:-474px;--y:52px;--r:-3.5deg" aria-label="Identity card">
+            <img class="iclip" src="img/clip-silver.webp" alt="" />
+                        <div class="band"><span>Case file</span><span>Design dept.</span></div>
+            <div class="top"><img class="photo" src="img/portrait-sq.webp" alt="Bhavika Rathore" /><p class="no">ID No.<b>BR·27</b>Issued 2026<br />Valid thru 2027</p></div>
+            <h2>Bhavika Rathore</h2><p class="role">Product designer</p>
+            <dl><div><dt>Unit</dt><dd>B.Des, Delhi Technological University</dd></div><div><dt>Status</dt><dd>Open to internships and placements</dd></div><div><dt>Clearance</dt><dd>Part designer, part detective</dd></div></dl>
+            <div class="foot"><span class="bars"></span><span class="sig">Bhavika</span></div>
+          </article>
+          <nav class="el idx sh1 live" style="--x:-240px;--y:40px;--r:1.2deg" aria-label="Index of cases">
+            <img class="tape" src="img/tape-masking.png" alt="" />
+            <header><span>Index</span><span>File BR·27</span></header>
+            <ol id="rows"></ol>
+            <p class="hint" id="hint">point at a case</p>
+          </nav>
+          <div class="el bcd sh1 live" style="--x:-462px;--y:438px;--r:2.4deg" aria-label="Contact card">
+            <span class="dot"></span>
+            <b>Bhavika Rathore</b><span class="rl">Product designer</span>
+            <a href="mailto:bhavika.rathore175@gmail.com">bhavika.rathore175@gmail.com</a>
+            <a href="https://www.linkedin.com/in/bhavika-rathore-bh4v1k4/" target="_blank" rel="noopener noreferrer">linkedin/bhavika-rathore ↗</a>
+            <a href="https://www.behance.net/bhavikarathore" target="_blank" rel="noopener noreferrer">behance/bhavikarathore ↗</a>
+            <a href="https://drive.google.com/file/d/1sJP7hzCwSzRk9RaClSENRd0o0TWRFrei/view?usp=drive_link" target="_blank" rel="noopener noreferrer">résumé, as a pdf ↗</a>
+          </div>
+          <p class="el stk" style="--x:-176px;--y:440px;--r:-2.5deg">looking for product design roles in consumer apps + fintech</p>
+          <!-- the right page: the case the index points at -->
+          <section class="pv" id="pv" aria-live="polite"></section>
         </div>
       </div></div>
       <div class="lamp" id="lamp"></div><div class="falloff" id="falloff"></div><div class="dark" id="dark"></div><div class="torchwrap" id="torchwrap"><div class="torch" id="torch"></div></div><div class="off" id="off"></div>
@@ -299,7 +412,7 @@ const els = [...things.children];
 const desk = document.getElementById("desk"), pan = document.getElementById("pan"), stage = document.getElementById("stage"), fgwrap = document.getElementById("fgwrap"), fg = document.getElementById("fg"), swing = document.getElementById("swing"), hit = document.getElementById("hit"), torch = document.getElementById("torch");
 const REST = v.rest, PAD = 26;
 const pose = (p) => `translate(${p.cx}px, ${p.cy}px) rotate(${p.r}deg) scale(${p.s}) translate(-250px, -320px)`;
-["fileUnder", "fileCover", "hit"].forEach((id) => { document.getElementById(id).style.transform = pose(REST); });
+["fileUnder", "fileCover", "hit", "inner"].forEach((id) => { document.getElementById(id).style.transform = pose(REST); });
 
 // LAYOUT. The design is 1440 x 800 and is scaled to fit the window; things in the middle stay with the file, things on an edge stay on that edge.
 let W = 1440, H = 800, S = 1, FX = 720, FY = 400;
@@ -335,13 +448,15 @@ let opening = false, lifted = 0;
 const off = document.getElementById("off"); off.addEventListener("animationend", () => off.remove());
 // LOADING. The loader (loader.js) stays up until every picture on the desk has arrived AND been decoded, and the fonts are in,
 // so the desk is painted whole underneath it and never builds up layer by layer. Twenty seconds is the most it will wait.
-{ let seen = false; try { seen = !!sessionStorage.getItem("seenDesk"); } catch (e) {}
+{ let seen = false, back = false; try { seen = !!sessionStorage.getItem("seenDesk");
+    const nav = performance.getEntriesByType("navigation")[0];
+    back = !!sessionStorage.getItem("deskOpen") && nav && nav.type === "back_forward"; sessionStorage.removeItem("deskOpen"); } catch (e) {}
   const waits = [...document.querySelectorAll("#desk img")].filter((im) => im.getAttribute("src") && im.getClientRects().length).map((im) => CaseLoader.element(im))
     .concat(["img/desk/wood.webp", "img/kraft-file.webp"].map((u) => CaseLoader.image(u)))
     .concat(document.fonts ? ['600 9px "IBM Plex Serif"', '500 18px "IBM Plex Serif"', '36px "Reenie Beanie"', '700 7px "Albert Sans"'].map((f) => CaseLoader.add(document.fonts.load(f))) : []);
   Promise.race([Promise.all(waits).then(() => document.fonts && document.fonts.ready), new Promise((res) => setTimeout(res, 20000))])
-    .then(() => CaseLoader.finish(seen ? 700 : 1500))
-    .then(() => { root.classList.add("lit"); blinkDoodle(document.getElementById("face"), 2600); try { sessionStorage.setItem("seenDesk", "1"); } catch (e) {}
+    .then(() => { if (back) openNow(); return CaseLoader.finish(seen ? 700 : 1500); })
+    .then(() => { root.classList.add("lit"); if (back) return; blinkDoodle(document.getElementById("face"), 2600); try { sessionStorage.setItem("seenDesk", "1"); } catch (e) {}
       invite(); });
 }
 
@@ -387,7 +502,7 @@ const openPose = () => { const s = Math.min(1.25, (W - 40) / 1180, (H - 96) / 70
 const touch = matchMedia("(hover: none)");
 hit.addEventListener("click", (e) => { e.preventDefault(); if (opening) return; open(calm.matches ? "soft" : touch.matches ? "light" : "full"); });
 function open(how) {
-  opening = true;
+  opening = true; fill();
   if (how === "soft") return softOpen();
   const PUSH = 760, MOVE = 900, SWING = 820, ease = "cubic-bezier(.55,0,.2,1)", k = 1;
   document.body.classList.add("opening");
@@ -412,7 +527,7 @@ function open(how) {
   document.getElementById("funion").animate([{ opacity: 1 }, { opacity: 0 }], { duration: 120 * k, delay: at, fill: "forwards" });
   document.getElementById("inside").animate([{ opacity: 0 }, { opacity: 0, offset: .499 }, { opacity: 1, offset: .5 }, { opacity: 1 }], flip);
   // 5. open: the file lies open on the wood. (Its contents come next.)
-  swung.finished.then(() => { isOpen = true; things.style.visibility = "hidden"; document.body.classList.add("open"); if (innerWidth !== W || innerHeight !== H) placeOpen(); });
+  swung.finished.then(() => { isOpen = true; things.style.visibility = "hidden"; document.body.classList.add("open"); arrive(); if (innerWidth !== W || innerHeight !== H) placeOpen(); });
 }
 function lightsOff(timing) {
   ["lamp", "falloff", "dark", "torchwrap"].forEach((id) => { const el = document.getElementById(id);
@@ -430,12 +545,103 @@ function softOpen() {
     fg.style.transform = openPose(); swing.getAnimations().forEach((a) => a.cancel()); swing.style.transform = hinge(-180);
     ["cover", "onfile", "funion"].forEach((id) => { document.getElementById(id).style.opacity = 0; }); document.getElementById("inside").style.opacity = 1;
     isOpen = true; things.style.visibility = "hidden"; document.body.classList.add("open");
-    fg.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 420, easing: "ease-out" }); });
+    fg.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 420, easing: "ease-out" }); arrive(true); });
+}
+// coming back from a case page with Back: the file is already open, as it was left
+function openNow() {
+  opening = true; fill(); document.body.classList.add("opening");
+  const face = document.getElementById("face"); if (face) face.remove();
+  ["lamp", "falloff", "dark", "torchwrap"].forEach((id) => { document.getElementById(id).style.display = "none"; });
+  document.querySelector(".fsheet").style.opacity = 0;
+  fg.style.transform = openPose(); swing.style.transform = hinge(-180);
+  ["cover", "onfile", "funion"].forEach((id) => { document.getElementById(id).style.opacity = 0; }); document.getElementById("inside").style.opacity = 1;
+  isOpen = true; things.style.visibility = "hidden"; document.body.classList.add("open");
+}
+// THE OPEN FILE'S CONTENTS. The index on the left page points at a case; the right page shows that case as a little pile of
+// prints. Pointing at a case (hover, focus, or a first tap on a touch screen) lays out its pile; clicking it opens the case.
+const SF = "https://www.figma.com/proto/QPurmYWdVfrHe37IzG6LpR/Stylforge-Case-Study?node-id=0-13&p=f&viewport=619%2C163%2C0.03&t=ImZoMBdyZelUsp8y-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1";
+const CASES = [
+  { no: "01", name: "PlaySuper", meta: "Internship · rewards store", kind: "Internship · product design · 2026",
+    line: "A rewards store that lives inside mobile games.", go: null, soon: "full case on its way",
+    main: { src: "ps-home.jpg", alt: "A cooking game's home screen with the PlaySuper store placed in it", x: 26, y: 168, w: 444, r: -1.2 },
+    side: { src: "ps-shop.jpg", alt: "The PlaySuper in-game shop", x: 268, y: 344, w: 214, r: 4 },
+    strip: [34, 478, -1.4], cta: [282, 560, -2] },
+  { no: "02", name: "Taco Bell", meta: "Concept · app redesign", kind: "Concept · app redesign · 2026",
+    line: "Taco Bell owns the craving, but not the customer.", result: "six setup screens, gone", go: "file.html#taco-bell", label: "open the case",
+    main: { vid: "tb-loop.mp4", poster: "tb-phones.jpg", alt: "The redesigned Taco Bell ordering app in motion", x: 30, y: 166, w: 444, r: 1.2 },
+    strip: [36, 494, -1], ann: [322, 82, 3], cta: [300, 566, -2.5] },
+  { no: "03", name: "Billi", meta: "Competition · top 6", kind: "Cvent BeyondPixels · top 6 · 2026",
+    line: "An AI guide for a city that rearranges itself every night.", result: "shortlisted, top 6 teams", go: "file.html#billi", label: "open the case",
+    main: { src: "billi-board.jpg", alt: "A frame from the Billi film: a route across a city map made of coloured tiles", x: 22, y: 172, w: 400, r: -1.4 },
+    side: { src: "billi-phone.png", alt: "The Billi app's home screen", x: 368, y: 296, w: 112, r: 5 },
+    strip: [30, 452, 1.2, 300], ann: [322, 72, 3], cta: [56, 566, -1.5] },
+  { no: "04", name: "Stylforge", meta: "UX, branding · 2024", kind: "UX and branding · 2024",
+    line: "Brand and website for a B2B fashion platform.", go: SF, label: "walk the prototype ↗",
+    main: { src: "sf-imac.jpg", alt: "The Stylforge landing page on a desktop screen", x: 24, y: 166, w: 340, r: 1.6 },
+    side: { vid: "sf-loop.mp4", alt: "The Stylforge site in motion", x: 282, y: 330, w: 206, r: -3.5 },
+    strip: [30, 486, -1.2, 270], cta: [276, 574, -2] },
+  { no: "05", name: "+ play", hand: true, meta: "Illustrations · experiments", kind: "Also in this file · for fun",
+    line: "A small 3D island at dusk, with live sound. Built in code.", result: "this file is built in code too", go: "https://big-b-rat.github.io/lantern-hollow/", label: "play Lantern Hollow ↗",
+    main: { vid: "play-lantern.mp4", poster: "play-lantern.jpg", alt: "Lantern Hollow being played", x: 26, y: 168, w: 412, r: -1.2 },
+    side: { src: "play-dtu.jpg", alt: "DTU Portfolios, a live placement site", x: 298, y: 378, w: 184, r: 4.5 },
+    strip: [30, 456, 1, 258], ann: [326, 84, 3], cta: [44, 560, -1.5] },
+];
+const ext = (u) => !/^file\.html/.test(u);
+const pos = (x, y, r) => `--x:${x}px;--y:${y}px;--r:${r}deg`;
+const media = (m) => m.vid
+  ? `<video src="img/${m.vid}" ${m.poster ? `poster="img/${m.poster}"` : ""} muted loop autoplay playsinline preload="auto" aria-label="${m.alt}"></video>`
+  : `<img src="img/${m.src}" alt="${m.alt}" decoding="async" />`;
+const ring = `<svg class="ring" viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" vector-effect="non-scaling-stroke" d="M8 9 C 30 2, 78 1, 94 11 C 103 18, 96 33, 62 37 C 34 40, 6 35, 3 23 C 1 13, 16 6, 38 4 C 52 3, 66 4, 74 6"/></svg>`;
+const link = (c, inner, cls, style) => c.go ? `<a class="${cls}" style="${style}" href="${c.go}"${ext(c.go) ? ' target="_blank" rel="noopener noreferrer"' : ""} data-case>${inner}</a>` : `<span class="${cls}" style="${style}">${inner}</span>`;
+function pile(c) {
+  const p = [], m = c.main, sd = c.side;
+  p.push(`<div class="pc slip sh1" style="${pos(30, 34, -1.6)}"><small><span>Case ${c.no} / 05</span><span>BR·27</span></small><strong>${c.name.replace("+ ", "")}</strong><span>${c.kind}</span></div>`);
+  p.push(link(c, `<img class="tp" src="img/tape-masking.png" alt="" />${media(m)}`, "pc print sh1", pos(m.x, m.y, m.r) + `;width:${m.w}px`));
+  if (sd) p.push(link(c, media(sd), "pc print sh1", pos(sd.x, sd.y, sd.r) + `;width:${sd.w}px`));
+  p.push(`<p class="pc strip sh1" style="${pos(c.strip[0], c.strip[1], c.strip[2])}${c.strip[3] ? `;width:${c.strip[3]}px` : ""}">${c.line}</p>`);
+  if (c.result) p.push(`<p class="pc ann" style="${pos(...c.ann)}">${c.result}<svg viewBox="0 0 58 46" aria-hidden="true"><path pathLength="1" d="M30 4 C 26 18, 18 30, 6 40"/><path pathLength="1" d="M6 40 L 16 39 M6 40 L 7 30"/></svg></p>`);
+  p.push(c.go ? link(c, c.label, "pc go", pos(...c.cta)) : `<p class="pc go soon" style="${pos(...c.cta)}">${c.soon}</p>`);
+  return p.join("");
+}
+const rowsEl = document.getElementById("rows"), pv = document.getElementById("pv"), innerEl = document.getElementById("inner");
+CASES.forEach((c, i) => rowsEl.insertAdjacentHTML("beforeend",
+  `<li data-i="${i}">${link(c, `<span class="nm${c.hand ? " hand" : ""}">${c.name}${ring}</span><span class="pg">${c.no}</span><span class="mt">${c.meta}</span>`, "", "")}</li>`));
+// a case with no page yet still gets an index entry, just not a link
+rowsEl.querySelectorAll("li > span").forEach((sp) => { sp.style.cssText = "position:relative;display:grid;grid-template-columns:1fr auto;align-items:end;column-gap:6px;padding:10px 0 9px;border-bottom:.8px dashed rgba(35,29,23,.28);cursor:default"; });
+let cur = -1;
+function pick(i, quiet) {
+  if (i === cur) return; cur = i;
+  rowsEl.querySelectorAll("li").forEach((li) => li.classList.toggle("on", +li.dataset.i === i));
+  const old = [...pv.children], neu = document.createElement("div");
+  neu.className = "pile"; neu.innerHTML = pile(CASES[i]); pv.appendChild(neu);
+  old.forEach((o) => { o.querySelectorAll("video").forEach((v) => v.pause());
+    if (quiet) return o.remove();
+    o.animate([{ opacity: 1, translate: "0 0" }, { opacity: 0, translate: "14px 6px" }], { duration: 220, easing: "ease-in", fill: "forwards" }).finished.then(() => o.remove()); });
+  if (!quiet) [...neu.children].forEach((el, k) => el.animate([{ opacity: 0, translate: "-10px -16px", scale: 1.03 }, { opacity: 1, translate: "0 0", scale: 1 }], { duration: 380, delay: 90 + k * 55, easing: "cubic-bezier(.2,.7,.3,1)", fill: "backwards" }));
+  neu.querySelectorAll(".ann path").forEach((pth, k) => pth.animate([{ strokeDasharray: 1, strokeDashoffset: 1 }, { strokeDasharray: 1, strokeDashoffset: 0 }], { duration: 360, delay: (quiet ? 300 : 520) + k * 300, easing: "ease-out", fill: "backwards" }));
+}
+rowsEl.addEventListener("pointerover", (e) => { const li = e.target.closest("li"); if (li && e.pointerType === "mouse") pick(+li.dataset.i); });
+// on a touch screen the first tap on an entry shows its pile; a second tap opens it. (A tap also focuses the entry, so focus
+// only picks a case when it comes from the keyboard.)
+let tapping = false;
+rowsEl.addEventListener("pointerdown", (e) => { tapping = e.pointerType !== "mouse"; });
+rowsEl.addEventListener("focusin", (e) => { const li = e.target.closest("li"); if (li && !tapping) pick(+li.dataset.i); });
+rowsEl.addEventListener("click", (e) => { tapping = false; const li = e.target.closest("li"); if (!li) return; const i = +li.dataset.i;
+  if (i !== cur) { e.preventDefault(); pick(i); } });
+// leaving for a case page: remember the file was open, so coming back finds it open
+innerEl.addEventListener("click", (e) => { const a = e.target.closest("a[data-case]"); if (a && !e.defaultPrevented && !ext(a.getAttribute("href"))) { sessionStorage.setItem("deskOpen", "1"); sessionStorage.setItem("deskCase", "1"); } });
+function fill() { if (cur < 0) pick(1, true); }
+// once the cover is down, the things inside settle into place one after another
+function arrive(soft) {
+  const els = [...innerEl.querySelectorAll(":scope > .el"), ...pv.querySelectorAll(".pile > *")];
+  if (soft) return innerEl.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 420, easing: "ease-out" });
+  els.forEach((el, k) => el.animate([{ opacity: 0, translate: "-8px -22px", scale: 1.04 }, { opacity: 1, translate: "0 0", scale: 1 }], { duration: 460, delay: k * 60, easing: "cubic-bezier(.2,.7,.25,1)", fill: "backwards" }));
+  const on = rowsEl.querySelector("li.on .ring path"); if (on) on.animate([{ strokeDashoffset: 1 }, { strokeDashoffset: 0 }], { duration: 520, delay: els.length * 60 + 120, easing: "cubic-bezier(.5,0,.3,1)", fill: "backwards" });
 }
 // the open file keeps its place when the window changes size (a resize while it is opening is dealt with once it has opened)
 const placeOpen = () => { fit(); fg.getAnimations().forEach((a) => a.cancel()); fg.style.transform = openPose(); };
 addEventListener("resize", () => { if (isOpen) placeOpen(); });
-addEventListener("pageshow", (e) => { if (e.persisted) location.reload(); });
+addEventListener("pageshow", (e) => { if (e.persisted && !isOpen) location.reload(); });
 
 </script>
 </body>

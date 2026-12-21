@@ -871,7 +871,10 @@ document.querySelectorAll(".shot.reel .row").forEach((row) => { row.innerHTML +=
   main.querySelectorAll("video[data-auto]").forEach((x) => io.observe(x));
 })();
 let pendingTo = null;
-function leave(to) { if (!inCase) return; if (fromFile && to == null) return history.back(); try { history.pushState(null, "", location.pathname + location.search); closeCase(to); } catch (e) { pendingTo = to; location.hash = ""; } }
+function leave(to) { if (!inCase) return; if (fromFile && to == null) return history.back();
+  // a case opened from the desk's open file goes back to the desk, where the file is still open
+  let desk = false; try { desk = !!sessionStorage.getItem("deskCase") && history.length > 1; sessionStorage.removeItem("deskCase"); } catch (e) {}
+  if (desk && to == null) { try { sessionStorage.setItem("deskOpen", "1"); } catch (e) {} return history.back(); } try { history.pushState(null, "", location.pathname + location.search); closeCase(to); } catch (e) { pendingTo = to; location.hash = ""; } }
 function route(animate) { const h = location.hash.slice(1); if (h in ROUTES) openCase(ROUTES[h], animate); else closeCase(pendingTo); pendingTo = null; }
 addEventListener("hashchange", () => route(true));
 document.querySelectorAll(".cp").forEach((el) => el.addEventListener("click", (e) => { const a = e.target.closest("[data-back], [data-goto]"); if (!a) return; e.preventDefault(); leave(a.dataset.goto != null ? +a.dataset.goto : null); }));
