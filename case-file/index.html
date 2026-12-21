@@ -15,7 +15,7 @@ if (Math.min(screen.width, screen.height, Math.max(innerWidth, innerHeight)) < 5
 <link rel="preload" as="image" href="img/kraft-file.webp" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700;800&family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&family=Reenie+Beanie&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700;800&family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&family=Reenie+Beanie&family=Federant&display=swap" rel="stylesheet" />
 <style>
 :root { --ink: #211c18; --cream: #f8f4ea; --white: #fdfcf8; --yellow: #ffd62a; --red: #b3271c; --desk: #3b2218; --plain: #fbfaf6; --shc: 52,38,22; --grade: none;
   --grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .25  0 0 0 0 .18  0 0 0 0 .1  0 0 0 .11 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>"); }
@@ -163,55 +163,92 @@ body.open .inner { display: block; }
 .hand { font-family: "Reenie Beanie", cursive; font-weight: 400; }
 .sh1 { box-shadow: 0 .5px .8px rgba(var(--shc), .45), 1.5px 2.5px 3px rgba(var(--shc), .32), 5px 9px 14px -4px rgba(var(--shc), .38); }
 
-/* ID card: PVC, a yellow band, her photo, laminate sheen; the silver clip holds it to the cover */
-.idk { width: 214px; height: 346px; border-radius: 11px; background: #f7f5ef var(--grain); overflow: visible; color: var(--ink); }
-.idk::after { content: ""; position: absolute; inset: 0; border-radius: 11px; pointer-events: none; background: linear-gradient(118deg, rgba(255,255,255,.55) 0, rgba(255,255,255,0) 32%, rgba(255,255,255,0) 64%, rgba(255,255,255,.22) 76%, rgba(255,255,255,0) 90%); }
-.idk .band { height: 38px; border-radius: 11px 11px 0 0; background: #ffd62a var(--grain); display: flex; align-items: flex-end; justify-content: space-between; padding: 0 12px 7px; font: 600 6.6px/1 "Albert Sans", sans-serif; letter-spacing: .16em; text-transform: uppercase; }
-.idk .slot { position: absolute; left: 50%; top: 9px; width: 38px; height: 7px; margin-left: -19px; border-radius: 4px; background: #4a3b16; box-shadow: inset 0 1.5px 2px rgba(0,0,0,.6); opacity: .85; }
-.idk .top { display: flex; gap: 12px; padding: 13px 12px 0; }
-.idk .photo { width: 92px; height: 112px; object-fit: cover; object-position: 50% 22%; border-radius: 4px; filter: saturate(.92) contrast(.98); box-shadow: inset 0 0 0 1px rgba(0,0,0,.08); }
-.idk .no { margin: 4px 0 0; display: flex; flex-direction: column; align-items: flex-end; flex: 1; font: 600 6.4px/1.5 "Albert Sans", sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #3d3630; }
-.idk .no b { font: 400 31px/1 "IBM Plex Serif", serif; letter-spacing: -.01em; color: var(--ink); margin: 3px 0 9px; text-transform: none; }
-.idk h2 { margin: 13px 12px 0; font: 500 21px/1.05 "IBM Plex Serif", serif; letter-spacing: -.01em; }
-.idk .role { margin: 4px 12px 0; padding-bottom: 7px; border-bottom: 1.4px solid var(--ink); font: 600 7.4px/1 "Albert Sans", sans-serif; letter-spacing: .16em; text-transform: uppercase; }
-.idk dl { margin: 0 12px; font-size: 8.2px; line-height: 1.3; }
-.idk dl div { display: grid; grid-template-columns: 56px 1fr; padding: 5px 0 4px; border-bottom: .8px solid rgba(33,28,24,.22); }
-.idk dt { font: 600 5.8px/1.7 "Albert Sans", sans-serif; letter-spacing: .14em; text-transform: uppercase; color: #5b534b; }
-.idk dd { margin: 0; }
-.idk .foot { display: flex; justify-content: space-between; align-items: flex-end; margin: 9px 12px 0; }
-.idk .bars { width: 82px; height: 22px; background: repeating-linear-gradient(90deg, #1a1612 0 1.4px, transparent 1.4px 2.6px, #1a1612 2.6px 3.4px, transparent 3.4px 4.6px, #1a1612 4.6px 6.6px, transparent 6.6px 7.6px); }
-.idk .sig { font: 26px/1 "Reenie Beanie", cursive; rotate: -6deg; translate: 0 2px; }
-.idk .iclip { position: absolute; left: 66px; top: -44px; width: 82px; filter: brightness(1.18) contrast(1.25) drop-shadow(.4px .6px .8px rgba(var(--shc), .4)) drop-shadow(3px 5px 5px rgba(var(--shc), .32)); }
+/* the binder clip holds the personnel sheet to the cover: square to the cover's top edge, its jaw on that edge */
+.bclip { position: absolute; left: var(--x); top: var(--y); width: 104px; pointer-events: none; filter: brightness(1.18) contrast(1.25) drop-shadow(.4px .6px .8px rgba(var(--shc), .4)) drop-shadow(3px 5px 5px rgba(var(--shc), .32)); }
 
-/* the index: a typed sheet of crumpled cream paper, taped down; the case being looked at is circled in pencil */
-.idx { width: 226px; height: 356px; padding: 30px 16px 0 20px; background: #efe6d2 url(img/desk/sheet-cream.webp) 30% 20% / 420px auto; color: #231d17; }
-.idx::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, transparent 13px, rgba(190,60,50,.35) 13px 14px, transparent 14px); pointer-events: none; }
-.idx .tape { position: absolute; left: 70px; top: -15px; width: 92px; rotate: -3deg; opacity: .92; }
-.idx header { display: flex; justify-content: space-between; font: 500 7.4px/1 "IBM Plex Mono", monospace; letter-spacing: .2em; text-transform: uppercase; padding-bottom: 8px; border-bottom: 1.2px solid #231d17; margin-bottom: 4px; }
-.idx ol { list-style: none; margin: 0; padding: 0; }
-.idx li a { position: relative; display: grid; grid-template-columns: 1fr auto; align-items: end; column-gap: 6px; padding: 10px 0 9px; text-decoration: none; color: inherit; border-bottom: .8px dashed rgba(35,29,23,.28); cursor: pointer; }
-.idx .nm { position: relative; justify-self: start; font: 400 19.5px/1 "IBM Plex Serif", serif; letter-spacing: -.01em; }
-.idx .nm.hand { font: 27px/.8 "Reenie Beanie", cursive; }
-.idx .pg { font: 500 9px/1 "IBM Plex Mono", monospace; color: #6a5f53; }
-.idx .mt { grid-column: 1 / -1; margin-top: 5px; font: 400 7px/1 "IBM Plex Mono", monospace; letter-spacing: .14em; text-transform: uppercase; color: #6a5f53; }
+/* personnel sheet: a typed form filled in by hand, her photo paperclipped on */
+.dos { width: 216px; padding: 24px 16px 16px; background: linear-gradient(rgba(251,248,241,.62), rgba(251,248,241,.62)), url(img/desk/sheet-beige.webp) 60% 40% / 560px auto; color: #1f1a15; }
+.dos header { display: flex; justify-content: space-between; align-items: baseline; padding-bottom: 7px; border-bottom: 1.4px solid #1f1a15; font: 800 9.6px/1 "Albert Sans", sans-serif; letter-spacing: .06em; text-transform: uppercase; }
+.dos header span { font: 500 7.4px/1 "IBM Plex Mono", monospace; letter-spacing: .14em; }
+.dos .f { position: relative; margin-top: 10px; }
+.dos .f.n { width: 92px; }
+.dos .f b { display: block; font: 800 6.8px/1 "Albert Sans", sans-serif; letter-spacing: .12em; text-transform: uppercase; color: #3b342c; }
+.dos .f p { margin: 2px 0 0; font: 23px/.82 "Reenie Beanie", cursive; color: #1d2340; background: repeating-linear-gradient(transparent 0 17.5px, rgba(31,26,21,.42) 17.5px 18.3px); padding-bottom: 1px; }
+.dos .ph { position: absolute; right: 12px; top: 40px; width: 98px; padding: 5px 5px 18px; background: #fbfaf6; rotate: 3.5deg; }
+.dos .ph img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 24%; filter: grayscale(1) contrast(1.08) brightness(1.04); }
+.dos .ph svg { position: absolute; right: 14px; top: -14px; width: 15px; height: 46px; overflow: visible; }
+.dos .ph svg path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
+
+/* the index: a ruled certificate form; each case on its own line, its tags typed into the boxes */
+.idx { width: 262px; padding: 14px 14px 12px; background: #f3e1a0 url(img/desk/sheet-cream.webp) 30% 20% / 460px auto; background-blend-mode: multiply; color: #1c1813; }
+.idx .tape { position: absolute; left: 88px; top: -15px; width: 92px; rotate: -3deg; opacity: .9; }
+.idx .head { position: relative; display: flex; justify-content: space-between; font: 500 7px/1.5 "IBM Plex Mono", monospace; letter-spacing: .14em; text-transform: uppercase; color: #4c4336; }
+.idx .head .no { font-size: 9px; letter-spacing: .1em; color: #8c2a1f; }
+.idx h3 { margin: 0 0 5px; font: 400 40px/.86 "Reenie Beanie", cursive; rotate: -2.5deg; translate: 4px 0; }
+.idx .cols { display: grid; grid-template-columns: 28px 1fr; border: 1px solid #2a241d; border-bottom: 0; font: 600 6px/1 "Albert Sans", sans-serif; letter-spacing: .12em; text-transform: uppercase; color: #4c4336; }
+.idx .cols span { padding: 4px 4px 3px; border-left: 1px solid #2a241d; } .idx .cols span:first-child { border-left: 0; }
+.idx ol { list-style: none; margin: 0; padding: 0; border: 1px solid #2a241d; }
+.idx li { position: relative; }
+.idx li + li { border-top: 1px solid rgba(42,36,29,.75); }
+.idx li > a, .idx li > span:not(.fan) { display: grid; grid-template-columns: 28px 1fr; color: inherit; text-decoration: none; }
+.idx li > a { cursor: pointer; }
+.idx .nn small { display: block; margin-top: 5px; font-size: 7.4px; color: #8a7d6b; }
+.idx .nn { padding: 9px 0 0 5px; border-right: 1px solid rgba(42,36,29,.75); font: 500 10px/1 "IBM Plex Mono", monospace; color: #6b5f4f; }
+.idx .bd { padding: 7px 6px 7px 8px; min-width: 0; }
+.idx .yr { padding: 9px 0 0; border-left: 1px solid rgba(42,36,29,.75); text-align: center; font: 500 8.6px/1 "IBM Plex Mono", monospace; color: #4c4336; }
+.idx .nm { position: relative; display: inline-block; font: 500 22px/1 "IBM Plex Serif", serif; letter-spacing: -.015em; }
+.idx .nm.hand { font: 32px/.7 "Reenie Beanie", cursive; }
+.idx .tg { display: flex; flex-wrap: wrap; gap: 3px; margin-top: 5px; }
+.idx .tg i { font: 500 7.4px/1 "IBM Plex Mono", monospace; font-style: normal; letter-spacing: .02em; text-transform: uppercase; padding: 3px 3.5px 2px; white-space: nowrap; border: .8px solid rgba(42,36,29,.55); color: #2a241d; }
+.idx .tg i.k { border-color: #8c2a1f; color: #8c2a1f; }
+.idx li > a::after { content: "→"; position: absolute; right: 9px; top: 6px; font: 26px/1 "Reenie Beanie", cursive; opacity: 0; translate: -6px 0; transition: opacity .2s, translate .2s; }
+.idx li.on > a::after { opacity: 1; translate: 0 0; }
 .idx .ring { position: absolute; left: -9px; top: -8px; width: calc(100% + 20px); height: calc(100% + 15px); overflow: visible; pointer-events: none; }
 .idx .ring path { fill: none; stroke: #2b2622; stroke-width: 1.5; stroke-linecap: round; opacity: .82; stroke-dasharray: 1 2; stroke-dashoffset: 1; }
 .idx li.on .ring path { animation: ring .5s cubic-bezier(.5,0,.3,1) forwards; }
 @keyframes ring { to { stroke-dashoffset: 0; } }
-.idx .hint { position: absolute; left: 20px; bottom: 14px; margin: 0; font: 22px/1 "Reenie Beanie", cursive; color: #6a5f53; rotate: -1.5deg; }
+.idx .foot { display: flex; justify-content: space-between; align-items: flex-end; margin-top: 9px; font: 500 6.6px/1.4 "IBM Plex Mono", monospace; letter-spacing: .12em; text-transform: uppercase; color: #4c4336; }
+.idx .foot .sig { font: 30px/.8 "Reenie Beanie", cursive; letter-spacing: 0; text-transform: none; color: #1d2340; rotate: -4deg; }
+/* hovering a case fans out a few small prints of it beside the index (a mouse only: on a touch screen a tap shows the case) */
+.fan { position: absolute; right: calc(100% + 8px); top: 50%; width: 0; height: 0; pointer-events: none; }
+.fan img { position: absolute; right: 0; top: 0; width: 112px; padding: 4px; background: #fbfaf6; opacity: 0; translate: 40px 0; scale: .7; rotate: 0deg; transform-origin: 100% 50%;
+  box-shadow: 0 .5px .8px rgba(var(--shc), .45), 2px 4px 6px rgba(var(--shc), .35), 6px 12px 18px -6px rgba(var(--shc), .4);
+  transition: opacity .18s ease, translate .32s cubic-bezier(.2,.8,.3,1.15), scale .32s cubic-bezier(.2,.8,.3,1.15), rotate .32s ease; }
+@media (hover: hover) {
+  .idx li:hover .fan img { opacity: 1; scale: 1; }
+  .idx li:hover .fan img:nth-child(1) { translate: -4px -70px; rotate: -7deg; }
+  .idx li:hover .fan img:nth-child(2) { translate: -58px -20px; rotate: 4deg; transition-delay: .04s; }
+  .idx li:hover .fan img:nth-child(3) { translate: -10px 24px; rotate: -2deg; transition-delay: .08s; }
+}
+
+/* the résumé pocket: a library-card pocket with the résumé sticking out of it; it rises a little when pointed at */
+.pk { width: 206px; height: 262px; display: block; color: #17130f; text-decoration: none; }
+.pk .back { position: absolute; left: 0; right: 0; top: 66px; bottom: 0; border-radius: 15px; background: #eec51c var(--grain); box-shadow: 0 .5px .8px rgba(var(--shc), .45), 2px 4px 6px rgba(var(--shc), .3), 6px 12px 18px -6px rgba(var(--shc), .38); }
+.pk .rs { position: absolute; left: 20px; top: 0; width: 160px; height: 206px; padding: 12px 12px 0; background: #fdfcf8 var(--grain); rotate: -3deg; transition: translate .35s cubic-bezier(.2,.8,.3,1.1); box-shadow: 0 .5px 1px rgba(var(--shc), .35), 2px 3px 5px rgba(var(--shc), .2); }
+.pk .rs.b2 { left: 34px; top: 10px; rotate: 3deg; background: #f6f3ea; transition-delay: .05s; }
+.pk:hover .rs, .pk:focus-visible .rs { translate: 0 -16px; }
+.pk:focus-visible { outline: none; }
+.pk .rs b { display: block; font: 500 12.5px/1 "IBM Plex Serif", serif; letter-spacing: -.01em; }
+.pk .rs em { display: block; margin: 3px 0 7px; padding-bottom: 5px; border-bottom: .7px solid #1f1a15; font: 600 4.8px/1 "Albert Sans", sans-serif; font-style: normal; letter-spacing: .16em; text-transform: uppercase; color: #4b433b; }
+.pk .rs h4 { margin: 6px 0 2px; font: 600 4.6px/1 "IBM Plex Mono", monospace; letter-spacing: .16em; text-transform: uppercase; color: #8c2a1f; }
+.pk .rs p { margin: 0; font: 400 4.8px/1.45 "IBM Plex Mono", monospace; color: #2a241d; }
+.pk .rs u { display: block; height: 2.4px; margin: 2.6px 0; background: rgba(42,36,29,.22); border-radius: 1px; text-decoration: none; }
+.pk .front { position: absolute; left: 0; right: 0; top: 66px; bottom: 0; padding: 76px 16px 0 18px; border-radius: 15px; background: #ffd62a var(--grain); clip-path: polygon(0 54px, 100% 0, 100% 100%, 0 100%);
+  box-shadow: inset 0 0 0 .6px rgba(120,90,0,.25); }
+.pk .front::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 64px; background: linear-gradient(170deg, rgba(120,90,0,0) 40%, rgba(120,90,0,.14) 52%, rgba(120,90,0,0) 70%); }
+.pk .gr { display: block; font: 28px/.8 "Reenie Beanie", cursive; margin: 0 0 6px 2px; rotate: -4deg; }
+.pk strong { display: block; font: 400 38px/.92 "Federant", "IBM Plex Serif", serif; letter-spacing: .01em; text-transform: uppercase; }
+.pk .one { display: block; margin-top: 7px; font: italic 400 11px/1 "IBM Plex Serif", serif; color: #3b3220; }
+.pk .ln { position: absolute; left: 14px; right: 14px; bottom: 16px; display: flex; justify-content: space-between; padding-top: 6px; border-top: .9px solid #17130f; font: 500 7.2px/1 "IBM Plex Mono", monospace; letter-spacing: .12em; text-transform: uppercase; }
 
 /* business card: thick cotton card, pressed type */
-.bcd { width: 268px; height: 156px; padding: 18px 20px 0 20px; background: #f4efe3 var(--grain); border-radius: 2px; color: #1f1a15; }
+.bcd { width: 240px; height: 128px; padding: 15px 18px 0 18px; background: #f4efe3 var(--grain); border-radius: 2px; color: #1f1a15; }
 .bcd::after { content: ""; position: absolute; inset: 0; pointer-events: none; background: radial-gradient(120% 90% at 20% 0, rgba(255,255,255,.35), rgba(255,255,255,0) 60%); }
-.bcd .dot { position: absolute; right: 18px; top: 18px; width: 11px; height: 11px; border-radius: 50%; background: #ffd62a; box-shadow: inset 0 -1px 1px rgba(120,90,0,.35); }
-.bcd b { display: block; font: 500 19px/1 "IBM Plex Serif", serif; letter-spacing: -.01em; text-shadow: 0 .6px 0 rgba(255,255,255,.7); }
-.bcd .rl { display: block; margin: 5px 0 11px; padding-bottom: 9px; border-bottom: .8px solid rgba(31,26,21,.4); font: 600 6.8px/1 "Albert Sans", sans-serif; letter-spacing: .18em; text-transform: uppercase; color: #4b433b; }
-.bcd a { display: block; width: fit-content; font: 400 9.4px/1.75 "IBM Plex Mono", monospace; color: inherit; text-decoration: none; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .25s ease; }
+.bcd .dot { position: absolute; right: 16px; top: 16px; width: 10px; height: 10px; border-radius: 50%; background: #ffd62a; box-shadow: inset 0 -1px 1px rgba(120,90,0,.35); }
+.bcd b { display: block; font: 500 17px/1 "IBM Plex Serif", serif; letter-spacing: -.01em; text-shadow: 0 .6px 0 rgba(255,255,255,.7); }
+.bcd .rl { display: block; margin: 5px 0 9px; padding-bottom: 8px; border-bottom: .8px solid rgba(31,26,21,.4); font: 600 6.6px/1 "Albert Sans", sans-serif; letter-spacing: .18em; text-transform: uppercase; color: #4b433b; }
+.bcd a { display: block; width: fit-content; font: 400 9.2px/1.75 "IBM Plex Mono", monospace; color: inherit; text-decoration: none; background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .25s ease; }
 .bcd a:hover, .bcd a:focus-visible { background-size: 100% 1px; outline: none; }
-
-/* her sticky note */
-.stk { width: 150px; height: 148px; padding: 16px 13px 0 14px; background: linear-gradient(178deg, #e9d56c 0, #f2e07f 13%, #f5e489 58%, #efdb76 100%); border-bottom-right-radius: 26px 6px; font: 23px/.98 "Reenie Beanie", cursive; color: #1d1812; margin: 0;
-  box-shadow: 0 .6px 1px rgba(var(--shc), .4), 0 9px 10px -8px rgba(var(--shc), .6), 6px 16px 16px -14px rgba(var(--shc), .5); }
 
 /* THE RIGHT PAGE: the case the index points at, as a little pile of prints */
 .pv { position: absolute; left: 0; top: 0; width: 500px; height: 640px; }
@@ -278,30 +315,42 @@ body.opening .hit { pointer-events: none; cursor: default; }
           </div>
         </div>
         <div class="inner" id="inner">
-          <!-- the left page (inside the cover): who she is, the index, how to reach her -->
-          <article class="el idk sh1 live" style="--x:-474px;--y:52px;--r:-3.5deg" aria-label="Identity card">
-            <img class="iclip" src="img/clip-silver.webp" alt="" />
-                        <div class="band"><span>Case file</span><span>Design dept.</span></div>
-            <div class="top"><img class="photo" src="img/portrait-sq.webp" alt="Bhavika Rathore" /><p class="no">ID No.<b>BR·27</b>Issued 2026<br />Valid thru 2027</p></div>
-            <h2>Bhavika Rathore</h2><p class="role">Product designer</p>
-            <dl><div><dt>Unit</dt><dd>B.Des, Delhi Technological University</dd></div><div><dt>Status</dt><dd>Open to internships and placements</dd></div><div><dt>Clearance</dt><dd>Part designer, part detective</dd></div></dl>
-            <div class="foot"><span class="bars"></span><span class="sig">Bhavika</span></div>
+          <!-- the left page (inside the cover): who she is, her résumé, how to reach her, and the index -->
+          <article class="el dos sh1 live" style="--x:-488px;--y:18px;--r:-1.2deg" aria-label="Personnel record">
+            <header>Personnel record<span>File BR·27</span></header>
+            <div class="f n"><b>Name</b><p>Bhavika Rathore</p></div>
+            <div class="f n"><b>Based in</b><p>Delhi, India</p></div>
+            <div class="f"><b>Discipline</b><p>Product design</p></div>
+            <div class="f"><b>Studying</b><p>B.Des, Interaction Design, DTU</p></div>
+            <div class="f"><b>Seeking</b><p>design roles in consumer apps + fintech</p></div>
+            <figure class="ph sh1" style="margin:0"><img src="img/portrait-sq.webp" alt="Bhavika Rathore" />
+              <svg viewBox="0 0 15 46" aria-hidden="true"><path d="M4 40 V8 a3.5 3.5 0 0 1 7 0 V36 a5 5 0 0 1 -10 0 V12" stroke="#6f747a" stroke-width="2.1"/><path d="M4 40 V8 a3.5 3.5 0 0 1 7 0 V36 a5 5 0 0 1 -10 0 V12" stroke="#e6e9ec" stroke-width=".7" transform="translate(-.4 -.4)"/></svg></figure>
           </article>
-          <nav class="el idx sh1 live" style="--x:-240px;--y:40px;--r:1.2deg" aria-label="Index of cases">
-            <img class="tape" src="img/tape-masking.png" alt="" />
-            <header><span>Index</span><span>File BR·27</span></header>
-            <ol id="rows"></ol>
-            <p class="hint" id="hint">point at a case</p>
-          </nav>
-          <div class="el bcd sh1 live" style="--x:-462px;--y:438px;--r:2.4deg" aria-label="Contact card">
+          <img class="bclip" src="img/clip-silver.webp" alt="" style="--x:-432px;--y:-64px" />
+          <a class="el pk live" style="--x:-482px;--y:360px;--r:-2deg" href="https://drive.google.com/file/d/1sJP7hzCwSzRk9RaClSENRd0o0TWRFrei/view?usp=drive_link" target="_blank" rel="noopener noreferrer" aria-label="Grab a résumé (opens a PDF in a new tab)">
+            <span class="back"></span>
+            <span class="rs b2" aria-hidden="true"><b>Bhavika Rathore</b><em>Product designer</em><u></u><u style="width:80%"></u><u style="width:60%"></u></span>
+            <span class="rs" aria-hidden="true"><b>Bhavika Rathore</b><em>Product designer · Delhi</em>
+              <h4>Experience</h4><p>PlaySuper, product design intern</p><u style="width:90%"></u><u style="width:72%"></u>
+              <h4>Education</h4><p>B.Des, Interaction Design, DTU</p><u style="width:84%"></u>
+              <h4>Work</h4><p>Taco Bell · Billi · Stylforge</p><u></u><u style="width:66%"></u></span>
+            <span class="front"><span class="gr">grab a</span><strong>Résumé</strong><span class="one">one copy each</span><span class="ln"><span>pdf</span><span>take one ↗</span></span></span>
+          </a>
+          <div class="el bcd sh1 live" style="--x:-258px;--y:468px;--r:2deg" aria-label="Contact card">
             <span class="dot"></span>
             <b>Bhavika Rathore</b><span class="rl">Product designer</span>
             <a href="mailto:bhavika.rathore175@gmail.com">bhavika.rathore175@gmail.com</a>
             <a href="https://www.linkedin.com/in/bhavika-rathore-bh4v1k4/" target="_blank" rel="noopener noreferrer">linkedin/bhavika-rathore ↗</a>
             <a href="https://www.behance.net/bhavikarathore" target="_blank" rel="noopener noreferrer">behance/bhavikarathore ↗</a>
-            <a href="https://drive.google.com/file/d/1sJP7hzCwSzRk9RaClSENRd0o0TWRFrei/view?usp=drive_link" target="_blank" rel="noopener noreferrer">résumé, as a pdf ↗</a>
           </div>
-          <p class="el stk" style="--x:-176px;--y:440px;--r:-2.5deg">looking for product design roles in consumer apps + fintech</p>
+          <nav class="el idx sh1 live" style="--x:-270px;--y:16px;--r:1deg" aria-label="Index of cases">
+            <img class="tape" src="img/tape-masking.png" alt="" />
+            <div class="head"><span>Dept. of making things click<br />Certified index of cases</span><span class="no">No. 104-27</span></div>
+            <h3>the cases</h3>
+            <div class="cols" aria-hidden="true"><span>No.</span><span>Case &amp; what it shows</span></div>
+            <ol id="rows"></ol>
+            <div class="foot"><span>Registrar of cases</span><span class="sig">Bhavika</span></div>
+          </nav>
           <!-- the right page: the case the index points at -->
           <section class="pv" id="pv" aria-live="polite"></section>
         </div>
@@ -561,30 +610,30 @@ function openNow() {
 // prints. Pointing at a case (hover, focus, or a first tap on a touch screen) lays out its pile; clicking it opens the case.
 const SF = "https://www.figma.com/proto/QPurmYWdVfrHe37IzG6LpR/Stylforge-Case-Study?node-id=0-13&p=f&viewport=619%2C163%2C0.03&t=ImZoMBdyZelUsp8y-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1";
 const CASES = [
-  { no: "01", name: "PlaySuper", meta: "Internship · rewards store", kind: "Internship · product design · 2026",
-    line: "A rewards store that lives inside mobile games.", go: null, soon: "full case on its way",
-    main: { src: "ps-home.jpg", alt: "A cooking game's home screen with the PlaySuper store placed in it", x: 26, y: 168, w: 444, r: -1.2 },
-    side: { src: "ps-shop.jpg", alt: "The PlaySuper in-game shop", x: 268, y: 344, w: 214, r: 4 },
-    strip: [34, 478, -1.4], cta: [282, 560, -2] },
-  { no: "02", name: "Taco Bell", meta: "Concept · app redesign", kind: "Concept · app redesign · 2026",
+  { no: "01", name: "Taco Bell", year: "2026", tags: ["UX research", "Mobile app"], key: "6 screens cut", fan: ["tb-1", "tb-2", "tb-3"], meta: "Concept · app redesign", kind: "App redesign · 4 weeks · 2026",
     line: "Taco Bell owns the craving, but not the customer.", result: "six setup screens, gone", go: "file.html#taco-bell", label: "open the case",
     main: { vid: "tb-loop.mp4", poster: "tb-phones.jpg", alt: "The redesigned Taco Bell ordering app in motion", x: 30, y: 166, w: 444, r: 1.2 },
     strip: [36, 494, -1], ann: [322, 82, 3], cta: [300, 566, -2.5] },
-  { no: "03", name: "Billi", meta: "Competition · top 6", kind: "Cvent BeyondPixels · top 6 · 2026",
+  { no: "02", name: "Billi", year: "2026", tags: ["AI product", "Team of 2"], key: "Top 6 · Cvent", fan: ["bi-1", "bi-2", "bi-3"], meta: "Competition · top 6", kind: "Cvent BeyondPixels · 2 weeks · 2026",
     line: "An AI guide for a city that rearranges itself every night.", result: "shortlisted, top 6 teams", go: "file.html#billi", label: "open the case",
     main: { src: "billi-board.jpg", alt: "A frame from the Billi film: a route across a city map made of coloured tiles", x: 22, y: 172, w: 400, r: -1.4 },
     side: { src: "billi-phone.png", alt: "The Billi app's home screen", x: 368, y: 296, w: 112, r: 5 },
     strip: [30, 452, 1.2, 300], ann: [322, 72, 3], cta: [56, 566, -1.5] },
-  { no: "04", name: "Stylforge", meta: "UX, branding · 2024", kind: "UX and branding · 2024",
+  { no: "03", name: "Stylforge", year: "2024", tags: ["B2B platform", "Web UX", "Branding"], fan: ["sf-1", "sf-2", "sf-3"], meta: "UX, branding · 2024", kind: "UX and branding · 2024",
     line: "Brand and website for a B2B fashion platform.", go: SF, label: "walk the prototype ↗",
     main: { src: "sf-imac.jpg", alt: "The Stylforge landing page on a desktop screen", x: 24, y: 166, w: 340, r: 1.6 },
     side: { vid: "sf-loop.mp4", alt: "The Stylforge site in motion", x: 282, y: 330, w: 206, r: -3.5 },
     strip: [30, 486, -1.2, 270], cta: [276, 574, -2] },
-  { no: "05", name: "+ play", hand: true, meta: "Illustrations · experiments", kind: "Also in this file · for fun",
+  { no: "04", name: "+ play", hand: true, year: "—", tags: ["3D in code", "Live sound", "Live site"], fan: ["pl-1", "pl-2", "pl-3"], meta: "Illustrations · experiments", kind: "Also in this file · for fun",
     line: "A small 3D island at dusk, with live sound. Built in code.", result: "this file is built in code too", go: "https://big-b-rat.github.io/lantern-hollow/", label: "play Lantern Hollow ↗",
     main: { vid: "play-lantern.mp4", poster: "play-lantern.jpg", alt: "Lantern Hollow being played", x: 26, y: 168, w: 412, r: -1.2 },
     side: { src: "play-dtu.jpg", alt: "DTU Portfolios, a live placement site", x: 298, y: 378, w: 184, r: 4.5 },
     strip: [30, 456, 1, 258], ann: [326, 84, 3], cta: [44, 560, -1.5] },
+  { no: "05", name: "PlaySuper", year: "2026", tags: ["Internship", "Mobile games"], key: "case soon", fan: ["ps-1", "ps-2"], meta: "Internship · rewards store", kind: "Internship · product design · 2026",
+    line: "A rewards store that lives inside mobile games.", go: null, soon: "full case on its way",
+    main: { src: "ps-home.jpg", alt: "A cooking game's home screen with the PlaySuper store placed in it", x: 26, y: 168, w: 444, r: -1.2 },
+    side: { src: "ps-shop.jpg", alt: "The PlaySuper in-game shop", x: 268, y: 344, w: 214, r: 4 },
+    strip: [34, 478, -1.4], cta: [282, 560, -2] },
 ];
 const ext = (u) => !/^file\.html/.test(u);
 const pos = (x, y, r) => `--x:${x}px;--y:${y}px;--r:${r}deg`;
@@ -605,9 +654,9 @@ function pile(c) {
 }
 const rowsEl = document.getElementById("rows"), pv = document.getElementById("pv"), innerEl = document.getElementById("inner");
 CASES.forEach((c, i) => rowsEl.insertAdjacentHTML("beforeend",
-  `<li data-i="${i}">${link(c, `<span class="nm${c.hand ? " hand" : ""}">${c.name}${ring}</span><span class="pg">${c.no}</span><span class="mt">${c.meta}</span>`, "", "")}</li>`));
-// a case with no page yet still gets an index entry, just not a link
-rowsEl.querySelectorAll("li > span").forEach((sp) => { sp.style.cssText = "position:relative;display:grid;grid-template-columns:1fr auto;align-items:end;column-gap:6px;padding:10px 0 9px;border-bottom:.8px dashed rgba(35,29,23,.28);cursor:default"; });
+  `<li data-i="${i}">${link(c, `<span class="nn">${c.no}<small>${c.year === "—" ? "" : "’" + c.year.slice(2)}</small></span><span class="bd"><span class="nm${c.hand ? " hand" : ""}">${c.name}${ring}</span>`
+    + `<span class="tg">${c.key ? `<i class="k">${c.key}</i>` : ""}${c.tags.map((t) => `<i>${t}</i>`).join("")}</span></span>`, "", "")}`
+    + `<span class="fan" aria-hidden="true">${c.fan.map((f) => `<img src="img/pv/${f}.webp" alt="" loading="lazy" decoding="async" />`).join("")}</span></li>`));
 let cur = -1;
 function pick(i, quiet) {
   if (i === cur) return; cur = i;
@@ -630,7 +679,7 @@ rowsEl.addEventListener("click", (e) => { tapping = false; const li = e.target.c
   if (i !== cur) { e.preventDefault(); pick(i); } });
 // leaving for a case page: remember the file was open, so coming back finds it open
 innerEl.addEventListener("click", (e) => { const a = e.target.closest("a[data-case]"); if (a && !e.defaultPrevented && !ext(a.getAttribute("href"))) { sessionStorage.setItem("deskOpen", "1"); sessionStorage.setItem("deskCase", "1"); } });
-function fill() { if (cur < 0) pick(1, true); }
+function fill() { if (cur < 0) pick(0, true); }
 // once the cover is down, the things inside settle into place one after another
 function arrive(soft) {
   const els = [...innerEl.querySelectorAll(":scope > .el"), ...pv.querySelectorAll(".pile > *")];
