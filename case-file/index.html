@@ -389,6 +389,8 @@ function open(instant) {
   const far = Math.hypot(W, H) * .95;
   els.forEach((o) => { const b = o.firstElementChild.getBoundingClientRect(), x = b.left + b.width / 2 - FX, y = b.top + b.height / 2 - FY, len = Math.hypot(x, y) || 1;
     o.animate([{ transform: "translate(0px, 0px) rotate(0deg)" }, { transform: `translate(${x / len * far}px, ${y / len * far}px) rotate(${(x > 0 ? 1 : -1) * 14}deg)` }], { duration: (PUSH + len * .35 / S) * k, delay: Math.min(260, len * .28 / S) * k, easing: "cubic-bezier(.6,.02,.85,.5)", fill: "forwards" }); });
+  // the torn sheet tucked under the file goes with them
+  document.querySelector(".fsheet").animate([{ opacity: 1 }, { opacity: 0 }], { duration: 420 * k, delay: 120 * k, easing: "ease-in", fill: "forwards" });
   // 2. the lamp-lit dark lifts; the desk itself stays
   const slow = { duration: PUSH, delay: 120 * k, easing: "ease-in-out", fill: "forwards" };
   ["lamp", "falloff", "dark", "torchwrap"].forEach((id) => { const el = document.getElementById(id); el.animate([{ opacity: getComputedStyle(el).opacity }, { opacity: 0 }], slow); });
