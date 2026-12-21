@@ -4,6 +4,10 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Bhavika Rathore · Case file</title>
+<script>
+// Coming from the desk, the file is already on screen (the desk hands over wood to wood), so no loader. Anywhere else (a phone, a link), the loader.
+try { if (sessionStorage.getItem("fromDesk")) { sessionStorage.removeItem("fromDesk"); window.CASE_LOADER_OFF = true; } } catch (e) {}
+</script>
 <meta name="claude:search" content="A designer's portfolio home page styled as an open kraft case-file folder. The left side holds an ID card, sticky notes, a small résumé page and a contact card. The right side holds an index and a pile of prints for one project at a time, and the pile changes as you scroll. A scrapbook or dossier style portfolio." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -317,6 +321,9 @@ body.leaving .folder { filter: none; }
 @media (prefers-reduced-motion: reduce) { .case > * { transition: none; } }
 
 @media (max-width: 860px) {
+  /* the clipboard lies on the same walnut desk as everything else; fixed behind the page, so it does not scroll or tile */
+  body:not(.incase) { background: #3b2218; }
+  body:not(.incase)::before { content: ""; position: fixed; inset: 0; z-index: -1; background: #3b2218 url(img/desk/wood.webp) 50% 50% / cover; }
   .scroll { height: auto; }
   .stage { position: static; height: auto; overflow: visible; display: block; padding: 46px 10px 30px; }
   .folder { width: auto; height: auto; transform: none; background: #c08a5c url(img/kraft.jpg) center / 900px auto; border-radius: 12px; padding: 20px 14px 26px; }
@@ -371,6 +378,7 @@ body.leaving .folder { filter: none; }
 </style>
 </head>
 <body>
+<script src="loader.js"></script>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="4" result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" /><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="1" seed="9" result="g" /><feComposite in="SourceGraphic" in2="g" operator="in" /></filter>
   <symbol id="pc" viewBox="0 0 26 68"><path d="M8 20 V52 a6 6 0 0 0 12 0 V14 a9 9 0 0 0 -18 0 V54 a11 11 0 0 0 22 0 V22" fill="none" stroke="#8d9299" stroke-width="2.2" stroke-linecap="round" /></symbol>
@@ -872,6 +880,13 @@ document.getElementById("tabbar").addEventListener("click", (e) => { const b = e
   if (t === "about") scrollTo({ top: 0 }); else if (t === "play") go(4); else if (!inCase && t === "work") document.querySelector(".index").scrollIntoView({ block: "start" }); });
 addEventListener("scroll", onScroll, { passive: true }); addEventListener("resize", () => { fit(); cur = -1; onScroll(); });
 setNav(["tabs", "flags", "tape"].includes(location.hash.slice(1)) ? location.hash.slice(1) : "dots"); onScroll(); route(false);
+// LOADING. Wait for what is on the first screen (decoded, not just downloaded) and the fonts; the rest loads as you scroll.
+{ const first = [...document.querySelectorAll("img")].filter((im) => im.loading !== "lazy" && im.getClientRects().length && im.getBoundingClientRect().top < innerHeight * 1.4);
+  const bg = matchMedia("(max-width: 860px)").matches ? ["img/kraft.jpg", "img/desk/wood.webp"] : ["img/kraft-file.jpg", "img/desk/wood.jpg"];
+  const waits = first.map((im) => CaseLoader.element(im)).concat(bg.map((u) => CaseLoader.image(u)))
+    .concat(document.fonts ? ['500 30px "IBM Plex Serif"', '40px "Reenie Beanie"', '600 12px "Albert Sans"'].map((f) => CaseLoader.add(document.fonts.load(f))) : []);
+  Promise.race([Promise.all(waits), new Promise((res) => setTimeout(res, 15000))]).then(() => CaseLoader.finish(1300));
+}
 </script>
 </body>
 </html>
