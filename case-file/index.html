@@ -159,7 +159,7 @@ html[data-mode="land"] .o.xland, html[data-mode="port"] .o.xport { display: bloc
 .pola img { position: relative !important; width: 100% !important; height: auto !important; aspect-ratio: 1; object-fit: cover; filter: sepia(.18) saturate(.92) contrast(.96) brightness(1.02); }
 .pola b { display: block; height: 22%; padding-top: 6%; text-align: center; font: 400 28px/1 "Reenie Beanie", cursive; color: #2a2420; }
 .pola::after { content: ""; position: absolute; inset: 0; background: linear-gradient(125deg, rgba(255,255,255,.35), rgba(255,255,255,0) 38%); pointer-events: none; }
-.veil { position: fixed; inset: 0; background: #3b2218 url(img/desk/wood.webp) center / cover; opacity: 0; pointer-events: none; }
+body.opening .hit { pointer-events: none; cursor: default; }
 </style>
 </head>
 <body>
@@ -172,7 +172,7 @@ html[data-mode="land"] .o.xland, html[data-mode="port"] .o.xport { display: bloc
       <div id="things"></div>
       <div id="fgwrap"><div class="fg" id="fg">
         <div class="file sh" id="fileUnder"><img class="fsheet" src="img/desk/sheet-old-brown.webp" alt="" /><div class="funion" id="funion"></div><div class="fback"></div><div class="ftab"><span>Rathore, B. · BR·27</span></div></div>
-        <a class="hit" id="hit" href="file.html" aria-label="Case file. In the matter of Bhavika Rathore, product designer. Open the file."></a>
+        <a class="hit" id="hit" href="#open" aria-label="Case file. In the matter of Bhavika Rathore, product designer. Open the file."></a>
         <div class="swing" id="swing">
           <div class="file" id="fileCover">
             <div class="finside" id="inside"></div>
@@ -197,7 +197,6 @@ html[data-mode="land"] .o.xland, html[data-mode="port"] .o.xport { display: bloc
     </div>
   </div>
 </main>
-<div class="veil" id="veil"></div>
 <script>
 // THE DESK. Every row is one object, in stacking order, taken from her Figma frame "centre (mac browser window size)".
 // The design box is 1440 x 800. [picture, width, height, matrix a, b, c, d, x, y, HEIGHT off the desk in px (sets its shadow), class, ANCHOR]
@@ -279,7 +278,7 @@ const ALL = T.concat(EXTRA);
 const v = { shc: "12,7,4", grade: "sepia(.13) saturate(.93) contrast(.97)", rest: { cx: 741.2, cy: 473.2, r: -3, s: .9 }, brat: ["#ffd62a", "#17130f"] };
 const HASH = location.hash.slice(1), NIGHT = !/(^|&)day/.test(HASH);
 if (NIGHT) document.documentElement.classList.add("eve");
-addEventListener("hashchange", () => location.reload());
+addEventListener("hashchange", () => { if (location.hash !== "#open") location.reload(); });
 const root = document.documentElement;
 root.style.setProperty("--shc", v.shc); root.style.setProperty("--grade", v.grade);
 
@@ -342,8 +341,8 @@ const off = document.getElementById("off"); off.addEventListener("animationend",
     .concat(document.fonts ? ['600 9px "IBM Plex Serif"', '500 18px "IBM Plex Serif"', '36px "Reenie Beanie"', '700 7px "Albert Sans"'].map((f) => CaseLoader.add(document.fonts.load(f))) : []);
   Promise.race([Promise.all(waits).then(() => document.fonts && document.fonts.ready), new Promise((res) => setTimeout(res, 20000))])
     .then(() => CaseLoader.finish(seen ? 700 : 1500))
-    .then(() => { root.classList.add("lit"); invite(); blinkDoodle(document.getElementById("face"), 2600); try { sessionStorage.setItem("seenDesk", "1"); } catch (e) {}
-      const l = document.createElement("link"); l.rel = "prefetch"; l.href = hit.getAttribute("href"); document.head.appendChild(l); });   // the open file, ready for the click
+    .then(() => { root.classList.add("lit"); blinkDoodle(document.getElementById("face"), 2600); try { sessionStorage.setItem("seenDesk", "1"); } catch (e) {}
+      if (/(^|&)open/.test(HASH)) open(true); else invite(); });
 }
 
 // THE POINTER. It carries a second pool of light, and the scene shifts against it in layers, the way a near thing moves more than a far one:
@@ -374,33 +373,42 @@ hit.addEventListener("pointerenter", () => lift(-10, 260)); hit.addEventListener
 hit.addEventListener("focus", () => lift(-10, 260)); hit.addEventListener("blur", () => lift(0, 340));
 function invite() { setTimeout(() => { if (lifted) return; lift(-10, 320); setTimeout(() => { if (!hit.matches(":hover")) lift(0, 460); }, 620); }, 1400); }
 
-// OPENING. Everything else is pushed off the desk, the lights come up, the view moves in on the file, and the cover swings open. The wood stays.
-hit.addEventListener("click", (e) => { if (calm.matches || opening) return; e.preventDefault(); opening = true; open(); });
-function open() {
-  const PUSH = 760, MOVE = 900, SWING = 820, ease = "cubic-bezier(.55,0,.2,1)";
+// OPENING. Everything else is pushed off the desk, the lights come up, the view moves in on the file, and the cover swings open.
+// The open file stays on this page (no second page to load, so nothing jumps). #open in the address opens it straight away,
+// and the back button closes it again.
+let isOpen = false;
+const openPose = () => { const s = Math.min(1.25, (W - 40) / 1180, (H - 96) / 700) / S;
+  return `translate(${720 + 250 * s}px, 400px) scale(${s / REST.s}) rotate(${-REST.r}deg) translate(${-REST.cx}px, ${-REST.cy}px)`; };
+hit.addEventListener("click", (e) => { e.preventDefault(); if (opening) return; open(calm.matches); });
+function open(instant) {
+  opening = true;
+  const k = instant ? 0 : 1, PUSH = 760 * k, MOVE = 900 * k, SWING = 820 * k, ease = "cubic-bezier(.55,0,.2,1)";
   document.body.classList.add("opening");
+  try { if (location.hash !== "#open") history.pushState(null, "", "#open"); } catch (e) {}
   // 1. push the objects out, away from the file, nearest first
   const far = Math.hypot(W, H) * .95;
   els.forEach((o) => { const b = o.firstElementChild.getBoundingClientRect(), x = b.left + b.width / 2 - FX, y = b.top + b.height / 2 - FY, len = Math.hypot(x, y) || 1;
-    o.animate([{ transform: "translate(0px, 0px) rotate(0deg)" }, { transform: `translate(${x / len * far}px, ${y / len * far}px) rotate(${(x > 0 ? 1 : -1) * 14}deg)` }], { duration: PUSH + len * .35 / S, delay: Math.min(260, len * .28 / S), easing: "cubic-bezier(.6,.02,.85,.5)", fill: "forwards" }); });
+    o.animate([{ transform: "translate(0px, 0px) rotate(0deg)" }, { transform: `translate(${x / len * far}px, ${y / len * far}px) rotate(${(x > 0 ? 1 : -1) * 14}deg)` }], { duration: (PUSH + len * .35 / S) * k, delay: Math.min(260, len * .28 / S) * k, easing: "cubic-bezier(.6,.02,.85,.5)", fill: "forwards" }); });
   // 2. the lamp-lit dark lifts; the desk itself stays
-  const slow = { duration: PUSH, delay: 120, easing: "ease-in-out", fill: "forwards" };
+  const slow = { duration: PUSH, delay: 120 * k, easing: "ease-in-out", fill: "forwards" };
   ["lamp", "falloff", "dark", "torchwrap"].forEach((id) => { const el = document.getElementById(id); el.animate([{ opacity: getComputedStyle(el).opacity }, { opacity: 0 }], slow); });
   // 3. move in on the file: it straightens, grows, and its spine comes to the middle so the cover can open to the left
-  const s = Math.min(1.25, (W - 40) / 1180, (H - 96) / 700) / S, to = { cx: 720 + 250 * s, cy: 400, s };
-  fg.animate([{ transform: `translate(${REST.cx}px, ${REST.cy}px) scale(1) rotate(0deg) translate(${-REST.cx}px, ${-REST.cy}px)` }, { transform: `translate(${to.cx}px, ${to.cy}px) scale(${to.s / REST.s}) rotate(${-REST.r}deg) translate(${-REST.cx}px, ${-REST.cy}px)` }], { duration: MOVE, delay: 180, easing: ease, fill: "forwards" });
+  fg.animate([{ transform: `translate(${REST.cx}px, ${REST.cy}px) scale(1) rotate(0deg) translate(${-REST.cx}px, ${-REST.cy}px)` }, { transform: openPose() }], { duration: MOVE, delay: 180 * k, easing: ease, fill: "forwards" });
   // 4. the cover swings open on its spine, taking the note and the clip with it
-  const at = 180 + MOVE * .72;
-  swing.animate([{ transform: hinge(lifted), easing: "cubic-bezier(.5,0,.9,.6)" }, { transform: hinge(-90), offset: .5, easing: "cubic-bezier(.1,.4,.3,1)" }, { transform: hinge(-180) }], { duration: SWING, delay: at, fill: "forwards" });
+  const at = (180 + 900 * .72) * k;
+  const swung = swing.animate([{ transform: hinge(lifted), easing: "cubic-bezier(.5,0,.9,.6)" }, { transform: hinge(-90), offset: .5, easing: "cubic-bezier(.1,.4,.3,1)" }, { transform: hinge(-180) }], { duration: SWING, delay: at, fill: "forwards" });
   const flip = { duration: SWING, delay: at, fill: "forwards", easing: "linear" }, gone = [{ opacity: 1 }, { opacity: 1, offset: .499 }, { opacity: 0, offset: .5 }, { opacity: 0 }];
   document.getElementById("cover").animate(gone, flip);
   document.getElementById("onfile").animate(gone, flip);
-  document.getElementById("funion").animate([{ opacity: 1 }, { opacity: 0 }], { duration: 120, delay: at, fill: "forwards" });
+  document.getElementById("funion").animate([{ opacity: 1 }, { opacity: 0 }], { duration: 120 * k, delay: at, fill: "forwards" });
   document.getElementById("inside").animate([{ opacity: 0 }, { opacity: 0, offset: .499 }, { opacity: 1, offset: .5 }, { opacity: 1 }], flip);
-  // 5. hand over to the open file, wood to wood
-  const veil = document.getElementById("veil").animate([{ opacity: 0 }, { opacity: 1 }], { duration: 260, delay: at + SWING + 120, easing: "ease-in", fill: "forwards" });
-  veil.finished.then(() => { try { sessionStorage.setItem("fromDesk", "1"); } catch (e) {} location.href = hit.getAttribute("href"); });
+  // 5. open: the file lies open on the wood. (Its contents come next.)
+  swung.finished.then(() => { isOpen = true; things.style.visibility = "hidden"; document.body.classList.add("open"); });
 }
+// the open file keeps its place when the window changes size
+addEventListener("resize", () => { if (!isOpen) return; fg.getAnimations().forEach((a) => a.cancel()); fg.style.transform = openPose(); });
+// back from #open closes the file (the page starts again on the closed file)
+addEventListener("popstate", () => { if (opening && location.hash !== "#open") location.reload(); });
 addEventListener("pageshow", (e) => { if (e.persisted) location.reload(); });
 
 </script>
