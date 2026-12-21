@@ -15,7 +15,7 @@ if (Math.min(screen.width, screen.height, Math.max(innerWidth, innerHeight)) < 5
 <link rel="preload" as="image" href="img/kraft-file.webp" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700;800&family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&family=Reenie+Beanie&family=Cedarville+Cursive&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700;800&family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Reenie+Beanie&display=swap" rel="stylesheet" />
 <style>
 :root { --ink: #211c18; --cream: #f8f4ea; --white: #fdfcf8; --yellow: #ffd62a; --red: #b3271c; --desk: #3b2218; --plain: #fbfaf6; --shc: 52,38,22; --grade: none;
   --grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .25  0 0 0 0 .18  0 0 0 0 .1  0 0 0 .11 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>"); }
@@ -158,7 +158,6 @@ body.opening #fileCover { filter: none !important; transition: none; }
 body.open .inner { display: block; }
 .inner a, .inner .live { pointer-events: auto; }
 .el { position: absolute; left: var(--x); top: var(--y); rotate: var(--r, 0deg); }
-.mono { font-family: "IBM Plex Mono", ui-monospace, monospace; }
 .serif { font-family: "IBM Plex Serif", Georgia, serif; }
 .hand { font-family: "Reenie Beanie", cursive; font-weight: 400; }
 .sh1 { box-shadow: 0 .5px .8px rgba(var(--shc), .45), 1.5px 2.5px 3px rgba(var(--shc), .32), 5px 9px 14px -4px rgba(var(--shc), .38); }
@@ -173,7 +172,7 @@ body.open .inner { display: block; }
 .bhd .f { width: 112px; margin-bottom: 11px; }
 .bhd .f.w { width: auto; }
 .bhd .f b { display: block; font: 800 7.4px/1.15 "Albert Sans", sans-serif; letter-spacing: .02em; text-transform: uppercase; }
-.bhd .f p { margin: 3px 0 0; font: 400 13.5px/22px "Cedarville Cursive", cursive; color: #26221d; background: repeating-linear-gradient(transparent 0 20.6px, rgba(28,24,19,.55) 20.6px 21.4px); }
+.bhd .f p { margin: 3px 0 0; font: 400 21px/22px "Reenie Beanie", cursive; color: #1d1812; background: repeating-linear-gradient(transparent 0 20.6px, rgba(28,24,19,.55) 20.6px 21.4px); }
 .bhd .ph { position: absolute; left: 126px; top: 34px; width: 104px; margin: 0; rotate: 2deg; background: #fff; padding: 0; }
 .bhd .ph img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 22%; filter: grayscale(1) contrast(1.05) brightness(1.06); }
 .bhd .ph svg { position: absolute; right: 16px; top: -16px; width: 16px; height: 50px; overflow: visible; }
@@ -188,8 +187,8 @@ body.open .inner { display: block; }
 .pk:focus-visible { outline: none; }
 .pk .rs b { display: block; font: 500 12.5px/1 "IBM Plex Serif", serif; letter-spacing: -.01em; }
 .pk .rs em { display: block; margin: 3px 0 7px; padding-bottom: 5px; border-bottom: .7px solid #1f1a15; font: 600 4.8px/1 "Albert Sans", sans-serif; font-style: normal; letter-spacing: .16em; text-transform: uppercase; color: #4b433b; }
-.pk .rs h4 { margin: 6px 0 2px; font: 600 4.6px/1 "IBM Plex Mono", monospace; letter-spacing: .16em; text-transform: uppercase; color: #8c2a1f; }
-.pk .rs p { margin: 0; font: 400 4.8px/1.45 "IBM Plex Mono", monospace; color: #2a241d; }
+.pk .rs h4 { margin: 6px 0 2px; font: 700 4.6px/1 "Albert Sans", sans-serif; letter-spacing: .16em; text-transform: uppercase; color: #8c2a1f; }
+.pk .rs p { margin: 0; font: 500 5px/1.45 "Albert Sans", sans-serif; color: #2a241d; }
 .pk .rs u { display: block; height: 2.4px; margin: 2.6px 0; background: rgba(42,36,29,.22); border-radius: 1px; text-decoration: none; }
 .pk .front { position: absolute; left: 0; right: 0; top: 70px; bottom: 0; padding: 74px 18px 0; border-radius: 14px; background: #ffd62a var(--grain); clip-path: polygon(0 54px, 100% 0, 100% 100%, 0 100%); box-shadow: inset 0 0 0 .6px rgba(120,90,0,.25); }
 .pk .front::before { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 64px; background: linear-gradient(170deg, rgba(120,90,0,0) 40%, rgba(120,90,0,.14) 52%, rgba(120,90,0,0) 70%); }
@@ -202,25 +201,25 @@ body.open .inner { display: block; }
 .idx { width: 476px; padding: 14px 18px 12px; background: #f4d84f url(img/desk/sheet-cream.webp) 30% 20% / 560px auto; background-blend-mode: multiply; color: #16120d; }
 .idx .head { display: flex; justify-content: space-between; align-items: flex-start; }
 .idx h3 { margin: 4px 0 0; font: 400 46px/.8 "Reenie Beanie", cursive; rotate: -3deg; }
-.idx .head p { margin: 0; text-align: right; font: 500 7px/1.6 "IBM Plex Mono", monospace; letter-spacing: .14em; text-transform: uppercase; }
-.idx .head .no { display: block; margin-top: 3px; font: 500 12px/1 "IBM Plex Mono", monospace; letter-spacing: .06em; color: #a3261b; }
+.idx .head p { margin: 0; text-align: right; font: 700 6.6px/1.7 "Albert Sans", sans-serif; letter-spacing: .24em; text-transform: uppercase; }
+.idx .head .no { display: block; margin-top: 3px; font: 500 13px/1 "IBM Plex Serif", serif; letter-spacing: .12em; color: #a3261b; }
 .idx .cols, .idx li > a, .idx li > span:not(.fan) { display: grid; grid-template-columns: 22px 150px 1fr 44px; align-items: end; color: inherit; text-decoration: none; }
-.idx .cols { margin-top: 10px; border-top: 1.2px solid #16120d; font: 500 5.8px/1 "IBM Plex Mono", monospace; letter-spacing: .1em; text-transform: uppercase; }
+.idx .cols { margin-top: 10px; border-top: 1.2px solid #16120d; font: 700 5.8px/1 "Albert Sans", sans-serif; letter-spacing: .2em; text-transform: uppercase; }
 .idx .cols span { padding: 4px 6px 0 0; }
 .idx ol { list-style: none; margin: 0; padding: 0; }
 .idx li { position: relative; border-bottom: .9px solid rgba(22,18,13,.8); }
 .idx li > a { cursor: pointer; }
 .idx li > * > span { padding: 6px 6px 5px 0; }
-.idx .nn { font: 500 8.4px/1 "IBM Plex Mono", monospace; padding-bottom: 7px !important; }
+.idx .nn { font: 600 8.4px/1 "Albert Sans", sans-serif; padding-bottom: 7px !important; }
 .idx .nm { position: relative; display: inline-block; font: 34px/.8 "Reenie Beanie", cursive; }
-.idx .tg { font: 500 8.4px/1.3 "IBM Plex Mono", monospace; letter-spacing: 0; text-transform: uppercase; padding-bottom: 7px !important; }
+.idx .tg { font: 600 7.6px/1.3 "Albert Sans", sans-serif; letter-spacing: .1em; white-space: nowrap; text-transform: uppercase; padding-bottom: 7px !important; }
 .idx .tg .k { color: #a3261b; }
-.idx .yr { font: 500 8.6px/1 "IBM Plex Mono", monospace; text-align: right; padding-bottom: 7px !important; }
+.idx .yr { font: 600 8.4px/1 "Albert Sans", sans-serif; letter-spacing: .08em; text-align: right; padding-bottom: 7px !important; }
 .idx .ring { position: absolute; left: -10px; top: -9px; width: calc(100% + 22px); height: calc(100% + 16px); overflow: visible; pointer-events: none; }
 .idx .ring path { fill: none; stroke: #16120d; stroke-width: 1.4; stroke-linecap: round; opacity: .85; stroke-dasharray: 1 2; stroke-dashoffset: 1; }
 .idx li.on .ring path { animation: ring .5s cubic-bezier(.5,0,.3,1) forwards; }
 @keyframes ring { to { stroke-dashoffset: 0; } }
-.idx .foot { display: flex; justify-content: space-between; align-items: flex-end; margin-top: 8px; font: 500 6.4px/1 "IBM Plex Mono", monospace; letter-spacing: .14em; text-transform: uppercase; }
+.idx .foot { display: flex; justify-content: space-between; align-items: flex-end; margin-top: 8px; font: 700 6.2px/1 "Albert Sans", sans-serif; letter-spacing: .24em; text-transform: uppercase; }
 .idx .foot .sig { font: 26px/.8 "Reenie Beanie", cursive; letter-spacing: 0; text-transform: none; rotate: -3deg; }
 /* hovering a case fans out a few small prints of it above its line (a mouse only: on a touch screen a tap shows the case) */
 .fan { position: absolute; right: 70px; top: 4px; width: 0; height: 0; pointer-events: none; z-index: 2; }
@@ -238,7 +237,16 @@ body.open .inner { display: block; }
    its title card, a big print with its screens, a ticket with the facts, a sticky note with the one number, and the way in */
 .pv { position: absolute; left: 0; top: 0; width: 500px; height: 640px; }
 .pile { position: absolute; inset: 0; }
-.pile > * { position: absolute; left: var(--x); top: var(--y); rotate: var(--r, 0deg); }
+.pile > * { position: absolute; }
+/* the same five places for every case */
+.pile .ttl { left: 22px; top: 22px; rotate: -1.6deg; min-height: 150px; }
+.pile .p2 { left: 304px; top: 40px; width: 178px; rotate: 3deg; }
+.pile .p1 { left: 30px; top: 184px; width: 322px; rotate: 1.4deg; }
+.pile .tkt { left: 26px; top: 434px; rotate: -1.2deg; }
+.pile .stk { left: 326px; top: 410px; rotate: 3deg; }
+.pile .go { right: 30px; top: 574px; rotate: -2deg; }
+.p2 img, .p2 video { aspect-ratio: 4 / 3; object-fit: cover; }
+.p1 img, .p1 video { aspect-ratio: 16 / 10; object-fit: cover; }
 .ttl { width: 270px; padding: 16px 18px 15px; background: #fdfcf8 var(--grain); color: #1c1813; }
 .ttl .tp { position: absolute; left: 92px; top: -13px; width: 84px; rotate: -4deg; opacity: .9; }
 .ttl h2 { margin: 8px 0 0; font: 500 42px/1 "IBM Plex Serif", serif; letter-spacing: -.02em; }
@@ -253,18 +261,19 @@ a.prt:hover { translate: 0 -3px; }
 .tkt .top { display: flex; justify-content: space-between; margin-bottom: 12px; padding-bottom: 7px; border-bottom: .8px solid rgba(28,24,19,.3); white-space: nowrap; }
 .tkt .fl { display: flex; gap: 16px; white-space: nowrap; }
 .tkt .fl .lbl { color: #6a5f53; font-size: 5.8px; }
-.tkt .fl span:not(.lbl) { display: block; margin-top: 3px; font: 500 9.6px/1.25 "IBM Plex Mono", monospace; text-transform: uppercase; }
-.tkt .stub { display: grid; place-items: center; border-left: 1.4px dashed rgba(28,24,19,.45); font: 500 22px/1 "IBM Plex Mono", monospace; }
+.tkt .fl span:not(.lbl) { display: block; margin-top: 4px; font: 500 11px/1.2 "IBM Plex Serif", serif; }
+.tkt .stub { display: grid; place-items: center; border-left: 1.4px dashed rgba(28,24,19,.45); font: 500 24px/1 "IBM Plex Serif", serif; }
 .tkt .stub small { display: block; font: 700 5.6px/1 "Albert Sans", sans-serif; letter-spacing: .24em; text-transform: uppercase; text-align: center; margin-bottom: 4px; }
 .stk { width: 150px; height: 140px; padding: 12px 13px 0; margin: 0; background: linear-gradient(178deg, #e9d56c 0, #f2e07f 13%, #f5e489 58%, #efdb76 100%); border-bottom-right-radius: 24px 6px; color: #1d1812;
   box-shadow: 0 .6px 1px rgba(var(--shc), .4), 0 9px 10px -8px rgba(var(--shc), .6), 6px 16px 16px -14px rgba(var(--shc), .5); }
-.stk b { display: block; font: 400 78px/.72 "Reenie Beanie", cursive; }
-.stk b.w { font-size: 54px; white-space: nowrap; }
+.stk b { display: block; font: 400 60px/.8 "Reenie Beanie", cursive; white-space: nowrap; }
 .stk span { display: block; margin-top: 6px; font: 22px/.92 "Reenie Beanie", cursive; }
 .go { font: 31px/1 "Reenie Beanie", cursive; color: #1d1812; text-decoration: none; white-space: nowrap; }
 .go::after { content: ""; display: block; height: 7px; margin-top: -2px; background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 8' preserveAspectRatio='none'><path d='M2 5 C 30 2, 60 7, 90 4 S 112 3, 118 4' fill='none' stroke='%231d1812' stroke-width='1.6' stroke-linecap='round'/></svg>") 0 0 / 100% 100% no-repeat; transform-origin: 0 50%; transition: transform .3s ease; transform: scaleX(.92); }
 .go:hover::after, .go:focus-visible::after { transform: scaleX(1.04); }
 .go:focus-visible { outline: none; }
+.go.soon { margin: 0; color: #5e5449; }
+.go.soon::after { opacity: 0; }
 
 /* TABLETS. When the window is squarer than the desk, some objects are only shown there, to fill the wood that opens up (see EXTRA in the script). */
 .o.xtra { display: none; }
@@ -596,32 +605,32 @@ const CASES = [
   { no: "01", name: "Taco Bell", year: "2026", key: "6 screens cut", tags: ["UX research", "mobile app"], fan: ["tb-1", "tb-2", "tb-3"],
     kick: "App redesign", line: "The Taco Bell India app gets its flavour back.",
     ticket: [["Role", "UX / UI"], ["Time", "4 weeks"], ["Type", "Academic"]], big: "6", small: "setup screens, gone",
-    hero: { vid: "tb-loop.mp4", poster: "tb-phones.jpg", alt: "The redesigned Taco Bell ordering app in motion", x: 30, y: 176, w: 318, r: 1.4 },
-    side: [{ src: "pv/tb-p1.webp", alt: "The redesigned menu", x: 318, y: 46, w: 74, r: -6 }, { src: "pv/tb-p2.webp", alt: "A redesigned product sheet", x: 366, y: 24, w: 74, r: 2 }, { src: "pv/tb-p3.webp", alt: "The redesigned rewards screen", x: 410, y: 56, w: 74, r: 8 }],
+    p1: { vid: "tb-loop.mp4", poster: "tb-phones.jpg", alt: "The redesigned Taco Bell ordering app in motion" },
+    p2: { src: "pv/tb-1.webp", alt: "The redesigned app on two phones" },
     go: "file.html#taco-bell", label: "open the case →" },
   { no: "02", name: "Billi", year: "2026", key: "top 6 · Cvent", tags: ["AI product", "team of 2"], fan: ["bi-1", "bi-2", "bi-3"],
     kick: "Design competition", line: "An AI guide for a city that rearranges itself every night.",
-    ticket: [["Brief", "Cvent"], ["Team", "Two of us"], ["Time", "2 weeks"]], big: "Top 6", small: "shortlisted by Cvent's design team",
-    hero: { src: "billi-board.jpg", alt: "A frame from the Billi film: a route across a city map made of coloured tiles", x: 30, y: 184, w: 318, r: 1.4 },
-    side: [{ src: "pv/bi-p1.webp", alt: "Billi's morning screen", x: 318, y: 46, w: 72, r: -6 }, { src: "pv/bi-p2.webp", alt: "Billi showing what moved overnight", x: 366, y: 22, w: 72, r: 2 }, { src: "pv/bi-p3.webp", alt: "Billi on the way", x: 412, y: 56, w: 72, r: 8 }],
+    ticket: [["Brief", "Cvent"], ["Team", "Two of us"], ["Time", "2 weeks"]], big: "Top 6", small: "shortlisted by Cvent",
+    p1: { src: "billi-board.jpg", alt: "A frame from the Billi film: a route across a city map made of coloured tiles" },
+    p2: { src: "pv/bi-1.webp", alt: "A still from the Billi film" },
     go: "file.html#billi", label: "open the case →" },
   { no: "03", name: "Stylforge", year: "2024", tags: ["B2B platform", "web UX", "branding"], fan: ["sf-1", "sf-2", "sf-3"],
     kick: "UX and branding", line: "Brand and website for a B2B fashion platform.",
     ticket: [["Type", "UX + brand"], ["For", "B2B fashion"], ["Year", "2024"]], big: "3", small: "audiences on one platform",
-    hero: { src: "sf-imac.jpg", alt: "The Stylforge landing page on a desktop screen", x: 30, y: 172, w: 300, r: 1.4 },
-    side: [{ vid: "sf-loop.mp4", alt: "The Stylforge site in motion", x: 300, y: 40, w: 188, r: 3 }],
-    go: SF, label: "walk the prototype ↗" },
+    p1: { src: "sf-imac.jpg", alt: "The Stylforge landing page on a desktop screen" },
+    p2: { src: "pv/sf-2.webp", alt: "The Stylforge beta access page" },
+    go: SF, label: "open the prototype ↗" },
   { no: "04", name: "+ play", title: "Play", year: "—", tags: ["3D in code", "live sound", "live site"], fan: ["pl-1", "pl-2", "pl-3"],
     kick: "Also in this file", line: "A small 3D island at dusk, with live sound. Built in code.",
     ticket: [["Type", "For fun"], ["Made with", "Code"], ["Live", "2 sites"]], big: "&lt;/&gt;", small: "this file is built in code too",
-    hero: { vid: "play-lantern.mp4", poster: "play-lantern.jpg", alt: "Lantern Hollow being played", x: 30, y: 176, w: 318, r: 1.4 },
-    side: [{ src: "play-dtu.jpg", alt: "DTU Portfolios, a live placement site", x: 302, y: 42, w: 184, r: 3 }],
-    go: "https://big-b-rat.github.io/lantern-hollow/", label: "play Lantern Hollow ↗" },
+    p1: { vid: "play-lantern.mp4", poster: "play-lantern.jpg", alt: "Lantern Hollow being played" },
+    p2: { src: "play-dtu.jpg", alt: "DTU Portfolios, a live placement site" },
+    go: "https://big-b-rat.github.io/lantern-hollow/", label: "play it ↗" },
   { no: "05", name: "PlaySuper", year: "2026", key: "case soon", tags: ["internship", "mobile games"], fan: ["ps-1", "ps-2"],
     kick: "Internship", line: "A rewards store that lives inside mobile games.",
     ticket: [["Role", "Design intern"], ["Year", "2026"], ["Type", "Internship"]], big: "soon", small: "the full case is on its way",
-    hero: { src: "ps-home.jpg", alt: "A cooking game's home screen with the PlaySuper store placed in it", x: 30, y: 176, w: 330, r: 1.4 },
-    side: [{ src: "ps-shop.jpg", alt: "The PlaySuper in-game shop", x: 300, y: 44, w: 188, r: 3 }] },
+    p1: { src: "ps-home.jpg", alt: "A cooking game's home screen with the PlaySuper store placed in it" },
+    p2: { src: "ps-shop.jpg", alt: "The PlaySuper in-game shop" } },
 ];
 const ext = (u) => !/^file\.html/.test(u);
 const pos = (x, y, r) => `--x:${x}px;--y:${y}px;--r:${r}deg`;
@@ -630,16 +639,16 @@ const media = (m) => m.vid
   : `<img src="img/${m.src}" alt="${m.alt}" decoding="async" />`;
 const ring = `<svg class="ring" viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" vector-effect="non-scaling-stroke" d="M8 9 C 30 2, 78 1, 94 11 C 103 18, 96 33, 62 37 C 34 40, 6 35, 3 23 C 1 13, 16 6, 38 4 C 52 3, 66 4, 74 6"/></svg>`;
 const link = (c, inner, cls, style) => c.go ? `<a class="${cls}" style="${style}" href="${c.go}"${ext(c.go) ? ' target="_blank" rel="noopener noreferrer"' : ""} data-case>${inner}</a>` : `<span class="${cls}" style="${style}">${inner}</span>`;
+// every case is laid out the same way, in the same five places (see .pile in the styles); only its pictures and words change
 function pile(c) {
-  const at = (x, y, r) => `--x:${x}px;--y:${y}px;--r:${r}deg`;
-  const pr = (m) => link(c, media(m), "prt sh1 st", at(m.x, m.y, m.r) + `;width:${m.w}px`);
-  return c.side.map(pr).join("") + pr(c.hero)
-    + `<div class="ttl sh1 st" style="${at(22, 22, -1.6)}"><img class="tp" src="img/tape-masking.png" alt="" /><span class="lbl">Case ${c.no} · ${c.kick}</span><h2>${c.title || c.name}</h2><p>${c.line}</p></div>`
-    + `<div class="tkt sh1 st" style="${at(26, 432, -1.2)}"><div class="mn"><span></span><div class="in"><div class="top lbl"><span>Case file · BR·27</span><span>Admit one</span></div>`
+  const pr = (m, cls) => link(c, media(m), `prt sh1 st ${cls}`, "");
+  return pr(c.p2, "p2") + pr(c.p1, "p1")
+    + `<div class="ttl sh1 st"><img class="tp" src="img/tape-masking.png" alt="" /><span class="lbl">Case ${c.no} · ${c.kick}</span><h2>${c.title || c.name}</h2><p>${c.line}</p></div>`
+    + `<div class="tkt sh1 st"><div class="mn"><span></span><div class="in"><div class="top lbl"><span>Case file · BR·27</span><span>Admit one</span></div>`
     + `<div class="fl">${c.ticket.map(([k, v]) => `<div><span class="lbl">${k}</span><span>${v}</span></div>`).join("")}</div></div></div>`
     + `<div class="stub"><div><small>Case</small>${c.no}</div></div></div>`
-    + `<p class="stk st" style="${at(326, 408, 3)}"><b${c.big.length > 2 ? ' class="w"' : ""}>${c.big}</b><span>${c.small}</span></p>`
-    + (c.go ? link(c, c.label, "go st", at(c.go.startsWith("file") ? 298 : 250, 572, -2)) : "");
+    + `<p class="stk st"><b>${c.big}</b><span>${c.small}</span></p>`
+    + (c.go ? link(c, c.label, "go st", "") : `<p class="go soon st">full case soon</p>`);
 }
 const rowsEl = document.getElementById("rows"), pv = document.getElementById("pv"), innerEl = document.getElementById("inner");
 CASES.forEach((c, i) => rowsEl.insertAdjacentHTML("beforeend",
