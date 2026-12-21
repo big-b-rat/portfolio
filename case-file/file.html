@@ -16,7 +16,7 @@ try { if (sessionStorage.getItem("fromDesk")) { sessionStorage.removeItem("fromD
 :root { --ink: #211c18; --line: rgba(33,28,24,.22); --cream: #f8f4ea; --white: #fdfcf8; --yellow: #ffd62a; --red: #b3271c; --sc: 45,27,6; --s: 1;
   --grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .25  0 0 0 0 .18  0 0 0 0 .1  0 0 0 .11 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
   --sh: 0 0 0 .5px rgba(70,45,20,.2), 1px 1.5px 1.5px rgba(var(--sc), .42); }
-* { box-sizing: border-box; }
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }   /* no grey flash over things when they are tapped */
 html, body { margin: 0; }
 body { background: #fbfaf6; color: var(--ink); font-family: "Albert Sans", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
 a { color: inherit; }

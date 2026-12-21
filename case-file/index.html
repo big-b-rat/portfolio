@@ -19,7 +19,7 @@ if (Math.min(screen.width, screen.height, Math.max(innerWidth, innerHeight)) < 5
 <style>
 :root { --ink: #211c18; --cream: #f8f4ea; --white: #fdfcf8; --yellow: #ffd62a; --red: #b3271c; --desk: #3b2218; --plain: #fbfaf6; --shc: 52,38,22; --grade: none;
   --grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .25  0 0 0 0 .18  0 0 0 0 .1  0 0 0 .11 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>"); }
-* { box-sizing: border-box; }
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }   /* no grey flash over the file when it is tapped */
 html, body { margin: 0; height: 100%; overflow: hidden; background: var(--desk); color: var(--ink); font-family: "Albert Sans", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
 img { display: block; }
 .caps { font-weight: 600; letter-spacing: .13em; text-transform: uppercase; }
@@ -379,21 +379,28 @@ function invite() { setTimeout(() => { if (lifted) return; lift(-10, 320); setTi
 let isOpen = false;
 const openPose = () => { const s = Math.min(1.25, (W - 40) / 1180, (H - 96) / 700) / S;
   return `translate(${720 + 250 * s}px, 400px) scale(${s / REST.s}) rotate(${-REST.r}deg) translate(${-REST.cx}px, ${-REST.cy}px)`; };
-hit.addEventListener("click", (e) => { e.preventDefault(); if (opening) return; open(calm.matches); });
-function open(instant) {
+// Three ways to open, by device:
+//   full   a computer: every object is pushed off the desk on its own, as designed
+//   light  a touch screen (an iPad): the objects leave together, as one layer, and the lamp light goes at once. Forty separate
+//          shadowed objects flying while full-screen light layers fade is more than an iPad can draw smoothly.
+//   soft   reduced motion is on: nothing flies or swings; the desk fades away and the file fades from closed to open.
+const touch = matchMedia("(hover: none)");
+hit.addEventListener("click", (e) => { e.preventDefault(); if (opening) return; open(calm.matches ? "soft" : touch.matches ? "light" : "full"); });
+function open(how) {
   opening = true;
-  const k = instant ? 0 : 1, PUSH = 760 * k, MOVE = 900 * k, SWING = 820 * k, ease = "cubic-bezier(.55,0,.2,1)";
+  if (how === "soft") return softOpen();
+  const PUSH = 760, MOVE = 900, SWING = 820, ease = "cubic-bezier(.55,0,.2,1)", k = 1;
   document.body.classList.add("opening");
   const face = document.getElementById("face"); if (face) face.remove();   // no blinking while the cover swings
-  // 1. push the objects out, away from the file, nearest first
+  // 1. push the objects out, away from the file, nearest first (on a touch screen they leave together)
   const far = Math.hypot(W, H) * .95;
-  els.forEach((o) => { const b = o.firstElementChild.getBoundingClientRect(), x = b.left + b.width / 2 - FX, y = b.top + b.height / 2 - FY, len = Math.hypot(x, y) || 1;
+  if (how === "light") things.animate([{ opacity: 1, scale: 1 }, { opacity: 0, scale: 1.12 }], { duration: 560, easing: "cubic-bezier(.4,0,.8,.6)", fill: "forwards" });
+  else els.forEach((o) => { const b = o.firstElementChild.getBoundingClientRect(), x = b.left + b.width / 2 - FX, y = b.top + b.height / 2 - FY, len = Math.hypot(x, y) || 1;
     o.animate([{ transform: "translate(0px, 0px) rotate(0deg)" }, { transform: `translate(${x / len * far}px, ${y / len * far}px) rotate(${(x > 0 ? 1 : -1) * 14}deg)` }], { duration: (PUSH + len * .35 / S) * k, delay: Math.min(260, len * .28 / S) * k, easing: "cubic-bezier(.6,.02,.85,.5)", fill: "forwards" }); });
   // the torn sheet tucked under the file goes with them
   document.querySelector(".fsheet").animate([{ opacity: 1 }, { opacity: 0 }], { duration: 420 * k, delay: 120 * k, easing: "ease-in", fill: "forwards" });
   // 2. the lamp-lit dark lifts; the desk itself stays
-  const slow = { duration: PUSH, delay: 120 * k, easing: "ease-in-out", fill: "forwards" };
-  ["lamp", "falloff", "dark", "torchwrap"].forEach((id) => { const el = document.getElementById(id); el.animate([{ opacity: getComputedStyle(el).opacity }, { opacity: 0 }], slow); });
+  lightsOff(how === "light" ? { duration: 280, easing: "ease-out", fill: "forwards" } : { duration: PUSH, delay: 120, easing: "ease-in-out", fill: "forwards" });
   // 3. move in on the file: it straightens, grows, and its spine comes to the middle so the cover can open to the left
   fg.animate([{ transform: `translate(${REST.cx}px, ${REST.cy}px) scale(1) rotate(0deg) translate(${-REST.cx}px, ${-REST.cy}px)` }, { transform: openPose() }], { duration: MOVE, delay: 180 * k, easing: ease, fill: "forwards" });
   // 4. the cover swings open on its spine, taking the note and the clip with it
@@ -406,6 +413,24 @@ function open(instant) {
   document.getElementById("inside").animate([{ opacity: 0 }, { opacity: 0, offset: .499 }, { opacity: 1, offset: .5 }, { opacity: 1 }], flip);
   // 5. open: the file lies open on the wood. (Its contents come next.)
   swung.finished.then(() => { isOpen = true; things.style.visibility = "hidden"; document.body.classList.add("open"); if (innerWidth !== W || innerHeight !== H) placeOpen(); });
+}
+function lightsOff(timing) {
+  ["lamp", "falloff", "dark", "torchwrap"].forEach((id) => { const el = document.getElementById(id);
+    el.animate([{ opacity: getComputedStyle(el).opacity }, { opacity: 0 }], timing).finished.then(() => { el.style.display = "none"; }); });
+}
+// reduced motion: the desk fades away, then the file fades from closed to open where it will lie
+function softOpen() {
+  document.body.classList.add("opening");
+  const face = document.getElementById("face"); if (face) face.remove();
+  const out = { duration: 380, easing: "ease-in", fill: "forwards" };
+  things.animate([{ opacity: 1 }, { opacity: 0 }], out); lightsOff(out);
+  document.querySelector(".fsheet").animate([{ opacity: 1 }, { opacity: 0 }], out);
+  fg.animate([{ opacity: 1 }, { opacity: 0 }], { duration: 260, delay: 200, easing: "ease-in", fill: "forwards" }).finished.then(() => {
+    fg.getAnimations().forEach((a) => a.cancel());
+    fg.style.transform = openPose(); swing.getAnimations().forEach((a) => a.cancel()); swing.style.transform = hinge(-180);
+    ["cover", "onfile", "funion"].forEach((id) => { document.getElementById(id).style.opacity = 0; }); document.getElementById("inside").style.opacity = 1;
+    isOpen = true; things.style.visibility = "hidden"; document.body.classList.add("open");
+    fg.animate([{ opacity: 0 }, { opacity: 1 }], { duration: 420, easing: "ease-out" }); });
 }
 // the open file keeps its place when the window changes size (a resize while it is opening is dealt with once it has opened)
 const placeOpen = () => { fit(); fg.getAnimations().forEach((a) => a.cancel()); fg.style.transform = openPose(); };

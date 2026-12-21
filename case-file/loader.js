@@ -15,7 +15,7 @@
 // the eyes with a lash line on their edge. A blink is about a quarter of a second: the lids fall fast (ease in), rest a moment
 // shut, and lift a little slower (ease out). Every two to six seconds, and now and then twice in a row.
 window.blinkDoodle = function (box, first = 2200) {
-  if (matchMedia("(prefers-reduced-motion: reduce)").matches || !box.animate) return;
+  if (!box.animate) return;   // a blink is small enough to keep with reduced motion on
   if (!document.getElementById("blinkcss")) { const st = document.createElement("style"); st.id = "blinkcss";
     st.textContent = ".lid { position: absolute; overflow: hidden; border-radius: 50%; pointer-events: none; } .lid b { position: absolute; left: -10%; right: -10%; top: 0; height: 0; background: var(--lidc, #f5e489); border: 0 solid #15110d; border-radius: 0 0 50% 50% / 0 0 70% 70%; }";
     document.head.appendChild(st); }
@@ -63,7 +63,7 @@ window.blinkDoodle = function (box, first = 2200) {
 @keyframes ld-look { 0% { translate: 104px 30px; } 22% { translate: 40px 58px; } 45% { translate: 92px 96px; } 68% { translate: 30px 22px; } 84% { translate: 70px 4px; } 100% { translate: 104px 30px; } }
 @keyframes ld-away { to { translate: 190px 150px; opacity: 0; } }
 @keyframes ld-in { from { opacity: 0; translate: 0 6px; } to { opacity: 1; translate: 0 0; } }
-@media (prefers-reduced-motion: reduce) { .ld-note, .ld-mag, .ld-line span { animation: none; } .ld-mag { translate: 92px 60px; } }
+@media (prefers-reduced-motion: reduce) { .ld-note { animation: none; } }
 `;
   const style = document.createElement("style"); style.textContent = css; document.head.appendChild(style);
   document.body.insertAdjacentHTML("afterbegin", `
