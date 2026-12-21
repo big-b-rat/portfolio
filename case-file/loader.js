@@ -3,8 +3,7 @@
 // anything else on the page, so nothing builds up piece by piece behind it.
 //
 // Her doodle on a sticky note, a magnifying glass looking it over, a pencil line that draws itself as the pictures
-// arrive, and a few lines of nonsense in her handwriting. When everything is in, the note is stamped FOUND and the
-// loader fades out.
+// arrive, and a few lines of nonsense in her handwriting. When everything is in, the glass moves off and the loader fades out.
 //
 //   CaseLoader.add(promise)       count something the page has to wait for (the line grows as each one settles)
 //   CaseLoader.image(url)         fetch and decode a picture, counted; resolves even if it fails
@@ -50,9 +49,6 @@ window.blinkDoodle = function (box, first = 2200) {
 .ld-note img.in { opacity: 1; }
 .ld-face { position: absolute; left: 8%; top: 9%; width: 84%; aspect-ratio: 460 / 444; }
 .ld-mag { position: absolute; left: 0; top: 0; width: 92px; height: 92px; animation: ld-look 4.6s ease-in-out infinite; filter: drop-shadow(3px 6px 5px rgba(0,0,0,.45)); }
-.ld-stamp { position: absolute; left: 124px; top: 124px; padding: 3px 10px 1px; border: 3px solid #c2392b; border-radius: 6px; color: #c2392b; font: 800 22px/1 "Albert Sans", system-ui, sans-serif; letter-spacing: .14em; text-transform: uppercase;
-  background: rgba(245,228,137,.55); opacity: 0; translate: -50% 0; rotate: -14deg; scale: 2.4; pointer-events: none; }
-.ld.found .ld-stamp { animation: ld-thump .34s cubic-bezier(.3,1.6,.5,1) forwards; }
 .ld.found .ld-mag { animation: ld-away .4s ease-in forwards; }
 .ld-line { height: 34px; margin: 18px 0 2px; font-family: "Reenie Beanie", "Comic Sans MS", cursive; font-size: 29px; line-height: 34px; letter-spacing: .01em; white-space: nowrap; opacity: 0; transition: opacity .35s ease; }
 .ld.fonts .ld-line { opacity: 1; }
@@ -66,9 +62,8 @@ window.blinkDoodle = function (box, first = 2200) {
 @keyframes ld-sway { 0%, 100% { rotate: -3deg; } 50% { rotate: -1deg; } }
 @keyframes ld-look { 0% { translate: 104px 30px; } 22% { translate: 40px 58px; } 45% { translate: 92px 96px; } 68% { translate: 30px 22px; } 84% { translate: 70px 4px; } 100% { translate: 104px 30px; } }
 @keyframes ld-away { to { translate: 190px 150px; opacity: 0; } }
-@keyframes ld-thump { 0% { opacity: 0; scale: 2.4; } 70% { opacity: .92; scale: .94; } 100% { opacity: .9; scale: 1; } }
 @keyframes ld-in { from { opacity: 0; translate: 0 6px; } to { opacity: 1; translate: 0 0; } }
-@media (prefers-reduced-motion: reduce) { .ld-note, .ld-mag, .ld-line span { animation: none; } .ld-mag { translate: 92px 60px; } .ld.found .ld-stamp { animation: none; opacity: .9; scale: 1; } }
+@media (prefers-reduced-motion: reduce) { .ld-note, .ld-mag, .ld-line span { animation: none; } .ld-mag { translate: 92px 60px; } }
 `;
   const style = document.createElement("style"); style.textContent = css; document.head.appendChild(style);
   document.body.insertAdjacentHTML("afterbegin", `
@@ -76,7 +71,6 @@ window.blinkDoodle = function (box, first = 2200) {
   <div class="ld-in" aria-hidden="true">
     <div class="ld-desk">
       <div class="ld-note"><img src="img/desk/doodle.webp" alt="" /><div class="ld-face"></div></div>
-      <span class="ld-stamp">Found</span>
       <svg class="ld-mag" viewBox="0 0 92 92">
         <defs><radialGradient id="ldglass" cx="38%" cy="34%" r="70%"><stop offset="0" stop-color="#fff" stop-opacity=".55" /><stop offset=".45" stop-color="#dfeef5" stop-opacity=".16" /><stop offset="1" stop-color="#9fc3d3" stop-opacity=".22" /></radialGradient></defs>
         <path d="M56 56 L84 84" stroke="#3a2416" stroke-width="10" stroke-linecap="round" />
@@ -131,7 +125,7 @@ window.blinkDoodle = function (box, first = 2200) {
       return new Promise((res) => setTimeout(res, wait))
         // two frames, so the page under the loader has been painted before it is shown
         .then(() => new Promise((res) => requestAnimationFrame(() => requestAnimationFrame(res))))
-        .then(() => { clearInterval(creep); clearInterval(ticker); draw(1); say("found her"); el.classList.add("found"); return new Promise((res) => setTimeout(res, calm ? 250 : 720)); })
+        .then(() => { clearInterval(creep); clearInterval(ticker); draw(1); say("here she is"); el.classList.add("found"); return new Promise((res) => setTimeout(res, calm ? 200 : 520)); })
         .then(() => { el.classList.add("done"); setTimeout(() => el.remove(), 700); });
     },
     skip() { finished = true; clearInterval(creep); clearInterval(ticker); el.remove(); },

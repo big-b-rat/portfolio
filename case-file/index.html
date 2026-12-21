@@ -278,7 +278,7 @@ const ALL = T.concat(EXTRA);
 const v = { shc: "12,7,4", grade: "sepia(.13) saturate(.93) contrast(.97)", rest: { cx: 741.2, cy: 473.2, r: -3, s: .9 }, brat: ["#ffd62a", "#17130f"] };
 const HASH = location.hash.slice(1), NIGHT = !/(^|&)day/.test(HASH);
 if (NIGHT) document.documentElement.classList.add("eve");
-addEventListener("hashchange", () => { if (location.hash !== "#open") location.reload(); });
+addEventListener("hashchange", () => location.reload());
 const root = document.documentElement;
 root.style.setProperty("--shc", v.shc); root.style.setProperty("--grade", v.grade);
 
@@ -326,7 +326,7 @@ function fit() {
 }
 // resizing: one layout per frame at most; the shadows (the costly part) are redrawn only after the window has stopped changing
 let raf = 0, settle = 0;
-addEventListener("resize", () => { root.classList.add("resizing"); if (!raf) raf = requestAnimationFrame(() => { raf = 0; fit(); }); clearTimeout(settle); settle = setTimeout(() => { if (Math.abs(S - SH) / SH > .04) shadows(); root.classList.remove("resizing"); }, 220); });
+addEventListener("resize", () => { if (opening) return; root.classList.add("resizing"); if (!raf) raf = requestAnimationFrame(() => { raf = 0; fit(); }); clearTimeout(settle); settle = setTimeout(() => { if (Math.abs(S - SH) / SH > .04) shadows(); root.classList.remove("resizing"); }, 220); });
 fit(); shadows();
 
 
@@ -374,8 +374,8 @@ hit.addEventListener("focus", () => lift(-10, 260)); hit.addEventListener("blur"
 function invite() { setTimeout(() => { if (lifted) return; lift(-10, 320); setTimeout(() => { if (!hit.matches(":hover")) lift(0, 460); }, 620); }, 1400); }
 
 // OPENING. Everything else is pushed off the desk, the lights come up, the view moves in on the file, and the cover swings open.
-// The open file stays on this page (no second page to load, so nothing jumps). #open in the address opens it straight away,
-// and the back button closes it again.
+// The open file stays on this page (no second page to load, so nothing jumps). The address is left alone while it opens:
+// changing it makes Safari on an iPad resize the page mid-animation. Type #open in the address to start with the file open.
 let isOpen = false;
 const openPose = () => { const s = Math.min(1.25, (W - 40) / 1180, (H - 96) / 700) / S;
   return `translate(${720 + 250 * s}px, 400px) scale(${s / REST.s}) rotate(${-REST.r}deg) translate(${-REST.cx}px, ${-REST.cy}px)`; };
@@ -384,7 +384,7 @@ function open(instant) {
   opening = true;
   const k = instant ? 0 : 1, PUSH = 760 * k, MOVE = 900 * k, SWING = 820 * k, ease = "cubic-bezier(.55,0,.2,1)";
   document.body.classList.add("opening");
-  try { if (location.hash !== "#open") history.pushState(null, "", "#open"); } catch (e) {}
+  const face = document.getElementById("face"); if (face) face.remove();   // no blinking while the cover swings
   // 1. push the objects out, away from the file, nearest first
   const far = Math.hypot(W, H) * .95;
   els.forEach((o) => { const b = o.firstElementChild.getBoundingClientRect(), x = b.left + b.width / 2 - FX, y = b.top + b.height / 2 - FY, len = Math.hypot(x, y) || 1;
@@ -405,12 +405,11 @@ function open(instant) {
   document.getElementById("funion").animate([{ opacity: 1 }, { opacity: 0 }], { duration: 120 * k, delay: at, fill: "forwards" });
   document.getElementById("inside").animate([{ opacity: 0 }, { opacity: 0, offset: .499 }, { opacity: 1, offset: .5 }, { opacity: 1 }], flip);
   // 5. open: the file lies open on the wood. (Its contents come next.)
-  swung.finished.then(() => { isOpen = true; things.style.visibility = "hidden"; document.body.classList.add("open"); });
+  swung.finished.then(() => { isOpen = true; things.style.visibility = "hidden"; document.body.classList.add("open"); if (innerWidth !== W || innerHeight !== H) placeOpen(); });
 }
-// the open file keeps its place when the window changes size
-addEventListener("resize", () => { if (!isOpen) return; fg.getAnimations().forEach((a) => a.cancel()); fg.style.transform = openPose(); });
-// back from #open closes the file (the page starts again on the closed file)
-addEventListener("popstate", () => { if (opening && location.hash !== "#open") location.reload(); });
+// the open file keeps its place when the window changes size (a resize while it is opening is dealt with once it has opened)
+const placeOpen = () => { fit(); fg.getAnimations().forEach((a) => a.cancel()); fg.style.transform = openPose(); };
+addEventListener("resize", () => { if (isOpen) placeOpen(); });
 addEventListener("pageshow", (e) => { if (e.persisted) location.reload(); });
 
 </script>
