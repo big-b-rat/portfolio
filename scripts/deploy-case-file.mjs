@@ -18,6 +18,9 @@ sh("npm run build", root, { BASE_PATH: "/portfolio/old/" })
 if (!fs.readFileSync(path.join(root, "dist/index.html"), "utf8").includes("/portfolio/old/assets/")) throw new Error("old site was not built for /portfolio/old/")
 fs.cpSync(path.join(root, "dist"), path.join(out, "old"), { recursive: true })
 fs.writeFileSync(path.join(out, ".nojekyll"), "")
+// browsers keep files from GitHub Pages for up to ten minutes: give the shared loader a new address on every deploy
+const stamp = sh("git rev-parse --short HEAD")
+for (const page of ["index.html", "file.html"]) { const f = path.join(out, page); fs.writeFileSync(f, fs.readFileSync(f, "utf8").replace('src="loader.js"', `src="loader.js?v=${stamp}"`)) }
 console.log("built", out)
 if (process.argv.includes("--dry")) process.exit(0)
 const remote = sh("git remote get-url origin"), source = sh("git rev-parse --short HEAD")

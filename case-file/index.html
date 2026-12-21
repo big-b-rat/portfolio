@@ -342,7 +342,7 @@ const off = document.getElementById("off"); off.addEventListener("animationend",
   Promise.race([Promise.all(waits).then(() => document.fonts && document.fonts.ready), new Promise((res) => setTimeout(res, 20000))])
     .then(() => CaseLoader.finish(seen ? 700 : 1500))
     .then(() => { root.classList.add("lit"); blinkDoodle(document.getElementById("face"), 2600); try { sessionStorage.setItem("seenDesk", "1"); } catch (e) {}
-      if (/(^|&)open/.test(HASH)) open(true); else invite(); });
+      invite(); });
 }
 
 // THE POINTER. It carries a second pool of light, and the scene shifts against it in layers, the way a near thing moves more than a far one:
@@ -375,7 +375,7 @@ function invite() { setTimeout(() => { if (lifted) return; lift(-10, 320); setTi
 
 // OPENING. Everything else is pushed off the desk, the lights come up, the view moves in on the file, and the cover swings open.
 // The open file stays on this page (no second page to load, so nothing jumps). The address is left alone while it opens:
-// changing it makes Safari on an iPad resize the page mid-animation. Type #open in the address to start with the file open.
+// changing it makes Safari on an iPad resize the page mid-animation.
 let isOpen = false;
 const openPose = () => { const s = Math.min(1.25, (W - 40) / 1180, (H - 96) / 700) / S;
   return `translate(${720 + 250 * s}px, 400px) scale(${s / REST.s}) rotate(${-REST.r}deg) translate(${-REST.cx}px, ${-REST.cy}px)`; };
