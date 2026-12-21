@@ -15,7 +15,7 @@ if (Math.min(screen.width, screen.height, Math.max(innerWidth, innerHeight)) < 5
 <link rel="preload" as="image" href="img/kraft-file.webp" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700;800&family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&family=Reenie+Beanie&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700;800&family=IBM+Plex+Serif:ital,wght@0,400;0,500;0,600;0,700;1,400&family=IBM+Plex+Mono:wght@400;500&family=Reenie+Beanie&family=Cedarville+Cursive&display=swap" rel="stylesheet" />
 <style>
 :root { --ink: #211c18; --cream: #f8f4ea; --white: #fdfcf8; --yellow: #ffd62a; --red: #b3271c; --desk: #3b2218; --plain: #fbfaf6; --shc: 52,38,22; --grade: none;
   --grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .25  0 0 0 0 .18  0 0 0 0 .1  0 0 0 .11 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>"); }
@@ -167,17 +167,17 @@ body.open .inner { display: block; }
 .bclip { position: absolute; left: var(--x); top: var(--y); width: 96px; pointer-events: none; filter: brightness(1.18) contrast(1.25) drop-shadow(.4px .6px .8px rgba(var(--shc), .4)) drop-shadow(3px 5px 5px rgba(var(--shc), .32)); }
 .lbl { font: 700 6.4px/1 "Albert Sans", sans-serif; letter-spacing: .24em; text-transform: uppercase; }
 
-/* ID slip: her photo paperclipped on, her name, what she does, where, and how to write to her */
-.ids { display: grid; grid-template-columns: 78px 1fr; gap: 13px; width: 252px; padding: 20px 14px 14px 14px; background: #f8f5ee var(--grain); color: #1f1a15; }
-.ids .ph { position: relative; margin: 0; padding: 4px 4px 12px; background: #fff; rotate: -2.5deg; }
-.ids .ph img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 24%; filter: grayscale(1) contrast(1.08) brightness(1.04); }
-.ids .ph svg { position: absolute; left: 12px; top: -13px; width: 14px; height: 42px; overflow: visible; }
-.ids .ph svg path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
-.ids b { display: block; margin-top: 2px; font: 500 18px/1.02 "IBM Plex Serif", serif; letter-spacing: -.01em; }
-.ids .lbl { display: block; margin: 6px 0 0; color: #4b433b; }
-.ids .hw { display: block; margin-top: 7px; font: 24px/.8 "Reenie Beanie", cursive; }
-.ids a { display: block; width: fit-content; margin-top: 9px; font: 400 7.5px/1.4 "IBM Plex Mono", monospace; color: inherit; text-decoration: none; border-bottom: .8px solid rgba(31,26,21,.35); }
-.ids a:hover, .ids a:focus-visible { border-bottom-color: currentColor; outline: none; }
+/* behind the file: a small typed form she filled in by hand, her photo paperclipped over its edge (after her reference) */
+.bhd { width: 194px; padding: 22px 16px 18px; background: #f3efe6 var(--grain); color: #1c1813; }
+.bhd h4 { margin: 0 0 14px; font: 800 10.4px/1 "Albert Sans", sans-serif; letter-spacing: .02em; text-transform: uppercase; }
+.bhd .f { width: 112px; margin-bottom: 11px; }
+.bhd .f.w { width: auto; }
+.bhd .f b { display: block; font: 800 7.4px/1.15 "Albert Sans", sans-serif; letter-spacing: .02em; text-transform: uppercase; }
+.bhd .f p { margin: 3px 0 0; font: 400 13.5px/22px "Cedarville Cursive", cursive; color: #26221d; background: repeating-linear-gradient(transparent 0 20.6px, rgba(28,24,19,.55) 20.6px 21.4px); }
+.bhd .ph { position: absolute; left: 126px; top: 34px; width: 104px; margin: 0; rotate: 2deg; background: #fff; padding: 0; }
+.bhd .ph img { display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; object-position: 50% 22%; filter: grayscale(1) contrast(1.05) brightness(1.06); }
+.bhd .ph svg { position: absolute; right: 16px; top: -16px; width: 16px; height: 50px; overflow: visible; }
+.bhd .ph svg path { fill: none; stroke-linecap: round; stroke-linejoin: round; }
 
 /* the résumé pocket: a library-card pocket with the résumé sticking out of it; it rises a little when pointed at */
 .pk { width: 210px; height: 266px; display: block; color: #17130f; text-decoration: none; }
@@ -198,33 +198,30 @@ body.open .inner { display: block; }
 .pk .hw { position: absolute; right: 16px; bottom: 34px; font: 26px/.8 "Reenie Beanie", cursive; rotate: -4deg; }
 .pk .ln { position: absolute; left: 16px; right: 16px; bottom: 15px; display: flex; justify-content: space-between; padding-top: 6px; border-top: .9px solid #17130f; }
 
-/* the index: a ruled form across the bottom half of the page; each case on one line with what it shows */
-.idx { width: 474px; padding: 12px 16px 14px; background: #f3e1a0 url(img/desk/sheet-cream.webp) 30% 20% / 520px auto; background-blend-mode: multiply; color: #1c1813; }
-.idx .tape { position: absolute; left: 196px; top: -14px; width: 88px; rotate: 2deg; opacity: .9; }
-.idx .head { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 8px; }
-.idx h3 { margin: 0; font: 400 40px/.8 "Reenie Beanie", cursive; rotate: -2deg; }
-.idx .head p { margin: 0; text-align: right; color: #4c4336; line-height: 1.7; }
-.idx .head .no { font: 500 9px/1 "IBM Plex Mono", monospace; letter-spacing: .08em; color: #8c2a1f; }
-.idx .cols, .idx li > a, .idx li > span:not(.fan) { display: grid; grid-template-columns: 32px 138px 1fr 40px; align-items: center; color: inherit; text-decoration: none; }
-.idx .cols { border: 1px solid #2a241d; border-bottom: 0; color: #4c4336; }
-.idx .cols span { padding: 4px 6px 3px; border-left: 1px solid #2a241d; } .idx .cols span:first-child { border-left: 0; }
-.idx ol { list-style: none; margin: 0; padding: 0; border: 1px solid #2a241d; }
-.idx li { position: relative; }
-.idx li + li { border-top: 1px solid rgba(42,36,29,.7); }
+/* the index: a yellow certificate (after her reference): the cases written in by hand, the facts typed beside them */
+.idx { width: 476px; padding: 14px 18px 12px; background: #f4d84f url(img/desk/sheet-cream.webp) 30% 20% / 560px auto; background-blend-mode: multiply; color: #16120d; }
+.idx .head { display: flex; justify-content: space-between; align-items: flex-start; }
+.idx h3 { margin: 4px 0 0; font: 400 46px/.8 "Reenie Beanie", cursive; rotate: -3deg; }
+.idx .head p { margin: 0; text-align: right; font: 500 7px/1.6 "IBM Plex Mono", monospace; letter-spacing: .14em; text-transform: uppercase; }
+.idx .head .no { display: block; margin-top: 3px; font: 500 12px/1 "IBM Plex Mono", monospace; letter-spacing: .06em; color: #a3261b; }
+.idx .cols, .idx li > a, .idx li > span:not(.fan) { display: grid; grid-template-columns: 22px 150px 1fr 44px; align-items: end; color: inherit; text-decoration: none; }
+.idx .cols { margin-top: 10px; border-top: 1.2px solid #16120d; font: 500 5.8px/1 "IBM Plex Mono", monospace; letter-spacing: .1em; text-transform: uppercase; }
+.idx .cols span { padding: 4px 6px 0 0; }
+.idx ol { list-style: none; margin: 0; padding: 0; }
+.idx li { position: relative; border-bottom: .9px solid rgba(22,18,13,.8); }
 .idx li > a { cursor: pointer; }
-.idx li > * > span { align-self: stretch; display: flex; align-items: center; padding: 9px 6px 8px; }
-.idx li > * > span + span { border-left: 1px solid rgba(42,36,29,.7); }
-.idx .nn { font: 500 10px/1 "IBM Plex Mono", monospace; color: #6b5f4f; }
-.idx .yr { justify-content: center; font: 500 9px/1 "IBM Plex Mono", monospace; color: #4c4336; }
-.idx .nm { position: relative; font: 500 20px/1 "IBM Plex Serif", serif; letter-spacing: -.015em; }
-.idx .nm.hand { font: 30px/.7 "Reenie Beanie", cursive; }
-.idx .tg { flex-wrap: wrap; gap: 3px; }
-.idx .tg i { font: 500 7.6px/1 "IBM Plex Mono", monospace; font-style: normal; letter-spacing: .02em; text-transform: uppercase; padding: 3px 4px 2px; border: .8px solid rgba(42,36,29,.55); color: #2a241d; white-space: nowrap; }
-.idx .tg i.k { border-color: #8c2a1f; color: #8c2a1f; }
-.idx .ring { position: absolute; left: -9px; top: -8px; width: calc(100% + 20px); height: calc(100% + 15px); overflow: visible; pointer-events: none; }
-.idx .ring path { fill: none; stroke: #2b2622; stroke-width: 1.5; stroke-linecap: round; opacity: .82; stroke-dasharray: 1 2; stroke-dashoffset: 1; }
+.idx li > * > span { padding: 6px 6px 5px 0; }
+.idx .nn { font: 500 8.4px/1 "IBM Plex Mono", monospace; padding-bottom: 7px !important; }
+.idx .nm { position: relative; display: inline-block; font: 34px/.8 "Reenie Beanie", cursive; }
+.idx .tg { font: 500 8.4px/1.3 "IBM Plex Mono", monospace; letter-spacing: 0; text-transform: uppercase; padding-bottom: 7px !important; }
+.idx .tg .k { color: #a3261b; }
+.idx .yr { font: 500 8.6px/1 "IBM Plex Mono", monospace; text-align: right; padding-bottom: 7px !important; }
+.idx .ring { position: absolute; left: -10px; top: -9px; width: calc(100% + 22px); height: calc(100% + 16px); overflow: visible; pointer-events: none; }
+.idx .ring path { fill: none; stroke: #16120d; stroke-width: 1.4; stroke-linecap: round; opacity: .85; stroke-dasharray: 1 2; stroke-dashoffset: 1; }
 .idx li.on .ring path { animation: ring .5s cubic-bezier(.5,0,.3,1) forwards; }
 @keyframes ring { to { stroke-dashoffset: 0; } }
+.idx .foot { display: flex; justify-content: space-between; align-items: flex-end; margin-top: 8px; font: 500 6.4px/1 "IBM Plex Mono", monospace; letter-spacing: .14em; text-transform: uppercase; }
+.idx .foot .sig { font: 26px/.8 "Reenie Beanie", cursive; letter-spacing: 0; text-transform: none; rotate: -3deg; }
 /* hovering a case fans out a few small prints of it above its line (a mouse only: on a touch screen a tap shows the case) */
 .fan { position: absolute; right: 70px; top: 4px; width: 0; height: 0; pointer-events: none; z-index: 2; }
 .fan img { position: absolute; right: 0; bottom: 0; width: 104px; padding: 4px; background: #fbfaf6; opacity: 0; translate: 0 20px; scale: .7; rotate: 0deg; transform-origin: 50% 100%;
@@ -237,35 +234,37 @@ body.open .inner { display: block; }
   .idx li:hover .fan img:nth-child(3) { translate: 10px -4px; rotate: 8deg; transition-delay: .08s; }
 }
 
-/* THE RIGHT PAGE: a brief of the case the index points at, typed on one sheet, its pictures taped on */
+/* THE RIGHT PAGE: the case the index points at, as a collage that still reads in order:
+   its title card, a big print with its screens, a ticket with the facts, a sticky note with the one number, and the way in */
 .pv { position: absolute; left: 0; top: 0; width: 500px; height: 640px; }
 .pile { position: absolute; inset: 0; }
-.brief { position: absolute; left: 14px; top: 12px; width: 474px; height: 616px; padding: 20px 24px 0; rotate: -.5deg; background: #f8f4ea url(img/desk/sheet-cream.webp) 70% 30% / 620px auto; background-blend-mode: multiply; color: #1c1813; }
-.brief .bh { display: flex; justify-content: space-between; padding-bottom: 7px; border-bottom: .9px solid #1c1813; color: #3b342c; }
-.brief h2 { margin: 14px 0 0; font: 500 40px/1 "IBM Plex Serif", serif; letter-spacing: -.02em; }
-.brief .hl { margin: 6px 0 0; max-width: 410px; font: italic 400 13.5px/1.35 "IBM Plex Serif", serif; color: #3b342c; }
-.brief .meta { display: grid; grid-template-columns: repeat(var(--n, 4), 1fr); margin: 14px 0 0; border-top: .9px solid #1c1813; border-bottom: .9px solid #1c1813; }
-.brief .meta div { padding: 7px 8px 7px 0; }
-.brief .meta div + div { padding-left: 9px; border-left: .9px solid rgba(28,24,19,.35); }
-.brief .meta .lbl { display: block; color: #6a5f53; }
-.brief .meta span:not(.lbl) { display: block; margin-top: 4px; font: 400 10.6px/1.25 "IBM Plex Serif", serif; }
-.brief .media { position: relative; height: 236px; margin-top: 16px; }
-.brief .print { position: absolute; display: block; padding: 6px; background: #fff; color: inherit; text-decoration: none; box-shadow: 0 .5px .8px rgba(var(--shc), .4), 2px 4px 6px rgba(var(--shc), .28), 5px 10px 14px -6px rgba(var(--shc), .35); }
-.brief .print img, .brief .print video { display: block; width: 100%; height: auto; background: #ddd5c6; }
-.brief .print .tp { position: absolute; width: 76px; left: -22px; top: -12px; rotate: -32deg; opacity: .9; z-index: 1; }
-.brief .stats { display: grid; grid-template-columns: repeat(var(--n, 3), 1fr); gap: 0; border-top: 1.4px solid #1c1813; }
-.brief .stats div { padding: 9px 10px 0 0; }
-.brief .stats div + div { padding-left: 11px; border-left: .9px solid rgba(28,24,19,.35); }
-.brief .stats b { display: block; font: 500 27px/1 "IBM Plex Serif", serif; letter-spacing: -.02em; }
-.brief .stats span { display: block; margin-top: 5px; font: 400 8.6px/1.4 "IBM Plex Mono", monospace; color: #3b342c; }
-.brief .end { position: absolute; left: 24px; right: 24px; bottom: 18px; display: flex; justify-content: space-between; align-items: flex-end; }
-.brief .ann { margin: 0; font: 26px/.86 "Reenie Beanie", cursive; color: #a3261b; rotate: -2deg; max-width: 250px; }
-.brief .go { font: 30px/1 "Reenie Beanie", cursive; color: #1d1812; text-decoration: none; white-space: nowrap; }
-.brief .go::after { content: ""; display: block; height: 7px; margin-top: -2px; background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 8' preserveAspectRatio='none'><path d='M2 5 C 30 2, 60 7, 90 4 S 112 3, 118 4' fill='none' stroke='%231d1812' stroke-width='1.6' stroke-linecap='round'/></svg>") 0 0 / 100% 100% no-repeat; transform-origin: 0 50%; transition: transform .3s ease; transform: scaleX(.92); }
-.brief .go:hover::after, .brief .go:focus-visible::after { transform: scaleX(1.04); }
-.brief .go:focus-visible { outline: none; }
-.brief .go.soon { color: #6a5f53; font-size: 26px; }
-.brief .go.soon::after { opacity: 0; }
+.pile > * { position: absolute; left: var(--x); top: var(--y); rotate: var(--r, 0deg); }
+.ttl { width: 270px; padding: 16px 18px 15px; background: #fdfcf8 var(--grain); color: #1c1813; }
+.ttl .tp { position: absolute; left: 92px; top: -13px; width: 84px; rotate: -4deg; opacity: .9; }
+.ttl h2 { margin: 8px 0 0; font: 500 42px/1 "IBM Plex Serif", serif; letter-spacing: -.02em; }
+.ttl p { margin: 6px 0 0; font: italic 400 13px/1.35 "IBM Plex Serif", serif; color: #3b342c; }
+.prt { display: block; padding: 7px; background: #fff; color: inherit; text-decoration: none; transition: translate .25s ease; }
+.prt img, .prt video { display: block; width: 100%; height: auto; background: #ddd5c6; }
+a.prt:hover { translate: 0 -3px; }
+.tkt { display: grid; grid-template-columns: 1fr 56px; width: 276px; background: #fbf8f0 var(--grain); color: #1c1813; }
+.tkt .mn { display: grid; grid-template-columns: 10px 1fr; min-width: 0; }
+.tkt .mn > span { background: #b3271c; }
+.tkt .in { padding: 11px 14px 13px; min-width: 0; }
+.tkt .top { display: flex; justify-content: space-between; margin-bottom: 12px; padding-bottom: 7px; border-bottom: .8px solid rgba(28,24,19,.3); white-space: nowrap; }
+.tkt .fl { display: flex; gap: 16px; white-space: nowrap; }
+.tkt .fl .lbl { color: #6a5f53; font-size: 5.8px; }
+.tkt .fl span:not(.lbl) { display: block; margin-top: 3px; font: 500 9.6px/1.25 "IBM Plex Mono", monospace; text-transform: uppercase; }
+.tkt .stub { display: grid; place-items: center; border-left: 1.4px dashed rgba(28,24,19,.45); font: 500 22px/1 "IBM Plex Mono", monospace; }
+.tkt .stub small { display: block; font: 700 5.6px/1 "Albert Sans", sans-serif; letter-spacing: .24em; text-transform: uppercase; text-align: center; margin-bottom: 4px; }
+.stk { width: 150px; height: 140px; padding: 12px 13px 0; margin: 0; background: linear-gradient(178deg, #e9d56c 0, #f2e07f 13%, #f5e489 58%, #efdb76 100%); border-bottom-right-radius: 24px 6px; color: #1d1812;
+  box-shadow: 0 .6px 1px rgba(var(--shc), .4), 0 9px 10px -8px rgba(var(--shc), .6), 6px 16px 16px -14px rgba(var(--shc), .5); }
+.stk b { display: block; font: 400 78px/.72 "Reenie Beanie", cursive; }
+.stk b.w { font-size: 54px; white-space: nowrap; }
+.stk span { display: block; margin-top: 6px; font: 22px/.92 "Reenie Beanie", cursive; }
+.go { font: 31px/1 "Reenie Beanie", cursive; color: #1d1812; text-decoration: none; white-space: nowrap; }
+.go::after { content: ""; display: block; height: 7px; margin-top: -2px; background: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 8' preserveAspectRatio='none'><path d='M2 5 C 30 2, 60 7, 90 4 S 112 3, 118 4' fill='none' stroke='%231d1812' stroke-width='1.6' stroke-linecap='round'/></svg>") 0 0 / 100% 100% no-repeat; transform-origin: 0 50%; transition: transform .3s ease; transform: scaleX(.92); }
+.go:hover::after, .go:focus-visible::after { transform: scaleX(1.04); }
+.go:focus-visible { outline: none; }
 
 /* TABLETS. When the window is squarer than the desk, some objects are only shown there, to fill the wood that opens up (see EXTRA in the script). */
 .o.xtra { display: none; }
@@ -310,14 +309,17 @@ body.opening .hit { pointer-events: none; cursor: default; }
         </div>
         <div class="inner" id="inner">
           <!-- the left page (inside the cover): her ID slip and résumé on top, the index across the bottom -->
-          <article class="el ids sh1 live" style="--x:-490px;--y:20px;--r:-1.5deg" aria-label="ID">
+          <article class="el bhd sh1 live" style="--x:-488px;--y:22px;--r:-1.2deg" aria-label="About Bhavika">
+            <h4>Behind the file</h4>
+            <div class="f"><b>Name</b><p>Bhavika Rathore</p></div>
+            <div class="f"><b>Based in</b><p>Delhi, India</p></div>
+            <div class="f"><b>What I do</b><p>Product design</p></div>
+            <div class="f w"><b>How I work</b><p>pulling things apart to see how they work</p></div>
             <figure class="ph sh1"><img src="img/portrait-sq.webp" alt="Bhavika Rathore" />
-              <svg viewBox="0 0 14 42" aria-hidden="true"><path d="M4 37 V8 a3.3 3.3 0 0 1 6.6 0 V33 a4.6 4.6 0 0 1 -9.2 0 V12" stroke="#6f747a" stroke-width="2"/><path d="M4 37 V8 a3.3 3.3 0 0 1 6.6 0 V33 a4.6 4.6 0 0 1 -9.2 0 V12" stroke="#e6e9ec" stroke-width=".7" transform="translate(-.4 -.4)"/></svg></figure>
-            <div><b>Bhavika Rathore</b><span class="lbl">Product designer</span><span class="hw">Delhi, India</span>
-              <a href="mailto:bhavika.rathore175@gmail.com">bhavika.rathore175@gmail.com</a></div>
+              <svg viewBox="0 0 16 50" aria-hidden="true"><path d="M4.5 44 V9 a3.7 3.7 0 0 1 7.4 0 V39 a5.2 5.2 0 0 1 -10.4 0 V14" stroke="#7d8389" stroke-width="2.2"/><path d="M4.5 44 V9 a3.7 3.7 0 0 1 7.4 0 V39 a5.2 5.2 0 0 1 -10.4 0 V14" stroke="#eef1f3" stroke-width=".8" transform="translate(-.45 -.45)"/></svg></figure>
           </article>
-          <img class="bclip" src="img/clip-silver.webp" alt="" style="--x:-416px;--y:-58px" />
-          <a class="el pk live" style="--x:-230px;--y:10px;--r:1.5deg" href="https://drive.google.com/file/d/1sJP7hzCwSzRk9RaClSENRd0o0TWRFrei/view?usp=drive_link" target="_blank" rel="noopener noreferrer" aria-label="Résumé (opens a PDF in a new tab)">
+          <img class="bclip" src="img/clip-silver.webp" alt="" style="--x:-440px;--y:-56px" />
+          <a class="el pk live" style="--x:-226px;--y:12px;--r:1.5deg" href="https://drive.google.com/file/d/1sJP7hzCwSzRk9RaClSENRd0o0TWRFrei/view?usp=drive_link" target="_blank" rel="noopener noreferrer" aria-label="Résumé (opens a PDF in a new tab)">
             <span class="back"></span>
             <span class="rs b2" aria-hidden="true"><b>Bhavika Rathore</b><em>Product designer</em><u></u><u style="width:80%"></u><u style="width:60%"></u></span>
             <span class="rs" aria-hidden="true"><b>Bhavika Rathore</b><em>Product designer · Delhi</em>
@@ -326,11 +328,11 @@ body.opening .hit { pointer-events: none; cursor: default; }
               <h4>Work</h4><p>Taco Bell · Billi · Stylforge</p><u></u><u style="width:66%"></u></span>
             <span class="front"><span class="lbl">Exhibit B</span><strong>Résumé</strong><span class="hw">take a copy ↗</span><span class="ln lbl"><span>PDF</span><span>BR·27</span></span></span>
           </a>
-          <nav class="el idx sh1 live" style="--x:-490px;--y:300px;--r:.6deg" aria-label="Index of cases">
-            <img class="tape" src="img/tape-masking.png" alt="" />
-            <div class="head"><h3>the cases</h3><p><span class="lbl">Certified index of cases</span><br /><span class="no">No. 104-27</span></p></div>
-            <div class="cols lbl" aria-hidden="true"><span>No.</span><span>Case</span><span>What it shows</span><span>Year</span></div>
+          <nav class="el idx sh1 live" style="--x:-490px;--y:316px;--r:.5deg" aria-label="Index of cases">
+            <div class="head"><h3>the cases</h3><p>Certificate of cases on file<br />Dept. of making things click<span class="no">BR·27</span></p></div>
+            <div class="cols" aria-hidden="true"><span>No.</span><span>1a. Name of case</span><span>1b. What it shows</span><span style="text-align:right">1c. Year</span></div>
             <ol id="rows"></ol>
+            <div class="foot"><span>Certified true · Bhavika Rathore</span><span class="sig">Bhavika</span></div>
           </nav>
           <!-- the right page: the case the index points at -->
           <section class="pv" id="pv" aria-live="polite"></section>
@@ -591,41 +593,35 @@ function openNow() {
 // prints. Pointing at a case (hover, focus, or a first tap on a touch screen) lays out its pile; clicking it opens the case.
 const SF = "https://www.figma.com/proto/QPurmYWdVfrHe37IzG6LpR/Stylforge-Case-Study?node-id=0-13&p=f&viewport=619%2C163%2C0.03&t=ImZoMBdyZelUsp8y-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1";
 const CASES = [
-  { no: "01", name: "Taco Bell", year: "2026", key: "6 screens cut", tags: ["UX research", "Mobile app"], fan: ["tb-1", "tb-2", "tb-3"],
-    kick: "App redesign", hl: "The Taco Bell India app gets its flavour back: usability gaps fixed first, then a brand as loud as the food.",
-    meta: [["Role", "UX / UI designer"], ["Time", "4 weeks"], ["Scope", "Research → prototype"], ["Type", "Academic"]],
-    hero: { vid: "tb-loop.mp4", poster: "tb-phones.jpg", alt: "The redesigned Taco Bell ordering app in motion", x: 0, y: 14, w: 284, r: -1.2 },
-    side: [{ src: "pv/tb-p1.webp", alt: "The redesigned menu", x: 258, y: 26, w: 70, r: -6 }, { src: "pv/tb-p2.webp", alt: "A redesigned product sheet", x: 310, y: 6, w: 70, r: 2 }, { src: "pv/tb-p3.webp", alt: "The redesigned rewards screen", x: 356, y: 34, w: 70, r: 7 }],
-    stats: [["7%", "of orders came through Taco Bell's own app"], ["1 in 4", "people who opened the menu placed an order"], ["8", "logged usability problems, solved"]],
-    note: "six setup screens, gone", go: "file.html#taco-bell", label: "open the case →" },
-  { no: "02", name: "Billi", year: "2026", key: "Top 6 · Cvent", tags: ["AI product", "Team of 2"], fan: ["bi-1", "bi-2", "bi-3"],
-    kick: "Design competition", hl: "An AI guide for a city that rearranges itself every night, and admits when it is wrong.",
-    meta: [["Brief", "BeyondPixels by Cvent"], ["Result", "Shortlisted, top 6"], ["Team", "Two of us, DTU"], ["Time", "2 weeks"]],
-    hero: { src: "billi-board.jpg", alt: "A frame from the Billi film: a route across a city map made of coloured tiles", x: 0, y: 16, w: 284, r: -1.2 },
-    side: [{ src: "pv/bi-p1.webp", alt: "Billi's morning screen", x: 258, y: 24, w: 68, r: -6 }, { src: "pv/bi-p2.webp", alt: "Billi showing what moved overnight", x: 310, y: 4, w: 68, r: 2 }, { src: "pv/bi-p3.webp", alt: "Billi on the way", x: 358, y: 30, w: 68, r: 7 }],
-    stats: [["Top 6", "shortlisted by Cvent's design team"], ["47", "screens scrapped on the way to the final flow"], ["4", "ways to reach Siren: app, call, kiosk, paper"]],
-    note: "Siren says how sure it is", go: "file.html#billi", label: "open the case →" },
-  { no: "03", name: "Stylforge", year: "2024", tags: ["B2B platform", "Web UX", "Branding"], fan: ["sf-1", "sf-2", "sf-3"],
-    kick: "UX and branding", hl: "Brand and website for a B2B fashion platform that connects designers, retailers and influencers through AI tools.",
-    meta: [["Type", "UX and branding"], ["Platform", "B2B fashion"], ["Scope", "Brand + website"], ["Year", "2024"]],
-    hero: { src: "sf-imac.jpg", alt: "The Stylforge landing page on a desktop screen", x: 0, y: 8, w: 250, r: -1.2 },
-    side: [{ vid: "sf-loop.mp4", alt: "The Stylforge site in motion", x: 236, y: 0, w: 190, r: 2.5 }, { src: "pv/sf-2.webp", alt: "The Stylforge beta access page", x: 262, y: 104, w: 150, r: -3 }],
-    stats: [["3", "audiences: designers, retailers and influencers"], ["B2B", "a fashion platform, built on AI tools"]],
+  { no: "01", name: "Taco Bell", year: "2026", key: "6 screens cut", tags: ["UX research", "mobile app"], fan: ["tb-1", "tb-2", "tb-3"],
+    kick: "App redesign", line: "The Taco Bell India app gets its flavour back.",
+    ticket: [["Role", "UX / UI"], ["Time", "4 weeks"], ["Type", "Academic"]], big: "6", small: "setup screens, gone",
+    hero: { vid: "tb-loop.mp4", poster: "tb-phones.jpg", alt: "The redesigned Taco Bell ordering app in motion", x: 30, y: 176, w: 318, r: 1.4 },
+    side: [{ src: "pv/tb-p1.webp", alt: "The redesigned menu", x: 318, y: 46, w: 74, r: -6 }, { src: "pv/tb-p2.webp", alt: "A redesigned product sheet", x: 366, y: 24, w: 74, r: 2 }, { src: "pv/tb-p3.webp", alt: "The redesigned rewards screen", x: 410, y: 56, w: 74, r: 8 }],
+    go: "file.html#taco-bell", label: "open the case →" },
+  { no: "02", name: "Billi", year: "2026", key: "top 6 · Cvent", tags: ["AI product", "team of 2"], fan: ["bi-1", "bi-2", "bi-3"],
+    kick: "Design competition", line: "An AI guide for a city that rearranges itself every night.",
+    ticket: [["Brief", "Cvent"], ["Team", "Two of us"], ["Time", "2 weeks"]], big: "Top 6", small: "shortlisted by Cvent's design team",
+    hero: { src: "billi-board.jpg", alt: "A frame from the Billi film: a route across a city map made of coloured tiles", x: 30, y: 184, w: 318, r: 1.4 },
+    side: [{ src: "pv/bi-p1.webp", alt: "Billi's morning screen", x: 318, y: 46, w: 72, r: -6 }, { src: "pv/bi-p2.webp", alt: "Billi showing what moved overnight", x: 366, y: 22, w: 72, r: 2 }, { src: "pv/bi-p3.webp", alt: "Billi on the way", x: 412, y: 56, w: 72, r: 8 }],
+    go: "file.html#billi", label: "open the case →" },
+  { no: "03", name: "Stylforge", year: "2024", tags: ["B2B platform", "web UX", "branding"], fan: ["sf-1", "sf-2", "sf-3"],
+    kick: "UX and branding", line: "Brand and website for a B2B fashion platform.",
+    ticket: [["Type", "UX + brand"], ["For", "B2B fashion"], ["Year", "2024"]], big: "3", small: "audiences on one platform",
+    hero: { src: "sf-imac.jpg", alt: "The Stylforge landing page on a desktop screen", x: 30, y: 172, w: 300, r: 1.4 },
+    side: [{ vid: "sf-loop.mp4", alt: "The Stylforge site in motion", x: 300, y: 40, w: 188, r: 3 }],
     go: SF, label: "walk the prototype ↗" },
-  { no: "04", name: "+ play", title: "Play", hand: true, year: "—", tags: ["3D in code", "Live sound", "Live site"], fan: ["pl-1", "pl-2", "pl-3"],
-    kick: "Also in this file", hl: "Things made for fun: a small 3D island at dusk with live sound, built in code, and a placement site in use at DTU.",
-    meta: [["Type", "Experiments"], ["Made with", "Code"], ["Live", "Lantern Hollow, DTU Portfolios"]],
-    hero: { vid: "play-lantern.mp4", poster: "play-lantern.jpg", alt: "Lantern Hollow being played", x: 0, y: 10, w: 270, r: -1.2 },
-    side: [{ src: "play-dtu.jpg", alt: "DTU Portfolios, a live placement site", x: 250, y: 2, w: 176, r: 3 }, { src: "pv/pl-2.webp", alt: "Lantern Hollow at dusk", x: 262, y: 108, w: 156, r: -3 }],
-    stats: [["3D", "an island at dusk, built in code"], ["Live", "DTU Portfolios, a placement site in use"]],
-    note: "this file is built in code too", go: "https://big-b-rat.github.io/lantern-hollow/", label: "play Lantern Hollow ↗" },
-  { no: "05", name: "PlaySuper", year: "2026", key: "case soon", tags: ["Internship", "Mobile games"], fan: ["ps-1", "ps-2"],
-    kick: "Internship", hl: "A rewards store that lives inside mobile games.",
-    meta: [["Role", "Product design intern"], ["Product", "In-game rewards store"], ["Year", "2026"]],
-    hero: { src: "ps-home.jpg", alt: "A cooking game's home screen with the PlaySuper store placed in it", x: 0, y: 10, w: 300, r: -1.2 },
-    side: [{ src: "ps-shop.jpg", alt: "The PlaySuper in-game shop", x: 236, y: 104, w: 190, r: 3.5 }],
-    stats: [["Internship", "product design, 2026"], ["In-game", "a store players reach without leaving the game"]],
-    soon: "full case on its way" },
+  { no: "04", name: "+ play", title: "Play", year: "—", tags: ["3D in code", "live sound", "live site"], fan: ["pl-1", "pl-2", "pl-3"],
+    kick: "Also in this file", line: "A small 3D island at dusk, with live sound. Built in code.",
+    ticket: [["Type", "For fun"], ["Made with", "Code"], ["Live", "2 sites"]], big: "&lt;/&gt;", small: "this file is built in code too",
+    hero: { vid: "play-lantern.mp4", poster: "play-lantern.jpg", alt: "Lantern Hollow being played", x: 30, y: 176, w: 318, r: 1.4 },
+    side: [{ src: "play-dtu.jpg", alt: "DTU Portfolios, a live placement site", x: 302, y: 42, w: 184, r: 3 }],
+    go: "https://big-b-rat.github.io/lantern-hollow/", label: "play Lantern Hollow ↗" },
+  { no: "05", name: "PlaySuper", year: "2026", key: "case soon", tags: ["internship", "mobile games"], fan: ["ps-1", "ps-2"],
+    kick: "Internship", line: "A rewards store that lives inside mobile games.",
+    ticket: [["Role", "Design intern"], ["Year", "2026"], ["Type", "Internship"]], big: "soon", small: "the full case is on its way",
+    hero: { src: "ps-home.jpg", alt: "A cooking game's home screen with the PlaySuper store placed in it", x: 30, y: 176, w: 330, r: 1.4 },
+    side: [{ src: "ps-shop.jpg", alt: "The PlaySuper in-game shop", x: 300, y: 44, w: 188, r: 3 }] },
 ];
 const ext = (u) => !/^file\.html/.test(u);
 const pos = (x, y, r) => `--x:${x}px;--y:${y}px;--r:${r}deg`;
@@ -635,20 +631,20 @@ const media = (m) => m.vid
 const ring = `<svg class="ring" viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true"><path pathLength="1" vector-effect="non-scaling-stroke" d="M8 9 C 30 2, 78 1, 94 11 C 103 18, 96 33, 62 37 C 34 40, 6 35, 3 23 C 1 13, 16 6, 38 4 C 52 3, 66 4, 74 6"/></svg>`;
 const link = (c, inner, cls, style) => c.go ? `<a class="${cls}" style="${style}" href="${c.go}"${ext(c.go) ? ' target="_blank" rel="noopener noreferrer"' : ""} data-case>${inner}</a>` : `<span class="${cls}" style="${style}">${inner}</span>`;
 function pile(c) {
-  const pr = (m, cls) => link(c, (cls ? `<img class="tp" src="img/tape-masking.png" alt="" />` : "") + media(m), "print st", pos(m.x, m.y, m.r) + `;width:${m.w}px;left:${m.x}px;top:${m.y}px;rotate:${m.r}deg`);
-  return `<div class="brief sh1">
-    <div class="bh lbl st"><span>Case ${c.no} · ${c.kick}</span><span>File BR·27</span></div>
-    <h2 class="st">${c.title || c.name}</h2><p class="hl st">${c.hl}</p>
-    <div class="meta st" style="--n:${c.meta.length}">${c.meta.map(([k, v]) => `<div><span class="lbl">${k}</span><span>${v}</span></div>`).join("")}</div>
-    <div class="media">${pr(c.hero, true)}${c.side.map((m) => pr(m)).join("")}</div>
-    <div class="stats st" style="--n:${c.stats.length}">${c.stats.map(([b, t]) => `<div><b>${b}</b><span>${t}</span></div>`).join("")}</div>
-    <div class="end st">${c.note ? `<p class="ann">${c.note}</p>` : "<span></span>"}${c.go ? link(c, c.label, "go", "") : `<p class="go soon">${c.soon}</p>`}</div>
-  </div>`;
+  const at = (x, y, r) => `--x:${x}px;--y:${y}px;--r:${r}deg`;
+  const pr = (m) => link(c, media(m), "prt sh1 st", at(m.x, m.y, m.r) + `;width:${m.w}px`);
+  return c.side.map(pr).join("") + pr(c.hero)
+    + `<div class="ttl sh1 st" style="${at(22, 22, -1.6)}"><img class="tp" src="img/tape-masking.png" alt="" /><span class="lbl">Case ${c.no} · ${c.kick}</span><h2>${c.title || c.name}</h2><p>${c.line}</p></div>`
+    + `<div class="tkt sh1 st" style="${at(26, 432, -1.2)}"><div class="mn"><span></span><div class="in"><div class="top lbl"><span>Case file · BR·27</span><span>Admit one</span></div>`
+    + `<div class="fl">${c.ticket.map(([k, v]) => `<div><span class="lbl">${k}</span><span>${v}</span></div>`).join("")}</div></div></div>`
+    + `<div class="stub"><div><small>Case</small>${c.no}</div></div></div>`
+    + `<p class="stk st" style="${at(326, 408, 3)}"><b${c.big.length > 2 ? ' class="w"' : ""}>${c.big}</b><span>${c.small}</span></p>`
+    + (c.go ? link(c, c.label, "go st", at(c.go.startsWith("file") ? 298 : 250, 572, -2)) : "");
 }
 const rowsEl = document.getElementById("rows"), pv = document.getElementById("pv"), innerEl = document.getElementById("inner");
 CASES.forEach((c, i) => rowsEl.insertAdjacentHTML("beforeend",
-  `<li data-i="${i}">${link(c, `<span class="nn">${c.no}</span><span><span class="nm${c.hand ? " hand" : ""}">${c.name}${ring}</span></span>`
-    + `<span class="tg">${c.key ? `<i class="k">${c.key}</i>` : ""}${c.tags.map((t) => `<i>${t}</i>`).join("")}</span><span class="yr">${c.year}</span>`, "", "")}`
+  `<li data-i="${i}">${link(c, `<span class="nn">${c.no}</span><span><span class="nm">${c.name}${ring}</span></span>`
+    + `<span class="tg">${c.key ? `<span class="k">${c.key}</span> · ` : ""}${c.tags.join(" · ")}</span><span class="yr">${c.year}</span>`, "", "")}`
     + `<span class="fan" aria-hidden="true">${c.fan.map((f) => `<img src="img/pv/${f}.webp" alt="" loading="lazy" decoding="async" />`).join("")}</span></li>`));
 let cur = -1;
 function pick(i, quiet) {
