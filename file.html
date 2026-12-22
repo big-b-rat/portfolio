@@ -1,0 +1,1086 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Bhavika Rathore · Case file</title>
+<script>
+// Coming from the desk, the file is already on screen (the desk hands over wood to wood), so no loader. Anywhere else (a phone, a link), the loader.
+try { if (sessionStorage.getItem("fromDesk")) { sessionStorage.removeItem("fromDesk"); window.CASE_LOADER_OFF = true; } } catch (e) {}
+</script>
+<meta name="claude:search" content="A designer's portfolio home page styled as an open kraft case-file folder. The left side holds an ID card, sticky notes, a small résumé page and a contact card. The right side holds an index and a pile of prints for one project at a time, and the pile changes as you scroll. A scrapbook or dossier style portfolio." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Albert+Sans:wght@400;500;600;700&family=DM+Sans:wght@400;600&family=IBM+Plex+Serif:ital,wght@0,400;0,500;1,400&family=Lexend:wght@500;600&family=Poppins:wght@300;600&family=Reenie+Beanie&display=swap" rel="stylesheet" />
+<style>
+:root { --ink: #211c18; --line: rgba(33,28,24,.22); --cream: #f8f4ea; --white: #fdfcf8; --yellow: #ffd62a; --red: #b3271c; --sc: 45,27,6; --s: 1;
+  --grain: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='220' height='220'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .25  0 0 0 0 .18  0 0 0 0 .1  0 0 0 .11 0'/></filter><rect width='100%25' height='100%25' filter='url(%23n)'/></svg>");
+  --sh: 0 0 0 .5px rgba(70,45,20,.2), 1px 1.5px 1.5px rgba(var(--sc), .42); }
+* { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }   /* no grey flash over things when they are tapped */
+html, body { margin: 0; }
+body { background: #fbfaf6; color: var(--ink); font-family: "Albert Sans", system-ui, sans-serif; -webkit-font-smoothing: antialiased; }
+a { color: inherit; }
+img, video { display: block; }
+.serif { font-family: "IBM Plex Serif", Georgia, serif; }
+.hand { font-family: "Reenie Beanie", cursive; }
+.caps { font-weight: 600; letter-spacing: .13em; text-transform: uppercase; }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; text-align: left; }
+
+.scroll { height: 560vh; }
+.stage { position: sticky; top: 0; height: 100vh; height: 100svh; overflow: hidden; display: grid; place-items: center; }
+.folder { position: relative; width: 1180px; height: 640px; flex: none; transform: scale(var(--s)); filter: drop-shadow(1px 3px 3px rgba(var(--sc), .34)); }
+.half { position: absolute; top: 0; width: 590px; height: 640px; background: #b98a62 url(img/kraft-file.jpg) 0 0 / 1180px auto; }
+.half.l { left: 0; clip-path: path("M590,0 H42 Q30,0 30,12 V298 C30,322 0,316 0,340 V628 Q0,640 12,640 H590 Z"); }
+.half.r { left: 590px; background-position: -590px 0; clip-path: path("M0,0 H578 Q590,0 590,12 V298 C590,322 560,316 560,340 V628 Q560,640 548,640 H0 Z"); }
+.crease { position: absolute; left: 589px; top: 0; width: 2px; height: 640px; background: rgba(60,35,12,.26); }
+.in { position: absolute; inset: 0; }
+.in > *, .case > * { position: absolute; }
+.paper { background-color: var(--white); background-image: var(--grain); box-shadow: var(--sh); }
+
+/* ID card: a card */
+.id { left: 74px; top: 26px; width: 244px; height: 412px; border-radius: 13px; background-color: var(--white); background-image: var(--grain); box-shadow: var(--sh), inset 0 0 0 1px rgba(255,255,255,.7); transform: rotate(-3.5deg); overflow: hidden; }
+.id .band { height: 44px; background: var(--yellow); display: flex; align-items: flex-end; justify-content: space-between; padding: 0 14px 7px; font-size: 8.5px; }
+.id .slot { position: absolute; left: 50%; top: 9px; width: 46px; height: 9px; margin-left: -23px; border-radius: 5px; background: rgba(70,45,20,.55); box-shadow: inset 0 1px 2px rgba(0,0,0,.5); }
+.id .photo { width: 122px; height: 148px; object-fit: cover; object-position: 50% 20%; margin: 14px 0 0 14px; border-radius: 4px; }
+.id .no { position: absolute; right: 14px; top: 60px; width: 84px; text-align: right; font-size: 8px; line-height: 1.5; }
+.id .no b { display: block; font-family: "IBM Plex Serif", serif; font-weight: 400; font-size: 30px; line-height: 1; letter-spacing: -.02em; margin-top: 3px; }
+.id .no i { display: block; font-style: normal; margin-top: 12px; opacity: .7; }
+.id h1 { font-family: "IBM Plex Serif", serif; font-weight: 400; font-size: 25px; line-height: 1; margin: 12px 14px 5px; letter-spacing: -.01em; }
+.id .title { font-size: 10px; margin: 0 14px 9px; }
+.id dl { margin: 0 14px; border-top: 1px solid var(--ink); }
+.id dl div { display: grid; grid-template-columns: 58px 1fr; padding: 4px 0; border-bottom: 1px solid var(--line); align-items: baseline; }
+.id dt { font-size: 7px; font-weight: 600; letter-spacing: .13em; text-transform: uppercase; opacity: .75; }
+.id dd { margin: 0; font-size: 10.5px; line-height: 1.25; }
+.id .foot { position: absolute; left: 14px; right: 14px; bottom: 10px; display: flex; align-items: flex-end; justify-content: space-between; }
+.id .bars { width: 96px; height: 22px; background: repeating-linear-gradient(90deg, var(--ink) 0 2px, transparent 2px 3px, var(--ink) 3px 4px, transparent 4px 7px, var(--ink) 7px 10px, transparent 10px 11px, var(--ink) 11px 12px, transparent 12px 14px); }
+.id .sig { font-family: "Reenie Beanie", cursive; font-size: 30px; line-height: .7; transform: rotate(-5deg); }
+.clip { left: 142px; top: -58px; width: 104px; z-index: 3; filter: drop-shadow(1px 2px 1px rgba(var(--sc), .45)); }
+
+/* sticky notes */
+.sticky { background-color: var(--yellow); background-image: var(--grain); box-shadow: 1px 2px 2px rgba(var(--sc), .38), 0 12px 10px -10px rgba(var(--sc), .35); font-family: "Reenie Beanie", cursive; line-height: .98; padding: 16px 14px; margin: 0; }
+.sticky.a { left: 342px; top: 52px; width: 190px; height: 178px; font-size: 31px; transform: rotate(3deg); }
+.sticky.b { left: 58px; top: 458px; width: 164px; height: 146px; font-size: 24px; transform: rotate(-4deg); background-color: #ffe678; }
+
+/* résumé: a small printed page, with the contact card clipped to it */
+.cv { left: 352px; top: 246px; width: 182px; height: 257px; padding: 15px 14px 0; transform: rotate(2deg); text-decoration: none; font-size: 7.4px; line-height: 1.38; display: block; }
+.cv::after { content: ""; position: absolute; right: 0; top: 0; border-style: solid; border-width: 0 20px 20px 0; border-color: transparent #c9a27c transparent transparent; filter: drop-shadow(-1px 1px 1px rgba(var(--sc), .3)); }
+.cv b.nm { font-family: "IBM Plex Serif", serif; font-weight: 400; font-size: 15px; display: block; line-height: 1; }
+.cv .rl { display: block; margin: 3px 0 8px; padding-bottom: 7px; border-bottom: 1px solid var(--ink); }
+.cv h4 { font-size: 6px; letter-spacing: .14em; text-transform: uppercase; margin: 7px 0 2px; }
+.cv p { margin: 0 0 1px; }
+.cv .get { position: absolute; left: 14px; bottom: 30px; font-size: 9.5px; font-weight: 600; border-bottom: 1.5px solid var(--ink); }
+.cv:hover, .cv:focus-visible { transform: rotate(2deg) translateY(-4px); }
+.bc { left: 240px; top: 486px; width: 236px; height: 132px; padding: 16px 16px 0; background-color: var(--cream); background-image: var(--grain); box-shadow: var(--sh); transform: rotate(-5deg); font-size: 10.5px; line-height: 1.5; }
+.bc b { font-family: "IBM Plex Serif", serif; font-weight: 400; font-size: 19px; display: block; line-height: 1.05; }
+.bc .rl { font-size: 8px; display: block; margin: 3px 0 12px; }
+.bc a { display: block; text-decoration: none; }
+.bc a:hover { text-decoration: underline; }
+.bc .dot { position: absolute; right: 14px; top: 14px; width: 12px; height: 12px; border-radius: 50%; background: var(--yellow); }
+.pclip { left: 404px; top: 456px; width: 26px; height: 68px; transform: rotate(14deg); z-index: 4; filter: drop-shadow(1px 1px .5px rgba(var(--sc), .4)); }
+
+/* index: a typed contents slip with dotted leaders */
+.index { left: 616px; top: 24px; width: 236px; padding: 13px 14px 9px; background-color: var(--cream); background-image: var(--grain); box-shadow: var(--sh); transform: rotate(-2deg); z-index: 6; }
+.index header { display: flex; justify-content: space-between; font-size: 8px; padding-bottom: 6px; border-bottom: 1.5px solid var(--ink); }
+.index button { display: block; width: 100%; padding: 6px 0 5px; border-bottom: 1px solid var(--line); }
+.index .ln { display: flex; align-items: baseline; gap: 6px; font-family: "IBM Plex Serif", serif; font-size: 16px; line-height: 1.1; }
+.index .ln::after { content: ""; flex: 1; order: 1; border-bottom: 1.5px dotted rgba(33,28,24,.55); transform: translateY(-3px); }
+.index .ln span { padding: 0 3px; margin-left: -3px; }
+.index .ln i { order: 2; font-style: normal; font-family: "Albert Sans", sans-serif; font-size: 10.5px; font-weight: 600; }
+.index .mt { display: block; font-size: 8.5px; margin-top: 2px; opacity: .7; }
+.index button.on .ln span, .index button:hover .ln span { background: linear-gradient(transparent 8%, var(--yellow) 8%, var(--yellow) 92%, transparent 92%); }
+.index button.pl { border-bottom: 0; padding-bottom: 0; }
+.index button.pl .ln { font-family: "Reenie Beanie", cursive; font-size: 30px; line-height: .8; }
+.index .tape { position: absolute; left: 70px; top: -15px; width: 96px; transform: rotate(3deg); }
+
+/* case piles */
+#cases { inset: 0; pointer-events: none; }
+.case { position: absolute; inset: 0; pointer-events: none; }
+.case > * { opacity: 0; transition: opacity .35s ease, transform .55s cubic-bezier(.2,.7,.2,1); transform: translate(var(--ox, 60px), var(--oy, 10px)) rotate(calc(var(--r, 0deg) + 4deg)); }
+.case:not(.on) > * { opacity: 0 !important; }
+.case.on > * { opacity: 1; transform: rotate(var(--r, 0deg)); pointer-events: auto; }
+.print { margin: 0; padding: 8px; background-color: var(--white); box-shadow: var(--sh); }
+.print img, .print video { width: 100%; }
+.print .tp { position: absolute; width: 104px; top: -17px; left: -30px; transform: rotate(-36deg); }
+.print .tp.r { left: auto; right: -30px; transform: rotate(34deg); }
+.label { width: 250px; background: var(--white); box-shadow: var(--sh); border-radius: 4px; overflow: hidden; z-index: 3; }
+.label .top { background: var(--ink); color: #fff; font-size: 8px; padding: 5px 10px 4px; display: flex; justify-content: space-between; }
+.label .nm { font-family: "IBM Plex Serif", serif; font-size: 27px; line-height: 1; padding: 9px 10px 3px; display: block; letter-spacing: -.01em; }
+.label .mt { font-size: 8px; padding: 0 10px 9px; display: block; opacity: .75; }
+.strip { background-color: var(--cream); background-image: var(--grain); box-shadow: var(--sh); font-family: "IBM Plex Serif", serif; font-size: 15px; line-height: 1.2; padding: 5px 11px 6px; z-index: 4; max-width: 268px; }
+.flag { background: var(--yellow); box-shadow: 1px 1.5px 1.5px rgba(var(--sc), .38); font-family: "Reenie Beanie", cursive; font-size: 25px; line-height: 1; padding: 6px 14px 5px 12px; z-index: 4; white-space: nowrap; }
+.flag small { font-family: "Albert Sans", sans-serif; font-size: 8px; font-weight: 600; letter-spacing: .13em; text-transform: uppercase; margin-right: 8px; vertical-align: 4px; }
+.dymo { background: #15120f; color: #f4f1ea; font-size: 12.5px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; padding: 9px 16px 8px; text-decoration: none; z-index: 5; white-space: nowrap; text-shadow: 0 1px 0 rgba(255,255,255,.22), 0 -1px 0 rgba(0,0,0,.7); box-shadow: 1px 1.5px 1.5px rgba(var(--sc), .5), inset 0 1px 0 rgba(255,255,255,.14); }
+a.dymo:hover, a.dymo:focus-visible { background: var(--yellow); color: var(--ink); text-shadow: none; }
+.dymo.off { opacity: .8; letter-spacing: .16em; }
+.stamp { color: var(--red); border: 3px double var(--red); font-size: 17px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; padding: 6px 12px 5px; z-index: 3; mix-blend-mode: multiply; opacity: .82; filter: url(#rough); white-space: nowrap; }
+
+/* nav options, switchable */
+.navtabs, .navflags, .navtape { display: none; }
+body[data-nav="tabs"] .navtabs, body[data-nav="flags"] .navflags, body[data-nav="tape"] .navtape { display: flex; }
+body:not([data-nav="dots"]) .hint button { display: none; }
+.navtabs { left: 622px; top: -28px; gap: 5px; align-items: flex-end; }
+.navtabs button { height: 29px; padding: 0 13px; border-radius: 8px 8px 0 0; background: #b98a5f url(img/kraft.jpg) center / 700px auto; font-size: 11px; font-weight: 600; letter-spacing: .03em; box-shadow: 0 -1px 1px rgba(var(--sc), .22); filter: saturate(.78) brightness(.92); white-space: nowrap; }
+.navtabs button b { margin-right: 6px; font-size: 9.5px; }
+.navtabs button.on { height: 37px; background: var(--cream); filter: none; }
+.navflags { left: 1128px; top: 352px; flex-direction: column; gap: 13px; }
+.navflags button { width: 58px; height: 27px; padding-right: 9px; text-align: right; background: #ffe98a; font-size: 10.5px; font-weight: 700; box-shadow: 1px 1.5px 1.5px rgba(var(--sc), .35); transition: width .25s ease; }
+.navflags button.on { width: 86px; background: var(--yellow); }
+.navtape { position: absolute; top: 16px; left: 50%; transform: translateX(-50%) rotate(-.5deg); background: #15120f; padding: 0 8px; box-shadow: 1px 1.5px 1.5px rgba(var(--sc), .5), inset 0 1px 0 rgba(255,255,255,.14); z-index: 10; }
+.navtape button { color: #f4f1ea; font-size: 11.5px; font-weight: 700; letter-spacing: .18em; text-transform: uppercase; padding: 10px 13px 9px; text-shadow: 0 1px 0 rgba(255,255,255,.22), 0 -1px 0 rgba(0,0,0,.7); white-space: nowrap; }
+.navtape button.on { background: var(--yellow); color: var(--ink); text-shadow: none; }
+.switch { position: absolute; left: 16px; bottom: 12px; display: flex; gap: 6px; align-items: center; font-size: 9.5px; z-index: 10; }
+.switch button { padding: 4px 8px; border: 1.5px solid var(--ink); font-size: 9.5px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; }
+.switch button.cur { background: var(--yellow); }
+
+.hint { position: absolute; left: 0; right: 0; bottom: 14px; display: flex; justify-content: center; align-items: center; gap: 14px; font-size: 9.5px; }
+.hint button { width: 22px; height: 22px; display: grid; place-items: center; font-size: 9px; font-weight: 600; border: 1.5px solid var(--ink); border-radius: 50%; }
+.hint button.on { background: var(--yellow); }
+.sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+
+/* a case page: a normal case study page with its own address, opened from the file in the same tab */
+.cp { display: none; min-height: 100vh; }
+body.incase .cp.cur { display: block; }
+body.incase .scroll { display: none; }
+body.leaving .scroll { display: block; position: fixed; inset: 0; height: auto; pointer-events: none; z-index: 30; }
+body.leaving .stage { position: absolute; inset: 0; height: auto; background: #fbfaf6; }
+body.leaving .folder { filter: none; }
+.cpmedia { position: fixed; inset: 0; z-index: 0; overflow: hidden; background: #2a1140; --zoom: 1.3; }
+.cpmedia video, .cpmedia img { width: 100%; height: 100%; object-fit: cover; transform: scale(var(--zoom)); transform-origin: 50% 100%; }
+.cpsheet { position: relative; z-index: 1; margin-top: 64vh; background: #f8f7f3; box-shadow: 0 -12px 30px rgba(30,18,6,.22); }
+.cpback { position: fixed; left: 24px; top: 20px; z-index: 21; font-size: 12px; font-weight: 600; text-decoration: none; background: rgba(255,255,255,.92); color: var(--ink); padding: 8px 13px; border-radius: 99px; transition: opacity .25s ease; }
+.cp.scrolled .cpback { opacity: 0; pointer-events: none; }
+.cs { --pur: #501198; --deep: #3b0f52; --mut: #77716a; max-width: 1120px; margin: 0 auto; padding: 56px 40px 110px; display: grid; grid-template-columns: 190px minmax(0, 780px); column-gap: 80px; font-size: 16px; line-height: 1.55; }
+.cs a { text-decoration: none; }
+.cs-side { position: sticky; top: 34px; align-self: start; font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; }
+.cs-side .bk { display: block; color: var(--mut); margin-bottom: 26px; }
+.cs-side .bk:hover { color: var(--ink); }
+.cs-side small { display: block; font-size: 9px; color: var(--mut); }
+.cs-side strong { display: block; font-size: 14px; font-weight: 500; letter-spacing: 0; text-transform: none; margin: 3px 0 34px; }
+.cs-side nav button { display: flex; align-items: center; gap: 9px; width: 100%; padding: 6px 0; color: #b3ada5; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; }
+.cs-side nav button::before { content: ""; width: 4px; height: 4px; border-radius: 50%; background: currentColor; opacity: .5; }
+.cs-side nav button.on, .cs-side nav button:hover { color: var(--ink); }
+.cs-side nav button.on::before { opacity: 1; }
+.cs h1 { font-family: "IBM Plex Serif", serif; font-weight: 400; font-size: 40px; line-height: 1.08; letter-spacing: -.015em; margin: 0 0 12px; }
+.cs .dek { font-size: 18px; line-height: 1.5; margin: 0 0 30px; max-width: 31em; }
+.cs-facts { display: grid; grid-template-columns: repeat(4, auto); justify-content: start; gap: 0 44px; margin: 0; font-size: 14px; }
+.cs-facts dt { font-size: 9.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--mut); margin-bottom: 3px; }
+.cs-facts dd { margin: 0; }
+.cs section { padding-top: 96px; scroll-margin-top: 0; }
+.cs .lb { font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: var(--mut); margin: 0 0 14px; }
+.cs h2 { font-family: "IBM Plex Serif", serif; font-weight: 400; font-size: 31px; line-height: 1.22; letter-spacing: -.01em; margin: 0 0 14px; max-width: 24em; }
+.cs h3 { font-size: 18px; font-weight: 600; line-height: 1.3; margin: 56px 0 6px; }
+.cs h3 i { font-style: normal; color: var(--mut); font-weight: 500; margin-right: 8px; }
+.cs p { margin: 0 0 14px; max-width: 38em; }
+.cs .sm { font-size: 13px; color: var(--mut); }
+.cs .blk { margin-top: 28px; }
+/* small charts drawn in the page */
+.bars { margin: 26px 0 0; }
+.bars div { display: grid; grid-template-columns: 150px 1fr 44px; align-items: center; gap: 12px; padding: 5px 0; font-size: 14px; }
+.bars i { display: block; height: 12px; border-radius: 3px; background: #ddd8cf; width: var(--w); }
+.bars .hi i { background: var(--pur); } .bars .hi { font-weight: 600; }
+.bars b { font-weight: 600; text-align: right; }
+.money { display: grid; grid-template-columns: 175fr 130fr 195fr; margin-top: 26px; border-radius: 8px; overflow: hidden; font-size: 13px; }
+.money div { padding: 12px 14px 11px; background: #e6e1d8; } .money div + div { background: #d5c9e6; } .money div:last-child { background: #f8cb46; }
+.money b { display: block; font-size: 20px; font-weight: 600; }
+.c3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 26px; }
+.c3 div { border-radius: 14px; padding: 22px 20px 24px; font-size: 15.5px; line-height: 1.4; min-height: 270px; display: flex; flex-direction: column; justify-content: flex-end; }
+.c3 div:nth-child(1) { background: linear-gradient(160deg, #501198, #3b0f52); color: #fff; } .c3 div:nth-child(1) b { color: #f8cb46; } .c3 div:nth-child(2) { background: #f8cb46; } .c3 div:nth-child(3) { background: linear-gradient(150deg, #a62db7, #fd48d7); color: #fff; }
+.c3 b { display: block; font-family: "IBM Plex Serif", serif; font-weight: 400; font-size: 62px; line-height: 1; letter-spacing: -.03em; margin-bottom: 14px; }
+.c2 { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 26px; }
+.card { background: #fff; border-radius: 10px; padding: 22px 22px 20px; font-size: 14.5px; }
+.card h4 { font-size: 17px; font-weight: 600; margin: 0 0 2px; } .card .mt { font-size: 12px; color: var(--mut); margin: 0 0 14px; }
+.card blockquote { margin: 0 0 16px; font-family: "IBM Plex Serif", serif; font-size: 17px; line-height: 1.35; }
+.card h5 { font-size: 9.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--mut); margin: 14px 0 5px; font-weight: 500; }
+.card ul { margin: 0; padding-left: 16px; } .card li { margin-bottom: 3px; }
+.card .n { font-family: "IBM Plex Serif", serif; font-size: 72px; letter-spacing: -.03em; line-height: 1; margin: 16px 0 4px; color: var(--pur); }
+.q { margin: 26px 0 0; display: grid; gap: 14px; }
+.q blockquote { margin: 0; padding-left: 16px; border-left: 2px solid var(--pur); font-size: 15.5px; max-width: 36em; }
+.q cite { display: block; font-style: normal; font-size: 12px; color: var(--mut); margin-top: 4px; }
+.tbl { width: 100%; border-collapse: collapse; margin-top: 26px; font-size: 13.5px; }
+.tbl th { font-size: 9.5px; letter-spacing: .08em; text-transform: uppercase; font-weight: 500; color: var(--mut); padding: 0 0 8px; text-align: center; } .tbl th:first-child { text-align: left; }
+.tbl td { padding: 8px 0; border-top: 1px solid #e3dfd7; text-align: center; } .tbl td:first-child { text-align: left; }
+.tbl .tb { background: #efe6fa; font-weight: 600; color: var(--pur); } .tbl th.tb { color: var(--pur); padding-top: 8px; }
+.tbl .top { font-weight: 600; }
+.steps { list-style: none; margin: 26px 0 0; padding: 0; counter-reset: s; }
+.steps li { counter-increment: s; display: grid; grid-template-columns: 26px 150px 1fr; gap: 0 12px; padding: 11px 0; border-top: 1px solid #e3dfd7; font-size: 14.5px; }
+.steps li::before { content: counter(s); color: var(--mut); font-size: 12px; padding-top: 2px; }
+.steps b { font-weight: 600; }
+.heur div { grid-template-columns: 250px 1fr 30px; }
+.heur .hi i { background: var(--pur); } .heur .md i { background: #b792e4; }
+.finds { display: grid; grid-template-columns: 1fr 1fr; gap: 22px 32px; margin-top: 30px; font-size: 14px; }
+.finds b { display: block; font-size: 15px; font-weight: 600; margin: 2px 0 3px; } .finds small { font-size: 9.5px; letter-spacing: .08em; text-transform: uppercase; color: var(--pur); }
+/* screens of the app, shown big on the brand's own colour */
+.shot { margin: 22px 0 0; border-radius: 14px; padding: 46px 28px 30px; color: #fff; overflow: hidden; background: radial-gradient(120% 90% at 50% 110%, #7a2bc9 0%, #501198 45%, #3b0f52 100%); }
+.cs h3 ~ .shot:nth-of-type(even) { background: linear-gradient(135deg, #501198 10%, #a62db7 62%, #fd48d7 115%); }
+.shot .row { display: flex; gap: 34px; align-items: flex-end; justify-content: center; }
+.shot figure { margin: 0; flex: none; text-align: center; font-size: 10px; letter-spacing: .1em; text-transform: uppercase; color: rgba(255,255,255,.75); }
+.shot figure:not(.was):not(.tiny) { color: #3b0f52; }
+.shot figure:not(.was):not(.tiny) span { display: inline-block; background: #f8cb46; padding: 4px 10px 3px; border-radius: 99px; font-weight: 600; }
+.shot img, .hero3 img { height: var(--h, 520px); width: auto; margin: 0 auto 14px; border-radius: 15.6% / 7.7%; filter: drop-shadow(0 26px 28px rgba(20,4,40,.5)); }
+.shot .was img { --h: 380px; opacity: .92; }
+.shot.reel { padding: 34px 0 26px; }
+.shot.reel .row { justify-content: flex-start; gap: 26px; width: max-content; padding: 0 28px; }
+.shot.reel.go .row { animation: reel var(--t, 60s) linear infinite; }
+.shot.reel:hover .row { animation-play-state: paused; }
+.shot.reel img { --h: 400px; }
+.shot.reel.was { background: #2a0d3d; } .shot.reel.was img { --h: 250px; filter: none; opacity: .9; }
+@keyframes reel { to { transform: translateX(-50%); } }
+.hero3 { position: relative; height: 520px; margin-top: 40px; border-radius: 16px; overflow: hidden; background: radial-gradient(90% 80% at 50% 105%, #fd48d7 0%, #a62db7 30%, #501198 62%, #3b0f52 100%); }
+.hero3 img { position: absolute; bottom: -70px; margin: 0; }
+.hero3 .c { --h: 560px; left: 50%; translate: -50% 0; z-index: 2; }
+.hero3 .l { --h: 480px; left: 50%; translate: -150% 30px; rotate: -7deg; }
+.hero3 .r { --h: 480px; left: 50%; translate: 50% 30px; rotate: 7deg; }
+.big { display: grid; grid-template-columns: auto 1fr; gap: 26px; align-items: center; margin: 30px 0 6px !important; max-width: none !important; }
+.big b { font-family: "IBM Plex Serif", serif; font-weight: 400; font-size: 132px; line-height: .9; letter-spacing: -.04em; color: var(--pur); }
+.big span { font-size: 19px; line-height: 1.4; max-width: 17em; }
+.cs h2.xl { font-size: 46px; line-height: 1.08; letter-spacing: -.02em; margin-bottom: 22px; max-width: 15em; } .cs h2.xl em { font-style: normal; color: var(--pur); }
+/* things arrive as you reach them */
+.rv { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .8s cubic-bezier(.2,.7,.2,1); }
+.rv.vis { opacity: 1; transform: none; }
+.hero3.rv img { transition: translate 1s cubic-bezier(.2,.7,.2,1) .1s; } .hero3.rv:not(.vis) .c { translate: -50% 160px; } .hero3.rv:not(.vis) .l { translate: -150% 220px; } .hero3.rv:not(.vis) .r { translate: 50% 220px; }
+.bars.rv i { transition: width 1s cubic-bezier(.2,.7,.2,1) .15s; } .bars.rv:not(.vis) i { width: 0; }
+@media (prefers-reduced-motion: reduce) { .rv, .rv * { transition: none !important; opacity: 1; transform: none; } .shot.reel.go .row { animation: none; } }
+.notes { display: grid; grid-template-columns: 1fr 1fr; gap: 14px 32px; margin-top: 20px; font-size: 14px; }
+.notes b { display: block; font-size: 9.5px; letter-spacing: .1em; text-transform: uppercase; font-weight: 600; color: var(--pur); margin-bottom: 2px; }
+.flow { list-style: none; display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; margin: 22px 0 0; padding: 0; font-size: 12.5px; line-height: 1.35; counter-reset: f; }
+.flow li { counter-increment: f; border-top: 2px solid var(--pur); padding-top: 9px; } .flow li::before { content: "0" counter(f); display: block; font-size: 10px; color: var(--mut); margin-bottom: 3px; } .flow b { display: block; font-size: 13.5px; }
+.type { margin-top: 26px; } .type div { display: grid; grid-template-columns: 190px 1fr; align-items: baseline; padding: 11px 0; border-top: 1px solid #e3dfd7; }
+.type small { font-size: 12px; color: var(--mut); } .type small b { display: block; color: var(--ink); font-weight: 600; font-size: 13px; }
+.chips { display: grid; grid-template-columns: repeat(8, 1fr); gap: 8px; margin-top: 26px; font-size: 11px; line-height: 1.3; }
+.chips i { display: block; height: 62px; border-radius: 8px; margin-bottom: 7px; box-shadow: inset 0 0 0 1px rgba(0,0,0,.08); } .chips small { display: block; color: var(--mut); font-size: 10px; }
+.refl { list-style: none; margin: 26px 0 0; padding: 0; display: grid; gap: 10px; counter-reset: r; }
+.refl li { counter-increment: r; background: #e4d6f5; border-radius: 12px; padding: 22px 24px 22px 58px; position: relative; font-size: 15px; } .refl li:nth-child(2) { background: #f8cb46; } .refl li:nth-child(3) { background: #f9d3ea; }
+.refl li::before { content: counter(r); position: absolute; left: 22px; top: 19px; font-size: 12px; color: var(--pur); font-weight: 600; }
+.refl b { display: block; font-size: 16px; font-weight: 600; margin-bottom: 3px; }
+.more { margin-top: 110px; border-top: 1px solid #dcd7ce; padding-top: 22px; }
+.more .nx { display: grid; grid-template-columns: 200px 1fr; gap: 22px; align-items: center; background: #fff; border-radius: 10px; padding: 12px; margin-top: 14px; }
+.more .nx img { width: 100%; border-radius: 6px; } .more .nx b { display: block; font-size: 17px; font-weight: 600; } .more .nx span span { font-size: 14px; color: var(--mut); }
+.more .nx:hover b { text-decoration: underline; text-underline-offset: 4px; }
+.more .end { display: flex; justify-content: space-between; margin-top: 26px; font-size: 13px; color: var(--mut); } .more .end a:hover { color: var(--ink); }
+/* Billi: the brief made real, then what was built, then how */
+.cs.billi { --pur: #4a45e4; --deep: #111; --lime: #d5e86b; padding-top: 36px; }
+.cp[data-case="2"] .cpsheet { margin-top: 15vh; }
+.cs.billi h1 { font-family: "Albert Sans", sans-serif; font-weight: 700; font-size: 76px; line-height: .9; letter-spacing: -.045em; margin-bottom: 12px; }
+.cs.billi header .dek { font-size: 21px; margin-bottom: 24px; }
+.cs.billi h2.xl em, .cs.billi h2 em { font-style: normal; color: inherit; }
+.cs .film { margin: 40px 0 0; } .cs .film video { width: 100%; aspect-ratio: 16 / 9; border-radius: 14px; background: #111; display: block; }
+.cs .film figcaption, .cs .cap2 { font-size: 13px; color: var(--mut); margin-top: 12px; max-width: none; }
+.cs .waysrow { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 0; max-width: none; } .cs .waysrow span { background: #fff; border-radius: 99px; padding: 8px 14px 7px; font-size: 13.5px; } .cs .waysrow b { font-weight: 600; }
+.bz-top { position: relative; overflow: hidden; background: #0e0e11; color: #f5f4ef; border-radius: 22px; padding: 34px 30px 28px 42px; display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 34px; align-items: center; }
+.cs.billi .bz-top h1 { color: #fff; margin-bottom: 14px; } .cs.billi .bz-top .dek { font-size: 19px; line-height: 1.4; margin-bottom: 26px; color: rgba(255,255,255,.86); }
+.bz-top b { display: block; font-family: "Albert Sans", sans-serif; font-size: 10px; letter-spacing: .13em; text-transform: uppercase; font-weight: 600; margin-bottom: 8px; }
+.cs .bz-given { font-family: "IBM Plex Serif", serif; font-size: 15px; line-height: 1.42; color: rgba(255,255,255,.5); margin: 0 0 12px; max-width: none; }
+.cs .bz-real { font-family: "IBM Plex Serif", serif; font-size: 19.5px; line-height: 1.3; color: #111; background: var(--lime); border-radius: 14px; padding: 16px 18px 18px; margin: 0 0 24px; max-width: none; }
+.cs.billi .bz-top .cs-facts { grid-template-columns: auto auto; gap: 12px 30px; font-size: 13.5px; margin-bottom: 24px; } .bz-top .cs-facts dt { color: rgba(255,255,255,.45); }
+.bz-cta { display: flex; gap: 8px; margin: 0 !important; max-width: none !important; flex-wrap: wrap; }
+.bz-btn { display: inline-flex; align-items: center; background: #111; color: #fff; border-radius: 99px; padding: 12px 20px 11px; font-size: 14px; font-weight: 600; line-height: 1.2; white-space: nowrap; transition: transform .15s ease; }
+.bz-btn:hover { transform: translateY(-1px); } .bz-btn:active { transform: scale(.96); }
+.bz-btn.lime { background: var(--lime); color: #111; } .bz-btn.ghost { background: none; box-shadow: inset 0 0 0 1px rgba(255,255,255,.3); }
+.bz-scr { position: relative; width: 100%; aspect-ratio: 420 / 890; -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent), linear-gradient(transparent, #000 4%, #000 96%, transparent); -webkit-mask-composite: source-in; mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent), linear-gradient(transparent, #000 4%, #000 96%, transparent); mask-composite: intersect; }
+.bz-scr video { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.bz-scr iframe { position: absolute; left: 7.2%; top: 6.29%; width: 85.6%; height: 87.42%; border: 0; background: #111114; }
+.cs .bz-now { margin: 0; max-width: none; text-align: center; font-size: 12px; line-height: 1.35; color: rgba(255,255,255,.62); white-space: nowrap; }
+.bz-now i { display: block; height: 2px; width: 120px; margin: 0 auto 10px; border-radius: 2px; background: linear-gradient(90deg, var(--lime) calc(var(--p, 0) * 100%), rgba(255,255,255,.16) 0); }
+.bz-now b { display: block; color: #fff; font-size: 13px; letter-spacing: 0; text-transform: none; margin: 0 0 1px; } .bz-now span { display: block; }
+.cs section.bz-filmsec { padding-top: 12px; } .cs .bz-filmsec .film { margin-top: 0; }
+.bz-trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 30px; }
+.bz-trio figure { margin: 0; font-size: 14.5px; line-height: 1.4; }
+.bz-trio video { display: block; width: 100%; aspect-ratio: 420 / 890; border-radius: 18px; margin-bottom: 14px; object-fit: cover; }
+.bz-trio b { display: block; font-size: 17px; margin-bottom: 2px; } .bz-trio span { color: var(--mut); }
+.cs.billi .shot { background: var(--lime); margin-top: 26px; }
+.cs.billi .shot img { border-radius: 11.3% / 5.2%; filter: drop-shadow(0 22px 24px rgba(40,50,0,.38)); }
+.cs.billi .shot.reel img { --h: 440px; }
+.cs.billi .shot figure:not(.was):not(.tiny) { color: #111; } .cs.billi .shot figure:not(.was):not(.tiny) span { background: #111; color: var(--lime); }
+.bz-beyond { display: grid; grid-template-columns: 1.2fr 1fr; gap: 12px; margin-top: 30px; }
+.bz-beyond > div { border-radius: 18px; overflow: hidden; height: 470px; }
+.bz-kiosk { background: #8f8ff5; } .bz-kiosk img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; display: block; }
+.bz-slip { background: #d64fd8; display: grid; place-items: center; } .bz-slip img { height: 410px; width: auto; rotate: 4deg; box-shadow: 0 30px 40px -18px rgba(70,0,70,.65), 0 2px 4px rgba(0,0,0,.2); }
+.bz-qs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 18px; }
+.bz-qs > div { background: #fff; border-radius: 14px; padding: 20px 20px 18px; display: flex; flex-direction: column; font-size: 14px; }
+.bz-qs blockquote { margin: 0 0 10px; font-family: "IBM Plex Serif", serif; font-size: 17px; line-height: 1.34; } .bz-qs cite { font-style: normal; font-size: 12px; color: var(--mut); margin-bottom: 18px; }
+.bz-qs p { margin: auto 0 0; padding-top: 12px; border-top: 2px solid var(--lime); font-weight: 600; line-height: 1.38; }
+.bz-ideas { display: grid; gap: 10px; margin-top: 18px; }
+.bz-ideas figure { margin: 0; display: grid; grid-template-columns: 200px 1fr; gap: 18px; align-items: center; background: #fff; border-radius: 14px; padding: 12px 12px 12px 20px; font-size: 13.5px; line-height: 1.4; }
+.bz-ideas b { display: block; font-size: 17px; margin-bottom: 4px; } .bz-ideas img { width: 100%; height: auto; border-radius: 8px; display: block; }
+.bz-ideas .no { color: var(--mut); } .bz-ideas .no b { color: var(--ink); text-decoration: line-through; text-decoration-color: #ef5b4b; text-decoration-thickness: 2px; } .bz-ideas .no img { opacity: .55; filter: saturate(.5); }
+.bz-ideas .yes { background: var(--lime); } .bz-ideas em { font-style: normal; font-size: 10px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; background: #111; color: var(--lime); padding: 3px 9px 2px; border-radius: 99px; margin-left: 6px; vertical-align: 3px; }
+.bz-evo { display: flex; align-items: flex-end; justify-content: center; gap: 22px; margin-top: 18px; background: #0e0e11; border-radius: 18px; padding: 40px 24px 26px; color: #fff; }
+.bz-evo figure { margin: 0; width: 150px; font-size: 12.5px; line-height: 1.35; opacity: .8; } .bz-evo figure:nth-child(2) { width: 162px; } .bz-evo figure:nth-child(3) { width: 174px; }
+.bz-evo .fin { width: 226px; opacity: 1; }
+.bz-evo img { width: 100%; height: auto; border-radius: 11.3% / 5.2%; display: block; margin-bottom: 14px; box-shadow: 0 0 0 1px rgba(255,255,255,.16); } .bz-evo .fin img { box-shadow: 0 0 0 3px var(--lime), 0 26px 40px -10px rgba(0,0,0,.7); }
+.bz-evo span { display: block; min-height: 2.7em; } .bz-evo b { display: block; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: var(--lime); margin-bottom: 2px; } .bz-evo span { color: rgba(255,255,255,.75); }
+.bz-wall { position: relative; margin: 12px 0 0; height: 400px; border-radius: 18px; overflow: hidden; background: #e9e5dc; }
+.bz-wall img { position: absolute; left: 43%; top: -100px; width: 80%; height: auto; rotate: -7deg; box-shadow: 0 30px 50px -20px rgba(40,30,10,.5); border-radius: 6px; }
+.bz-wall figcaption { position: absolute; left: 28px; top: 28px; bottom: 28px; width: 30%; display: flex; flex-direction: column; font-size: 13px; line-height: 1.4; color: var(--mut); }
+.bz-wall figcaption b { font-size: 22px; line-height: 1.15; letter-spacing: -.01em; color: var(--ink); } .bz-wall figcaption i { font-family: "Reenie Beanie", cursive; font-style: normal; font-size: 33px; line-height: .95; color: #c8372d; rotate: -3deg; margin: auto 0 14px; }
+.bz-end { display: grid; grid-template-columns: auto 1fr; gap: 34px; align-items: center; background: var(--pur); color: #fff; border-radius: 22px; padding: 38px 40px; }
+.bz-end b { font-family: "Albert Sans", sans-serif; font-weight: 700; font-size: 112px; line-height: .86; letter-spacing: -.05em; color: var(--lime); white-space: nowrap; }
+.bz-end p { margin: 0; font-family: "IBM Plex Serif", serif; font-size: 23px; line-height: 1.25; max-width: none; } .bz-end span { display: block; font-family: "Albert Sans", sans-serif; font-size: 14.5px; line-height: 1.5; opacity: .82; margin-top: 12px; }
+/* Stylforge: the original presentation, black and wide, coral for what matters */
+@font-face { font-family: "Nohemi"; src: url(fonts/nohemi-light.woff2) format("woff2"); font-weight: 300; font-display: swap; }
+@font-face { font-family: "Nohemi"; src: url(fonts/nohemi-regular.woff2) format("woff2"); font-weight: 400 500; font-display: swap; }
+@font-face { font-family: "Nohemi"; src: url(fonts/nohemi-bold.woff2) format("woff2"); font-weight: 700; font-display: swap; }
+.noh { font-family: "Nohemi", "Albert Sans", sans-serif; }
+.cpsheet:has(.sf) { background: #000; }
+.cs.sf { --coral: #ff6f61; --pur: #ff6f61; --ink: #fff; --mut: #a3a3a3; --ln: rgba(255,255,255,.24); max-width: 1400px; grid-template-columns: 150px minmax(0, 1090px); column-gap: 60px; justify-content: center; color: #fff; }
+.sf .cs-side nav button { color: #8a8a8a; } .sf .cs-side nav button.on, .sf .cs-side nav button:hover { color: #fff; }
+.cs.sf h1, .cs.sf h2, .cs.sf h3 { font-family: "Nohemi", "Albert Sans", sans-serif; font-weight: 400; letter-spacing: -.015em; }
+.cs.sf h1 { font-size: 68px; line-height: 1; margin-bottom: 0; max-width: 11em; } .cs.sf h2 { font-size: 40px; line-height: 1.1; margin-bottom: 26px; } .cs.sf h3 { font-size: 26px; margin: 90px 0 22px; }
+.cs.sf p { max-width: 44em; } .sf em { font-style: normal; color: var(--coral); }
+.sf-pic { margin: 40px 0 0; border-radius: 14px; overflow: hidden; background: #111; } .sf-pic img, .sf-pic video { display: block; width: 100%; height: auto; } .sf-pic + .sf-pic { margin-top: 14px; } .sf-pic.flat { border-radius: 0; background: none; } .sf-pic + p { margin-top: 40px !important; }
+.sf-about { margin: 56px 0 0; font-size: 15.5px; } .sf-about > div { display: grid; grid-template-columns: 170px 1fr; padding: 26px 0; border-top: 1px dashed var(--ln); } .sf-about > div:last-child { border-bottom: 1px dashed var(--ln); } .sf-about dt { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; padding-top: 4px; } .sf-about dd { margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 36px; } .sf-about dd p { margin: 0; } .sf-about dd.row { display: flex; flex-wrap: wrap; gap: 6px 34px; }
+.sf-tbl { font-size: 15px; } .sf-tbl th { font-size: 12px; letter-spacing: 0; text-transform: none; color: #fff; padding-bottom: 14px; } .sf-tbl td { border-color: rgba(255,255,255,.13); padding: 10px 0; }
+.sf-tbl i { display: inline-block; font-style: normal; min-width: 66px; padding: 4px 8px 3px; font-size: 12.5px; border: 1px solid transparent; } .sf-tbl .y { background: var(--coral); color: #000; font-weight: 600; } .sf-tbl .m { background: #4a4a4a; } .sf-tbl .n { border-color: #a5483f; color: #d9d9d9; }
+.sf-tbl .g th { text-align: left; color: var(--mut); padding: 34px 0 10px; }
+.cs .sf-note { margin-top: 30px; color: var(--coral); font-size: 18px; }
+.sf-needs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 34px; } .sf-needs div { border: 1.5px dashed #6b6b6b; padding: 24px 22px 28px; font-size: 15px; line-height: 1.5; } .sf-needs b { display: block; font-size: 18px; line-height: 1.25; margin-bottom: 10px; color: var(--coral); }
+.sf-map { list-style: none; margin: 34px 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 0 16px; font-size: 14px; line-height: 1.3; } .sf-map li { border-top: 1px solid var(--ln); padding: 26px 0 44px; } .sf-map b { display: block; font-size: 16px; font-weight: 500; margin-bottom: 14px; } .sf-map span { position: relative; display: block; padding: 7px 0 7px 22px; border-left: 1px solid var(--ln); color: #d0d0d0; } .sf-map span::before { content: ""; position: absolute; left: 0; top: 50%; width: 13px; border-top: 1px solid var(--ln); }
+.sf-pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.55fr); gap: 34px; align-items: start; } .sf-pair.even { grid-template-columns: 1fr 1fr; } .sf-pair figure { margin: 0; } .sf-pair img { display: block; width: 100%; height: auto; } .sf-pair figcaption { font-size: 13px; color: var(--mut); padding-bottom: 12px; margin-bottom: 14px; border-bottom: 1px dashed var(--ln); }
+.sf-ft { display: grid; grid-template-columns: 1fr 2fr; gap: 0 34px; margin-top: 84px; } .cs.sf .sf-ft h3 { margin: 0; font-size: 30px; line-height: 1.1; } h2 + .sf-ft { margin-top: 40px; } .sf-ft + .sf-pic { margin-top: 26px; }
+.cs.sf .sf-der { margin: 64px 0 0; text-align: center; max-width: none; }
+.sf-logo { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 24px; padding: 44px 0 40px; border: dashed var(--ln); border-width: 1px 0; text-align: center; font-size: 13.5px; line-height: 1.45; } .sf-logo figure { margin: 0; } .sf-logo img { height: 140px; width: auto; margin: 0 auto 24px; } .sf-logo figcaption { color: #c4c4c4; max-width: 19em; margin: 0 auto; } .sf-logo b { display: block; font-family: "Nohemi", sans-serif; font-weight: 400; font-size: 28px; line-height: 1.2; color: #fff; margin-bottom: 8px; }
+.sf-cl { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 14px; font-size: 13.5px; color: var(--mut); } .sf-cl b { display: block; color: #fff; font-size: 16px; font-weight: 500; }
+.sf-ds { --ink: #171717; --mut: #6d6d6d; background: #faf9f7; color: #171717; padding: 60px 56px 64px; } .cs.sf .sf-ds h2 { font-size: 52px; margin-bottom: 10px; } .cs.sf .sf-ds h3 { margin-top: 56px; } .sf-chips { grid-template-columns: repeat(5, 1fr); } .sf-chips i { height: 110px; border-radius: 0; }
+.sf-aa { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; } .sf-aa div { background: #fff; border: 1px solid #e6e3de; padding: 26px 24px 18px; } .sf-aa b { display: block; font-size: 30px; font-weight: 500; line-height: 1.2; } .sf-aa small { display: block; font-family: "Albert Sans", sans-serif; font-size: 13px; color: var(--mut); margin: 4px 0 18px; } .sf-aa span { font-size: 84px; line-height: 1; } .sf-ds .cmp { display: block; width: 100%; height: auto; }
+.sf-ty { display: block; margin-top: 14px; } .sf-ty .sf-pic { margin: 0; } .sf-fl { text-align: center; margin-top: 30px !important; max-width: none !important; } .sf-fl a { border-bottom: 1px solid var(--coral); padding-bottom: 3px; }
+.sf .more { border-color: var(--ln); } .sf .more .nx { background: #161616; }
+.tabbar { display: none; }
+@media (prefers-reduced-motion: reduce) { .case > * { transition: none; } }
+
+@media (max-width: 860px) {
+  /* the clipboard lies on the same walnut desk as everything else; fixed behind the page, so it does not scroll or tile */
+  body:not(.incase) { background: #3b2218; }
+  body:not(.incase)::before { content: ""; position: fixed; inset: 0; z-index: -1; background: #3b2218 url(img/desk/wood.webp) 50% 50% / cover; }
+  .scroll { height: auto; }
+  .stage { position: static; height: auto; overflow: visible; display: block; padding: 46px 10px 30px; }
+  .folder { width: auto; height: auto; transform: none; background: #c08a5c url(img/kraft.jpg) center / 900px auto; border-radius: 12px; padding: 20px 14px 26px; }
+  .half, .crease, .hint, .navtabs, .navflags, .navtape, .switch { display: none !important; }
+  .in { position: static; }
+  .in > *, .case > * { position: static; }
+  .id { margin: 0 auto 26px; }
+  .clip { position: absolute; left: 50%; top: -40px; margin-left: -52px; }
+  .sticky.a, .sticky.b { width: auto; height: auto; margin: 0 6px 18px; }
+  .cv { margin: 0 auto 0; }
+  .pclip { display: none; }
+  .bc { margin: -30px auto 30px; }
+  .index { width: auto; margin: 0 0 30px; }
+  .case { position: static; pointer-events: auto; margin: 0 0 46px; display: flex; flex-direction: column; gap: 14px; align-items: flex-start; }
+  .case > * { opacity: 1; transform: rotate(var(--r, 0deg)); width: auto !important; max-width: 100%; }
+  .case .print { width: 100% !important; }
+  .case .print.sm { width: 56% !important; align-self: flex-end; margin-top: -40px; }
+  .case .print.tall { width: 34% !important; }
+  .strip, .flag, .dymo { white-space: normal; }
+  .case .label { order: -3; } .case .strip { order: -2; } .case .flag { order: -1; }
+  html, body { overflow-x: clip; }
+  .stamp { align-self: flex-end; }
+
+  .cpsheet { margin-top: 46vh; } .cpmedia { bottom: 40vh; --zoom: 1; } .cpback { left: 14px; top: 14px; }
+  .cs { display: block; padding: 34px 18px 120px; font-size: 15.5px; } .cs-side { position: static; margin-bottom: 26px; } .cs-side .bk { margin-bottom: 18px; } .cs-side strong { margin-bottom: 0; } .cs-side nav { display: none; }
+  .cs h1 { font-size: 31px; } .cs h2 { font-size: 23px; } .cs section { padding-top: 70px; } .cs-facts { grid-template-columns: 1fr 1fr; gap: 16px 20px; }
+  .bars div, .heur div { grid-template-columns: 118px 1fr 36px; font-size: 13px; } .c3, .c2, .finds, .notes { grid-template-columns: 1fr; } .c3 div { min-height: 0; }
+  .tbl { font-size: 12px; } .tbl th { font-size: 8px; letter-spacing: 0; } .steps li { grid-template-columns: 22px 1fr; } .steps li span { grid-column: 2; }
+  .shot { margin-left: -18px; margin-right: -18px; border-radius: 0; padding: 34px 18px 22px; } .shot:not(.reel) .row { justify-content: flex-start; overflow-x: auto; padding-bottom: 8px; gap: 20px; } .shot img { --h: 400px; } .shot .was img { --h: 300px; } .shot.reel img { --h: 320px; }
+  .hero3 { height: 380px; margin: 30px -18px 0; border-radius: 0; } .hero3 .c { --h: 400px; } .hero3 .l, .hero3 .r { --h: 340px; } .big { grid-template-columns: 1fr; gap: 8px; } .big b { font-size: 96px; } .cs h2.xl { font-size: 33px; }
+  .cs.billi h1 { font-size: 60px; } .bz-top { grid-template-columns: 1fr; margin: 0 -18px; border-radius: 0; padding: 30px 20px 26px; gap: 22px; } .bz-vid { order: -1; width: 270px; margin: 0 auto; } .cs .bz-real { font-size: 18px; }
+  .bz-trio { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; margin: 24px -18px 0; padding: 0 18px 6px; } .bz-trio figure { flex: none; width: 70%; scroll-snap-align: center; }
+  .cs.billi .shot.reel img { --h: 340px; } .bz-beyond, .bz-qs { grid-template-columns: 1fr; } .bz-beyond > div { height: 380px; } .bz-slip img { height: 330px; }
+  .bz-ideas figure { grid-template-columns: 1fr; gap: 10px; padding: 16px 12px 12px 12px; } .bz-ideas figcaption { padding: 0 6px; }
+  .bz-evo { justify-content: flex-start; overflow-x: auto; margin: 18px -18px 0; border-radius: 0; padding: 30px 18px 22px; gap: 16px; } .bz-evo figure, .bz-evo figure:nth-child(2), .bz-evo figure:nth-child(3) { flex: none; width: 130px; } .bz-evo .fin { flex: none; width: 180px; }
+  .bz-wall { height: 460px; } .bz-wall img { left: -6%; top: 190px; width: 130%; } .bz-wall figcaption { position: relative; left: 0; top: 0; width: auto; padding: 22px 20px 0; } .bz-wall figcaption i { margin: 14px 0 8px; }
+  .bz-end { grid-template-columns: 1fr; gap: 16px; padding: 30px 24px; } .bz-end b { font-size: 84px; } .bz-end p { font-size: 20px; }
+  .cs.sf h1 { font-size: 44px; } .cs.sf h2 { font-size: 31px; margin-bottom: 20px; } .cs.sf h3 { font-size: 23px; margin-top: 60px; } .sf-pic { margin: 28px -18px 0; border-radius: 0; } .sf-about > div { grid-template-columns: 1fr; gap: 12px; } .sf-about dd { grid-template-columns: 1fr; gap: 14px; }
+  .sf-tbl, .sf-tbl tbody { display: block; } .sf-tbl tr { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0 6px; } .sf-tbl thead { display: block; position: sticky; top: 0; z-index: 1; background: #000; } .sf-tbl thead th:first-child { display: none; } .sf-tbl thead th { padding: 10px 0; text-align: center; font-size: 10.5px; } .sf-tbl .g, .sf-tbl .g th { display: block; } .sf-tbl td:first-child { grid-column: 1 / -1; padding: 12px 0 4px; } .sf-tbl td:not(:first-child) { padding: 4px 0 12px; border-top: 0; } .sf-tbl i { display: block; min-width: 0; text-align: center; }
+  .sf-needs { grid-template-columns: 1fr; } .sf-wide { overflow-x: auto; margin: 0 -18px; } .sf-wide .sf-pic { width: 760px; margin: 0; } .sf-map { grid-template-columns: 1fr 1fr; } .sf-pair { grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr); gap: 12px; } .sf-pair.even { gap: 12px; } .sf-pair figcaption { font-size: 11.5px; } .sf-ft { grid-template-columns: 1fr; gap: 14px; margin-top: 60px; }
+  .sf-logo { grid-template-columns: 1fr; gap: 40px; } .sf-ds { margin: 0 -18px; padding: 40px 18px 44px; } .cs.sf .sf-ds h2 { font-size: 40px; } .chips.sf-chips { grid-template-columns: repeat(5, 1fr); gap: 6px; font-size: 10.5px; } .sf-chips i { height: 62px; } .sf-aa { grid-template-columns: 1fr; } .sf-ty .sf-pic { margin: 0 -18px; } .sf-cl { font-size: 12px; } .sf-cl b { font-size: 13.5px; }
+  .flow { grid-template-columns: 1fr 1fr; } .type div { grid-template-columns: 1fr; gap: 4px; } .chips { grid-template-columns: repeat(4, 1fr); } .more .nx { grid-template-columns: 110px 1fr; }
+  .stage { padding-bottom: 96px; }
+  .tabbar { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; align-items: end; position: fixed; left: 0; right: 0; bottom: 0; height: 62px; padding: 0 8px; z-index: 30; pointer-events: none; }
+  .tabbar::before { content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 12px; background: #b98a5f url(img/kraft.jpg) center / 700px auto; filter: saturate(.78) brightness(.86); }
+  .tabbar > * { position: relative; pointer-events: auto; height: 46px; display: grid; place-items: center; border-radius: 9px 9px 0 0; background: #b98a5f url(img/kraft.jpg) center / 700px auto; filter: saturate(.78) brightness(.95); box-shadow: 0 -1px 2px rgba(var(--sc), .32); font-size: 12.5px; font-weight: 600; letter-spacing: .02em; text-decoration: none; text-align: center; }
+  .tabbar > .on { height: 56px; background: var(--cream); filter: none; }
+}
+/* The open file lies on the same walnut desk the closed file was on (desk.html). Wide layout only. */
+@media (min-width: 861px) {
+  body:not(.incase) .stage { background: #3b2218 url(img/desk/wood.jpg) center / cover; }
+  body:not(.incase) .hint, body:not(.incase) .switch { color: #f1ebdf; }
+  body:not(.incase) .hint button, body:not(.incase) .switch button { border-color: rgba(241,235,223,.85); color: #f1ebdf; }
+  body:not(.incase) .hint button.on, body:not(.incase) .switch button.cur { color: var(--ink); border-color: var(--yellow); }
+}
+</style>
+</head>
+<body>
+<script src="loader.js?v=3bcb1bf"></script>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="rough"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="3" seed="4" result="n" /><feDisplacementMap in="SourceGraphic" in2="n" scale="2.6" /><feTurbulence type="fractalNoise" baseFrequency="1.1" numOctaves="1" seed="9" result="g" /><feComposite in="SourceGraphic" in2="g" operator="in" /></filter>
+  <symbol id="pc" viewBox="0 0 26 68"><path d="M8 20 V52 a6 6 0 0 0 12 0 V14 a9 9 0 0 0 -18 0 V54 a11 11 0 0 0 22 0 V22" fill="none" stroke="#8d9299" stroke-width="2.2" stroke-linecap="round" /></symbol>
+</svg>
+
+<main class="scroll" id="scroll">
+<div class="stage">
+  <div class="folder">
+    <div class="half l"></div><div class="half r"></div><div class="crease"></div>
+    <div class="in">
+
+      <!-- left: who she is -->
+      <article class="id" aria-label="Identity card">
+        <div class="band"><span class="slot"></span><span class="caps">Case file · Identity</span><span class="caps">Design dept.</span></div>
+        <img class="photo" src="img/portrait.jpg" alt="Bhavika Rathore" />
+        <p class="no caps">ID No.<b>BR·27</b><i>Issued 2026<br />Valid thru 2027</i></p>
+        <h1>Bhavika Rathore</h1>
+        <p class="title caps">Product designer</p>
+        <dl>
+          <div><dt>Unit</dt><dd>B.Des, Delhi Technological University</dd></div>
+          <div><dt>Status</dt><dd>Open to internships and placements</dd></div>
+          <div><dt>Clearance</dt><dd>Part designer, part detective</dd></div>
+        </dl>
+        <div class="foot"><span class="bars"></span><span class="sig">Bhavika</span></div>
+      </article>
+      <img class="clip" src="img/clip-silver.png" alt="" />
+
+      <p class="sticky a">looking for product design roles in consumer apps + fintech</p>
+      <p class="sticky b">reads a lot. keeps every note. sorts what goes together and what doesn't.</p>
+
+      <a class="cv paper" href="https://drive.google.com/file/d/1sJP7hzCwSzRk9RaClSENRd0o0TWRFrei/view?usp=drive_link" target="_blank" rel="noopener noreferrer" aria-label="Résumé, opens a PDF">
+        <b class="nm">Bhavika Rathore</b><span class="rl caps" style="font-size:6.5px">Product designer · résumé</span>
+        <h4>Experience</h4><p>PlaySuper · Product design intern · 2026</p>
+        <h4>Education</h4><p>B.Des, Delhi Technological University · 2027</p>
+        <h4>Recognition</h4><p>Finalist, Cvent competition</p>
+        <h4>Selected work</h4><p>Taco Bell app redesign</p><p>DTU Portfolios, live placement site</p><p>Lantern Hollow, coded 3D island</p>
+        <span class="get">Open the full résumé ↗</span>
+      </a>
+      <div class="bc" aria-label="Contact card">
+        <span class="dot"></span>
+        <b>Bhavika Rathore</b><span class="rl caps">Product designer</span>
+        <a href="mailto:bhavika.rathore175@gmail.com">bhavika.rathore175@gmail.com</a>
+        <a href="https://www.linkedin.com/in/bhavika-rathore-bh4v1k4/" target="_blank" rel="noopener noreferrer">linkedin · bhavika-rathore ↗</a>
+        <a href="https://www.behance.net/bhavikarathore" target="_blank" rel="noopener noreferrer">behance · bhavikarathore ↗</a>
+      </div>
+      <svg class="pclip" aria-hidden="true"><use href="#pc" /></svg>
+
+      <!-- right: index and the case on top -->
+      <nav class="index" aria-label="Index">
+        <img class="tape" src="img/tape-masking.png" alt="" />
+        <header class="caps"><span>Index</span><span>File BR·27</span></header>
+        <div id="rows"></div>
+      </nav>
+      <div id="cases"></div>
+      <div class="navtabs" id="navtabs"></div>
+      <div class="navflags" id="navflags"></div>
+    </div>
+  </div>
+  <div class="navtape" id="navtape"></div>
+  <div class="switch caps" id="switch"><span>Nav</span><button type="button" data-nav="dots">Dots</button><button type="button" data-nav="tabs">Tabs</button><button type="button" data-nav="flags">Flags</button><button type="button" data-nav="tape">Label tape</button></div>
+  <div hidden id="opsw"><span>Opening</span><button type="button" data-open="lean">Lean in</button><button type="button" data-open="slide">Slide over</button><button type="button" data-open="turn">Turn the page</button><button type="button" data-open="unfold">Unfold</button></div>
+  <div class="hint caps" id="hint"><span>Scroll to turn the file</span></div>
+</div>
+</main>
+
+<article class="cp" data-case="1" aria-label="Taco Bell case study">
+  <div class="cpmedia"><video src="img/tb-loop.mp4" poster="img/tb-phones.jpg" muted loop playsinline aria-label="The redesigned Taco Bell ordering app in motion"></video></div>
+  <a class="cpback" href="#" data-back>← Back to the file</a>
+  <div class="cpsheet"><div class="cs">
+    <aside class="cs-side">
+      <a class="bk" href="#" data-back>‹ Back to the file</a>
+      <small>Case study</small><strong>Taco Bell</strong>
+      <nav class="secs" aria-label="In this case study"></nav>
+    </aside>
+    <div class="cs-main">
+      <header data-sec="Overview">
+        <h1>The Taco Bell India app gets its flavour back</h1>
+        <p class="dek">A redesign that fixes serious usability gaps first, then dresses the experience in a brand as loud as the food.</p>
+        <dl class="cs-facts"><div><dt>Duration</dt><dd>4 weeks</dd></div><div><dt>Role</dt><dd>UX / UI designer</dd></div><div><dt>Scope</dt><dd>Research → hi-fi → prototype</dd></div><div><dt>Type</dt><dd>Academic project</dd></div></dl>
+        <div class="hero3 rv"><img class="l" src="img/tb/new-1.jpg" width="494" height="1004" alt="The redesigned menu" /><img class="c" src="img/tb/new-3.jpg" width="494" height="1004" alt="The redesigned home screen" /><img class="r" src="img/tb/new-2.jpg" width="494" height="1004" alt="The redesigned product sheet" /></div>
+      </header>
+
+      <section data-sec="The problem">
+        <p class="lb">The problem</p>
+        <h2 class="xl">Taco Bell owns the craving, <em>but not the customer.</em></h2>
+        <p>Since 2010, Taco Bell India has grown to 100+ outlets across 20+ cities on value combos and a loyal late-night crowd. People already want this food. What they don't want is Taco Bell's app.</p>
+        <p class="big"><b>7%</b><span>of Taco Bell India's orders come through its own app. The rest go through aggregators, dine-in and takeaway.</span></p>
+        <div class="bars"><div><span>Aggregator orders</span><i style="--w:100%"></i><b>47%</b></div><div><span>Dine-in</span><i style="--w:70%"></i><b>33%</b></div><div><span>Takeaway</span><i style="--w:28%"></i><b>13%</b></div><div class="hi"><span>Own-app delivery</span><i style="--w:15%"></i><b>7%</b></div></div>
+        <p class="blk">Aggregators own the transaction, the data and the margin. From a ₹500 order placed on Swiggy or Zomato, only ₹195 stays with Taco Bell.</p>
+        <div class="money"><div><b>₹175</b>Cost of goods</div><div><b>₹130</b>Commission and fees</div><div><b>₹195</b>Retained</div></div>
+        <p class="blk">The opportunity isn't to create demand. It's to reclaim it.</p>
+      </section>
+
+      <section data-sec="Research">
+        <p class="lb">Research</p>
+        <h2>The app is built for transactions, not relationships.</h2>
+        <p>It works, technically. But on retention, rewards and the funnel itself, it loses where an app the brand owns should win.</p>
+        <div class="c3"><div><b>1 in 4</b>people who open the menu go on to place an order.</div><div><b>3 orders</b>before a reward unlocks. Aggregator coupons apply at order one.</div><div><b>45%</b>of urban QSR consumers order more often once a chain's app is on their phone. <span class="sm" style="color:inherit;opacity:.7">YouGov India</span></div></div>
+        <div class="q">
+          <blockquote>The process and steps to get bells is not good. I just uninstalled app because of this.<cite>Play Store review, 1 star</cite></blockquote>
+          <blockquote>EVERY time I open the app, it requires location, save the last location, or pick-it up from saved addresses.<cite>Play Store review, 3 stars</cite></blockquote>
+          <blockquote>App User Interface is not good and there is no option for selecting Veg only.<cite>Play Store review, 4 stars</cite></blockquote>
+        </div>
+      </section>
+
+      <section data-sec="Who orders">
+        <p class="lb">Who orders</p>
+        <h2>Two distinct cravings. Same brand on the bag, totally different reason for the visit.</h2>
+        <div class="c2">
+          <div class="card"><h4>Ishaan Sharma, 20</h4><p class="mt">College student, New Delhi · mid-range Android · ₹6K a month · 85% delivery</p><blockquote>“I'll order if it's cool and cheap but if Taco Bell adds ₹40 in fees, I'm out.”</blockquote><h5>Wants</h5><ul><li>A fast, visual menu</li><li>The full price before checkout</li><li>Rewards like a game</li></ul><h5>What kills it</h5><ul><li>A ₹120 taco that becomes ₹210</li><li>Upsell popups before paying</li><li>Coupons that fail</li></ul></div>
+          <div class="card"><h4>Aanya Mehta, 27</h4><p class="mt">Marketing manager, Bengaluru · iPhone 16 Pro · 60% office lunch</p><blockquote>“I have nine minutes between calls. Let me reorder yesterday's combo without thinking.”</blockquote><h5>Wants</h5><ul><li>Her usual in one tap</li><li>Easy customisation</li><li>Tracking she can trust</li></ul><h5>What kills it</h5><ul><li>Saved address and payment forgotten</li><li>Rigid combos</li><li>ETAs that jump with no reason</li></ul></div>
+        </div>
+      </section>
+
+      <section data-sec="What's broken">
+        <p class="lb">What's broken</p>
+        <h2>Three lenses on the same problem: a competitor scan, a task analysis and a heuristic evaluation.</h2>
+        <h3>Domino's set the bar. Taco Bell sits below it.</h3>
+        <p>A ten-dimension scan across India's top QSR apps, each scored out of 5.</p>
+        <table class="tbl"><thead><tr><th></th><th>McDonald's</th><th>Burger King</th><th>Domino's</th><th>KFC</th><th class="tb">Taco Bell</th></tr></thead><tbody><tr><td>New user onboarding</td><td class="">3</td><td class="">4</td><td class="">4</td><td class="">4</td><td class="tb">2</td></tr><tr><td>App benefits</td><td class="">2</td><td class="">4</td><td class="top">5</td><td class="top">5</td><td class="tb">3</td></tr><tr><td>Reward earning clarity</td><td class="">3</td><td class="">3</td><td class="top">5</td><td class="">4</td><td class="tb">2</td></tr><tr><td>Menu discoverability</td><td class="top">5</td><td class="">4</td><td class="top">5</td><td class="">4</td><td class="tb">2</td></tr><tr><td>Product information clarity</td><td class="">4</td><td class="">3</td><td class="top">5</td><td class="">3</td><td class="tb">2</td></tr><tr><td>Customisation</td><td class="">4</td><td class="">3</td><td class="top">5</td><td class="">2</td><td class="tb">3</td></tr><tr><td>Checkout speed</td><td class="">4</td><td class="">4</td><td class="top">5</td><td class="">3</td><td class="tb">2</td></tr><tr><td>Reorder</td><td class="">3</td><td class="">3</td><td class="top">5</td><td class="">3</td><td class="tb">3</td></tr><tr><td>Personalisation</td><td class="">3</td><td class="">3</td><td class="top">5</td><td class="">3</td><td class="tb">2</td></tr><tr><td>Help and support</td><td class="">3</td><td class="">4</td><td class="">4</td><td class="">2</td><td class="tb">2</td></tr></tbody></table>
+        <h3>Order one taco. Take seven detours.</h3>
+        <p>The current order flow, step by step, and where each step leaks.</p>
+        <ol class="steps">
+          <li><b>Get started</b><span>Six screens to unlock the app, with no way to go back or skip.</span></li>
+          <li><b>Select dish</b><span>The menu is buried four items down, and search hides on scroll.</span></li>
+          <li><b>Configure item</b><span>All options are crammed into one modal.</span></li>
+          <li><b>Add to cart</b><span>A tiny add button.</span></li>
+          <li><b>Review cart</b><span>Tiny plus and minus controls, and add-ons that are easy to miss.</span></li>
+          <li><b>Checkout</b><span>Prices jump from taxes and charges, coupons fail without a clear message, and two order buttons look the same.</span></li>
+          <li><b>Payment</b><span>Some methods are unavailable with no reason given.</span></li>
+        </ol>
+        <h3>Ten heuristics, twenty screen interactions, three clusters.</h3>
+        <p>An audit against Nielsen's ten heuristics. A higher score means more problems. The worst and most frequent failures sit on rewards, location and stores.</p>
+        <div class="bars heur"><div class="hi"><span>Visibility of system status</span><i style="--w:90%"></i><b>9</b></div><div class="md"><span>Match with the real world</span><i style="--w:40%"></i><b>4</b></div><div class="hi"><span>User control and freedom</span><i style="--w:80%"></i><b>8</b></div><div class="hi"><span>Consistency and standards</span><i style="--w:100%"></i><b>10</b></div><div class="md"><span>Error prevention</span><i style="--w:50%"></i><b>5</b></div><div class="hi"><span>Recognition rather than recall</span><i style="--w:70%"></i><b>7</b></div><div class="md"><span>Flexibility and efficiency of use</span><i style="--w:50%"></i><b>5</b></div><div class="hi"><span>Aesthetic and minimalist design</span><i style="--w:100%"></i><b>10</b></div><div class=""><span>Recognise and recover from errors</span><i style="--w:20%"></i><b>2</b></div><div class=""><span>Help and documentation</span><i style="--w:30%"></i><b>3</b></div></div>
+        <div class="finds"><div><small>H-1, H-5 · Visibility of system status</small><b>Only one store visible at a time</b>The map surfaces a single nearby store, with no sign of other outlets or takeaway options.</div><div><small>H-3 · User control and freedom</small><b>Onboarding forces sign up</b>The second screen demands a mobile number with no skip, no guest mode and no way back.</div><div><small>H-4 · Consistency and standards</small><b>Inconsistent icon style</b>Icons mix filled and outlined, 2D and 3D, gradient and flat, even within the same screen.</div><div><small>H-6 · Recognition over recall</small><b>Rewards go unexplained</b>The rewards page opens as a maze of Bell values from 2,000 to 24,000, with no explanation of how Bells work.</div><div><small>H-7 · Flexibility and efficiency</small><b>Inefficient store browsing</b>Finding a store means three stacked dropdowns for state, city and locality, though the app already knows your location.</div><div><small>H-8 · Aesthetic and minimalist design</small><b>Confusing rewards options</b>No hierarchy. Redeem stands out, but it is unclear how far you are from redeeming anything.</div><div><small>H-9 · Recognise and recover from errors</small><b>Unhelpful error message</b>Opening rewards throws an error instead of a tutorial, and the only way forward is to share your location.</div><div><small>H-10 · Help and documentation</small><b>Help section is buried</b>Help sits at the very bottom of Account, below five policy links, and is styled exactly like them.</div></div>
+        <h3>Two problems doing most of the damage.</h3>
+        <div class="c2">
+          <div class="card"><h4>Friction at every entry point</h4><p class="n">75%</p><p class="mt">of viewers never check out</p>Onboarding traps new users, the menu hides behind four items, rewards lack context and the price jumps at the last second.</div>
+          <div class="card"><h4>The value disappears after download</h4><p class="n">7%</p><p class="mt">of orders today come from the app</p>Ordering direct means giving up the convenience of Swiggy or Zomato, and the app offers little in return.</div>
+        </div>
+      </section>
+
+      <section data-sec="The redesign">
+        <p class="lb">The redesign</p>
+        <h2>What was kept, what was cut, what was rebuilt.</h2>
+        <h3>Onboarding</h3>
+        <p>The original first run took eight screens, demanded a phone number with no way to skip, and ended on a location error.</p>
+        <div class="shot reel was"><div class="row"><figure class="tiny"><img class="" loading="lazy" src="img/tb/obo-1.jpg" width="298" height="652" alt="Original onboarding: Splash" /><span>Splash</span></figure><figure class="tiny"><img class="" loading="lazy" src="img/tb/obo-2.jpg" width="298" height="652" alt="Original onboarding: Notification access" /><span>Notification access</span></figure><figure class="tiny"><img class="" loading="lazy" src="img/tb/obo-3.jpg" width="298" height="652" alt="Original onboarding: Tracking access" /><span>Tracking access</span></figure><figure class="tiny"><img class="" loading="lazy" src="img/tb/obo-4.jpg" width="298" height="652" alt="Original onboarding: Delivery or pickup" /><span>Delivery or pickup</span></figure><figure class="tiny"><img class="" loading="lazy" src="img/tb/obo-5.jpg" width="298" height="652" alt="Original onboarding: Phone number" /><span>Phone number</span></figure><figure class="tiny"><img class="" loading="lazy" src="img/tb/obo-6.jpg" width="298" height="652" alt="Original onboarding: OTP" /><span>OTP</span></figure><figure class="tiny"><img class="" loading="lazy" src="img/tb/obo-7.jpg" width="298" height="652" alt="Original onboarding: Location error" /><span>Location error</span></figure><figure class="tiny"><img class="" loading="lazy" src="img/tb/obo-8.jpg" width="298" height="652" alt="Original onboarding: Stores" /><span>Stores</span></figure></div></div>
+        <p class="blk">The new first run finds your location, shows nearby stores or a clear fallback, and frames every permission as a benefit you can skip.</p>
+        <ol class="flow"><li><b>Launch</b></li><li><b>Detect location</b></li><li><b>Store availability</b></li><li><b>Verify number</b></li><li><b>Permissions</b></li><li><b>Home</b></li></ol>
+        <div class="shot reel"><div class="row"><figure class=""><img class="" loading="lazy" src="img/tb/ob-1.jpg" width="470" height="962" alt="Redesigned splash" /><span>Splash</span></figure><figure class=""><img class="" loading="lazy" src="img/tb/ob-2.jpg" width="578" height="1182" alt="Get started, with browse the menu" /><span>Get started</span></figure><figure class=""><img class="" loading="lazy" src="img/tb/ob-3.jpg" width="534" height="1094" alt="Find stores near you, with skip" /><span>Location</span></figure><figure class=""><img class="" loading="lazy" src="img/tb/ob-4.jpg" width="560" height="1144" alt="Store map with the nearest store" /><span>Select store</span></figure><figure class=""><img class="" loading="lazy" src="img/tb/ob-4b.jpg" width="448" height="916" alt="No store nearby, with notify me" /><span>No store nearby</span></figure><figure class=""><img class="" loading="lazy" src="img/tb/ob-5.jpg" width="560" height="1144" alt="Phone number entry" /><span>Phone number</span></figure><figure class=""><img class="" loading="lazy" src="img/tb/ob-6.jpg" width="624" height="1278" alt="OTP entry with retry" /><span>Verify</span></figure><figure class=""><img class="" loading="lazy" src="img/tb/ob-7.jpg" width="560" height="1144" alt="Notification request framed as a benefit" /><span>Notifications</span></figure><figure class=""><img class="" loading="lazy" src="img/tb/ob-8.jpg" width="470" height="962" alt="Tracking request framed as a benefit" /><span>Tracking</span></figure></div></div>
+        <h3><i>01</i>Menu</h3><p>Recents and search sit up top, so nobody scrolls four screens to reach the menu.</p><div class="shot "><div class="row"><figure class="was"><img class="" loading="lazy" src="img/tb/old-1.jpg" width="382" height="810" alt="The original menu" /><span>Original</span></figure><figure class=""><img class="" loading="lazy" src="img/tb/new-1.jpg" width="494" height="1004" alt="The redesigned menu with search, categories and clear add buttons" /><span>Redesigned</span></figure></div></div><div class="notes"><div><b>Search bar</b>Sticky at the top, so it stays put when the delivery and location bars collapse on scroll.</div><div><b>Scroll to browse</b>Pick a category, then scroll down to browse it.</div><div><b>Button hierarchy</b>The eye moves from the dish to the order button, with price in a supporting role.</div><div><b>Veg / non-veg toggle</b>Switch to all veg or all non-veg. Otherwise everything shows by default.</div></div><h3><i>02</i>Product info</h3><p>Readable names, prices and clear veg marks on every item.</p><div class="shot "><div class="row"><figure class="was"><img class="" loading="lazy" src="img/tb/old-2.jpg" width="382" height="810" alt="The original product page" /><span>Original</span></figure><figure class=""><img class="" loading="lazy" src="img/tb/new-2.jpg" width="494" height="1004" alt="The redesigned product sheet sliding up over the menu" /><span>Redesigned</span></figure></div></div><div class="notes"><div><b>Slide-up sheet</b>Product details slide up from the bottom without interrupting menu browsing. An X at the top closes it.</div><div><b>Grouped visuals</b>Scroll through multiple images, especially for combo items.</div><div><b>Prominent cart button</b>Adding to cart is the obvious next step.</div></div><h3><i>03</i>Home</h3><p>Opens straight to the menu instead of a six-screen setup.</p><div class="shot "><div class="row"><figure class="was"><img class="" loading="lazy" src="img/tb/old-3.jpg" width="382" height="810" alt="The original home screen" /><span>Original</span></figure><figure class=""><img class="" loading="lazy" src="img/tb/new-3.jpg" width="494" height="1004" alt="The redesigned home with recent orders and top picks" /><span>Redesigned</span></figure></div></div><div class="notes"><div><b>Home replaces menu</b>The app opens to a home screen that links everywhere else, the pattern users already expect.</div><div><b>Quick links</b>Reorder, offers and nearby stores sit right on the home screen.</div><div><b>Always reachable</b>A home tab in the bottom bar brings users back here from anywhere.</div></div><h3><i>04</i>Rewards</h3><p>Points and how to earn them, explained on the first screen.</p><div class="shot "><div class="row"><figure class="was"><img class="" loading="lazy" src="img/tb/old-4.jpg" width="382" height="810" alt="The original rewards page showing an error" /><span>Original</span></figure><figure class=""><img class="" loading="lazy" src="img/tb/new-4.jpg" width="494" height="1004" alt="The redesigned rewards page with a progress bar, rewards and badges" /><span>Redesigned</span></figure><figure class=""><img class="" loading="lazy" src="img/tb/new-4b.jpg" width="494" height="1004" alt="The redesigned rewards page with a welcome message" /><span>First visit</span></figure></div></div><div class="notes"><div><b>Progress bar</b>A simple linear bar with smaller, readable targets, so progress is easy to gauge at a glance.</div><div><b>Rewards grid</b>Rewards are grouped and colour coded for what is available now, with the point level shown for what is not.</div><div><b>Badges</b>Badges for milestones like trying new launches or ordering late at night.</div></div><h3><i>05</i>Account</h3><p>Help sits at the top of Account, not buried under policy links.</p><div class="shot "><div class="row"><figure class="was"><img class="" loading="lazy" src="img/tb/old-5.jpg" width="382" height="810" alt="The original account page as a long list" /><span>Original</span></figure><figure class=""><img class="" loading="lazy" src="img/tb/new-5.jpg" width="494" height="1004" alt="The redesigned profile with points, past orders, saved addresses and favourites" /><span>Redesigned</span></figure></div></div><div class="notes"><div><b>Personalisation grouped</b>A favourites section joins past orders and saved addresses, each with an icon so repeat users find them fast.</div><div><b>Help up front</b>Help and support sit near the top, so users reach them without scrolling.</div><div><b>No scrolling</b>Logout and every other option are reachable without scrolling to the bottom.</div></div>
+      </section>
+
+      <section data-sec="Design system">
+        <p class="lb">Design system</p>
+        <h2>Brand purple, gradients and yellow lead the interface. Ink and grey carry text.</h2>
+        <div class="type">
+          <div><small><b>Heading XL</b>Lexend · 30 · SemiBold</small><span style="font:600 30px Lexend,sans-serif">Find stores near you</span></div>
+          <div><small><b>Heading L</b>Lexend · 20 · Medium</small><span style="font:500 20px Lexend,sans-serif">Big Bell Box Classic Veg</span></div>
+          <div><small><b>Heading M</b>Lexend · 16 · SemiBold</small><span style="font:600 16px Lexend,sans-serif">Tacos &amp; Chalupas</span></div>
+          <div><small><b>Body L</b>DM Sans · 16 · SemiBold</small><span style="font:600 16px 'DM Sans',sans-serif">₹329</span></div>
+          <div><small><b>Body S</b>DM Sans · 14 · Regular</small><span style="font:400 14px 'DM Sans',sans-serif">Deliver to Dwarka, New Delhi</span></div>
+          <div><small><b>Button L</b>DM Sans · 16 · SemiBold</small><span style="font:600 16px 'DM Sans',sans-serif">ADD TO CART</span></div>
+          <div><small><b>Caption</b>DM Sans · 12 · Regular</small><span style="font:400 12px 'DM Sans',sans-serif">Customisation available</span></div>
+        </div>
+        <div class="chips">
+          <div><i style="background:#501198"></i>Brand purple<small>#501198</small></div><div><i style="background:linear-gradient(315deg,#fd48d7,#a62db7 34%,#501198)"></i>Magenta<small>Gradient</small></div><div><i style="background:linear-gradient(0deg,#712182,#895eb0)"></i>Card purple<small>Gradient</small></div><div><i style="background:linear-gradient(135deg,#e6d9f2,#fbdcf3)"></i>Pink tint<small>Gradient</small></div><div><i style="background:#f8cb46"></i>CTA yellow<small>#F8CB46</small></div><div><i style="background:#fff"></i>Surface<small>#FFFFFF</small></div><div><i style="background:#000"></i>Ink<small>#000000</small></div><div><i style="background:#505050"></i>Muted grey<small>#505050</small></div>
+        </div>
+      </section>
+
+      <section data-sec="Reflection">
+        <p class="lb">Reflection</p>
+        <h2 class="xl">I didn't just add features. <em>I removed reasons to leave.</em></h2>
+        <p>Every screen change traces back to a real friction, and every decision balances what a hungry user wants with what the business needs to grow.</p>
+        <ol class="refl">
+          <li><b>Friction wasn't hiding in one spot</b>A menu buried four screens down. A rewards page that read like a locked safe. Three dropdowns to find a store the app already knew was nearby. Eight logged problems solved.</li>
+          <li><b>Screens into a system</b>Consistent navigation, clearer feedback, predictable interactions and a reusable design system, so the experience scales beyond the flows shown here.</li>
+          <li><b>Checkout is the next fix</b>Two order buttons styled identically enough to mis-tap, fees that show up after you've committed, and payment methods listed but not usable. Already mapped from the same task breakdown.</li>
+        </ol>
+      </section>
+
+      <footer class="more">
+        <p class="lb">See more</p>
+        <a class="nx" href="#billi"><img src="img/billi-board.jpg" alt="A frame from the Billi film" /><span><b>Billi →</b><span>A city that rearranges itself every night, and the AI guide that admits when it is wrong.</span></span></a>
+        <p class="end"><a href="#" data-back>‹ Back to the file</a><a href="mailto:bhavika.rathore175@gmail.com">bhavika.rathore175@gmail.com</a></p>
+      </footer>
+    </div>
+  </div></div>
+</article>
+
+<article class="cp" data-case="2" aria-label="Billi case study">
+  <div class="cpmedia" style="--zoom:1"><img src="img/billi-board.jpg" alt="A route across a city map made of coloured tiles, from the Billi film" /></div>
+  <a class="cpback" href="#" data-back>← Back to the file</a>
+  <div class="cpsheet"><div class="cs billi">
+    <aside class="cs-side">
+      <a class="bk" href="#" data-back>‹ Back to the file</a>
+      <small>Case study</small><strong>Billi</strong>
+      <nav class="secs" aria-label="In this case study"></nav>
+    </aside>
+    <div class="cs-main">
+      <header data-sec="In 30 seconds">
+        <div class="bz-top" data-caps='[[0, "Morning", "Siren says what changed for you overnight."], [2.02, "What moved", "Scrub the night back to see what drifted."], [5.3, "Sure or fast", "Every route says how far it can be trusted."], [7.45, "The trip", "Built from things that stay put: gates, signs, the metro."], [12.17, "Go", "One screen for the whole trip."], [16.22, "Siren is wrong", "She says so first, then gives three ways out."], [18.8, "Find it together", "Her light points. You look."], [25.17, "Teach the map", "Pin it, and everyone gets the fix."]]'>
+          <div class="bz-say">
+            <h1>Billi</h1>
+            <p class="dek">An AI guide for a city that rearranges itself every night.</p>
+            <p class="bz-given"><b>The brief</b>“Starting tonight, your city rearranges itself every night… Only one thing knows the new layout each morning: the city's AI.”</p>
+            <p class="bz-real"><b>What we made of it</b>Kamala is 75, with no smartphone. Her pharmacy is now 3 km away across a new canal, and the map is 20 minutes behind the city. Get her there.</p>
+            <dl class="cs-facts"><div><dt>Competition</dt><dd>BeyondPixels by Cvent, 2026</dd></div><div><dt>Result</dt><dd>Shortlisted, top 6</dd></div><div><dt>Team</dt><dd>Two of us · DTU</dd></div><div><dt>Time</dt><dd>2 weeks</dd></div></dl>
+            <p class="bz-cta"><button type="button" class="bz-btn lime" data-bz="live">Tap through it yourself</button><button type="button" class="bz-btn ghost" data-bz="film">Watch the film</button></p>
+          </div>
+          <div class="bz-vid">
+            <div class="bz-scr"><video data-auto muted loop playsinline preload="metadata" poster="img/billi/walk-poster.jpg" src="img/billi/walk.mp4" aria-label="The Siren prototype being used: the morning screen, the map of what moved, a route, the trip, a wrong arrival, and finding the temple"></video></div>
+            <p class="bz-now" aria-live="off"><i></i><b>Morning</b><span>Siren says what changed for you overnight.</span></p>
+          </div>
+        </div>
+      </header>
+
+      <section data-sec="The film" class="bz-filmsec">
+        <figure class="film"><video controls playsinline preload="none" poster="img/billi/film-poster.jpg" src="img/billi/billi-film.mp4" aria-label="Billi, episode 1: The Tide Awakens"></video><figcaption>The film we submitted. Episode 1, The Tide Awakens. Four minutes, with sound.</figcaption></figure>
+      </section>
+
+      <section data-sec="When it's wrong">
+        <p class="lb">The hard part of the brief</p>
+        <h2 class="xl">The AI had to be wrong <em>without leaving anyone lost.</em></h2>
+        <div class="bz-trio">
+          <figure><video data-auto muted loop playsinline preload="none" poster="img/billi/walk-wrong.jpg" src="img/billi/walk-wrong.mp4" style="background:#f5a14a" aria-label="Siren admits the temple moved, then redraws the quarter"></video><b>The temple isn't there</b><span>Siren owns it, says what still holds, and redraws.</span></figure>
+          <figure><video data-auto muted loop playsinline preload="none" poster="img/billi/walk-wave.jpg" src="img/billi/walk-wave.mp4" style="background:#5b61f0" aria-label="A wave moves a rider's next drop while he rides"></video><b>A wave hits mid-ride</b><span>Arjun keeps riding. The choice waits until he has stopped.</span></figure>
+          <figure><video data-auto muted loop playsinline preload="none" poster="img/billi/walk-offline.jpg" src="img/billi/walk-offline.mp4" style="background:#d5e86b" aria-label="Siren goes offline and says what is still right"></video><b>The network drops</b><span>Siren sleeps, and says what is still right.</span></figure>
+        </div>
+      </section>
+
+      <section data-sec="The screens">
+        <p class="lb">The screens</p>
+        <h2 class="xl">Every screen, <em>start to finish.</em></h2>
+        <div class="shot reel"><div class="row"><figure><img loading="lazy" src="img/billi/s/home.jpg" width="780" height="1688" alt="Siren prototype: Morning" /><span>Morning</span></figure><figure><img loading="lazy" src="img/billi/s/city.jpg" width="780" height="1688" alt="Siren prototype: What moved" /><span>What moved</span></figure><figure><img loading="lazy" src="img/billi/s/search.jpg" width="780" height="1688" alt="Siren prototype: Three temples, one saved" /><span>Three temples, one saved</span></figure><figure><img loading="lazy" src="img/billi/s/ways.jpg" width="780" height="1688" alt="Siren prototype: Sure or fast" /><span>Sure or fast</span></figure><figure><img loading="lazy" src="img/billi/s/prefs.jpg" width="780" height="1688" alt="Siren prototype: What matters" /><span>What matters</span></figure><figure><img loading="lazy" src="img/billi/s/steps.jpg" width="780" height="1688" alt="Siren prototype: The trip" /><span>The trip</span></figure><figure><img loading="lazy" src="img/billi/s/count.jpg" width="780" height="1688" alt="Siren prototype: Go" /><span>Go</span></figure><figure><img loading="lazy" src="img/billi/s/nav.jpg" width="780" height="1688" alt="Siren prototype: On the way" /><span>On the way</span></figure><figure><img loading="lazy" src="img/billi/s/arrive.jpg" width="780" height="1688" alt="Siren prototype: Is this it?" /><span>Is this it?</span></figure><figure><img loading="lazy" src="img/billi/s/wrong.jpg" width="780" height="1688" alt="Siren prototype: Siren is wrong" /><span>Siren is wrong</span></figure><figure><img loading="lazy" src="img/billi/s/finder.jpg" width="780" height="1688" alt="Siren prototype: Find it together" /><span>Find it together</span></figure><figure><img loading="lazy" src="img/billi/s/found.jpg" width="780" height="1688" alt="Siren prototype: Found" /><span>Found</span></figure><figure><img loading="lazy" src="img/billi/s/pinned.jpg" width="780" height="1688" alt="Siren prototype: Everyone gets the fix" /><span>Everyone gets the fix</span></figure><figure><img loading="lazy" src="img/billi/s/redraw.jpg" width="780" height="1688" alt="Siren prototype: Redrawing" /><span>Redrawing</span></figure><figure><img loading="lazy" src="img/billi/s/wave.jpg" width="780" height="1688" alt="Siren prototype: A wave mid-ride" /><span>A wave mid-ride</span></figure><figure><img loading="lazy" src="img/billi/s/replan.jpg" width="780" height="1688" alt="Siren prototype: Safe to read" /><span>Safe to read</span></figure><figure><img loading="lazy" src="img/billi/s/offline.jpg" width="780" height="1688" alt="Siren prototype: No network" /><span>No network</span></figure><figure><img loading="lazy" src="img/billi/s/talk.jpg" width="780" height="1688" alt="Siren prototype: Just ask" /><span>Just ask</span></figure><figure><img loading="lazy" src="img/billi/s/levels.jpg" width="780" height="1688" alt="Siren prototype: How sure" /><span>How sure</span></figure></div></div>
+      </section>
+
+      <section data-sec="Beyond the phone">
+        <p class="lb">Beyond the phone</p>
+        <h2 class="xl">Kamala has no smartphone. <em>Siren reaches her anyway.</em></h2>
+        <div class="bz-beyond">
+          <div class="bz-kiosk"><img loading="lazy" src="img/billi/km-01.jpg" width="900" height="1022" alt="A woman at a Siren kiosk in a metro station, a printed route coming out of it" /></div>
+          <div class="bz-slip"><img loading="lazy" src="img/billi/slip.jpg" width="526" height="1100" alt="A printed route slip to Sharma Medical: four numbered checkpoints, the time it was printed and a code" /></div>
+        </div>
+        <p class="waysrow"><span><b>App</b></span><span><b>Phone call</b></span><span><b>Station kiosk</b></span><span><b>Printed slip</b></span></p>
+        <p class="cap2">One voice, four ways in. The slip carries the time it was printed, so she knows when to ask again.</p>
+      </section>
+
+      <section data-sec="How it got here">
+        <p class="lb">How it got here</p>
+        <h2 class="xl">Three ideas, ten rounds, <em>47 screens thrown away.</em></h2>
+
+        <h3>What people told us, and what it changed</h3>
+        <div class="bz-qs">
+          <div><blockquote>“We were at the correct destination, but we still had to figure out how to actually enter it.”</blockquote><cite>Tourist in Japan, 22</cite><p>Arrival became a question, checked against photos of the entrance.</p></div>
+          <div><blockquote>“I know I'm close when the place around me starts matching what people described.”</blockquote><cite>Caregiver in Delhi, 57</cite><p>Directions became things you can see: gates, signs, lighthouses.</p></div>
+          <div><blockquote>“Everything is on the phone.”</blockquote><cite>Delivery rider in Delhi, 23, translated</cite><p>So Siren also works by call, kiosk and paper, and offline.</p></div>
+        </div>
+
+        <h3>Three ideas. Only one could admit it was wrong.</h3>
+        <div class="bz-ideas">
+          <figure class="no"><figcaption><b>The Daily Shift</b>A morning paper with today's map. Everyone still works out their own way.</figcaption><img loading="lazy" src="img/billi/c-daily.jpg" width="1500" height="314" alt="Storyboard: a morning newspaper with the day's map" /></figure>
+          <figure class="no"><figcaption><b>Hot &amp; Cold</b>Glasses that tint warm as you get closer. You learn a turn was wrong after taking it.</figcaption><img loading="lazy" src="img/billi/c-hotcold.jpg" width="1500" height="314" alt="Storyboard: glasses that change tint as you near your destination" /></figure>
+          <figure class="yes"><figcaption><b>Siren <em>Chosen</em></b>One assistant anyone can reach, that says how sure it is.</figcaption><img loading="lazy" src="img/billi/c-siren.jpg" width="1500" height="376" alt="Storyboard: an older woman calls Siren, picks up a printed route and confirms a turn at a talking post" /></figure>
+        </div>
+
+        <h3>One screen, four tries</h3>
+        <div class="bz-evo">
+          <figure><img loading="lazy" src="img/billi/it/wrong-v1.jpg" width="297" height="640" alt="First version: a card reading Temple location under review" /><b>v1</b><span>“Under review.” Whose mistake?</span></figure>
+          <figure><img loading="lazy" src="img/billi/it/wrong-v2.jpg" width="296" height="640" alt="Second version: a long apology with a list of options" /><b>v2</b><span>Honest, and a wall of text.</span></figure>
+          <figure><img loading="lazy" src="img/billi/it/wrong-b.jpg" width="584" height="1266" alt="Third version: A wave moved it, in large type" /><b>Round B</b><span>Short. Blames the wave.</span></figure>
+          <figure class="fin"><img loading="lazy" src="img/billi/s/wrong.jpg" width="780" height="1688" alt="Final version: Oops. I got this one wrong, with three ways out" /><b>Final</b><span>Siren owns it. Three ways out.</span></figure>
+        </div>
+        <figure class="bz-wall"><img loading="lazy" src="img/billi/it/v2-wall.jpg" width="1800" height="1979" alt="A sheet of 47 light-themed screens from the second version" /><figcaption><b>Round 2: 47 screens, scrapped.</b><i>“at every screen you overload me with info”</i><span>My note on it. Round 3 started from one idea per screen.</span></figcaption></figure>
+      </section>
+
+      <section data-sec="Result">
+        <p class="lb">Result</p>
+        <div class="bz-end"><b>Top 6</b><p>Shortlisted by Cvent's design team.<span>Next I'd test Kamala's printed route with five people over 70. Can they follow four checkpoints, and do they ask again when the slip is old?</span></p></div>
+      </section>
+
+      <footer class="more">
+        <p class="lb">See more</p>
+        <a class="nx" href="#stylforge"><img src="img/sf-imac.jpg" alt="The Stylforge landing page on a desktop screen" /><span><b>Stylforge →</b><span>Three audiences, stitched into one platform.</span></span></a>
+        <p class="end"><a href="#" data-back>‹ Back to the file</a><a href="mailto:bhavika.rathore175@gmail.com">bhavika.rathore175@gmail.com</a></p>
+      </footer>
+    </div>
+  </div></div>
+</article>
+
+<article class="cp" data-case="3" aria-label="Stylforge case study">
+  <div class="cpmedia" style="--zoom:1"><img src="img/sf-imac.jpg" alt="The Stylforge landing page on a desktop screen" /></div>
+  <a class="cpback" href="#" data-back>← Back to the file</a>
+  <div class="cpsheet"><div class="cs sf">
+    <aside class="cs-side">
+      <a class="bk" href="#" data-back>‹ Back to the file</a>
+      <small>Case study</small><strong>Stylforge</strong>
+      <nav class="secs" aria-label="In this case study"></nav>
+    </aside>
+    <div class="cs-main">
+      <header data-sec="About project">
+        <h1>Three audiences, stitched into one platform</h1>
+        <figure class="sf-pic sf-hero"><img src="img/sf/mark.jpg" width="1210" height="692" alt="The Stylforge mark, solid and dashed lines meeting at one point, over a blurred red photograph" /></figure>
+        <dl class="sf-about">
+          <div><dt>Task</dt><dd><p>Stylforge is a <em>B2B fashion platform</em> connecting designers, retailers and influencers through <em>trend-driven designs</em> and <em>AI-powered tools</em>. I worked on the initial look of the company as a whole, from the website to the brand document.</p><p>This is a case study of my internship at Stylforge, where I worked closely with the founding team to design the company's <em>first visual and digital presence</em>. It documents the creative process, design thinking and execution that shaped its early identity.</p></dd></div>
+          <div><dt>Solution</dt><dd><p>We combined <em>user-centred UX strategy</em> with a strong visual system: a responsive website, brand guidelines, intuitive user flows, and a <em>bold identity language</em> spanning logo, typography, colour and interface design.</p><p>Together, these positioned Stylforge as a trend-forward, data-driven B2B platform with a <em>clear brand narrative</em> aligned with its vision.</p></dd></div>
+          <div><dt>Services</dt><dd class="row"><span>User Interface</span><span>User Experience</span><span>Brand Identity</span><span>Logo Design</span></dd></div>
+          <div><dt>Duration</dt><dd class="row"><span>1.5 months</span></dd></div>
+        </dl>
+        <figure class="sf-pic "><video data-sfauto muted loop playsinline preload="none" poster="img/sf/collage.jpg" src="img/sf/collage.mp4" width="1400" height="894" aria-label="Screens from the Stylforge website stacking up one after another"></video></figure>
+        <figure class="sf-pic "><img loading="lazy" src="img/sf/imac.jpg" width="1800" height="1316" alt="The Stylforge landing page on a desktop computer" /></figure>
+        <figure class="sf-pic "><img loading="lazy" src="img/sf/wordmark.jpg" width="1936" height="518" alt="The Stylforge wordmark drawn as outlines, with its anchor points showing" /></figure>
+      </header>
+
+      <section data-sec="Overview">
+        <p class="lb">Overview</p>
+        <h2>About the client</h2>
+        <p>Stylforge is an apparel manufacturer developing a platform to distribute production-ready fashion collections to retail buyers while enabling collaborations with independent designers and influencers.</p>
+        <p>The project involved designing Stylforge's brand identity and a web platform concept that communicates its manufacturing capabilities while structuring how buyers discover and evaluate collections.</p>
+        <figure class="sf-pic "><img loading="lazy" src="img/sf/laptop.jpg" width="1800" height="1074" alt="The Stylforge website on a laptop in a dark room, with the Stylforge wordmark and seal" /></figure>
+      </section>
+
+      <section data-sec="Competitors">
+        <h2>Competitor analysis</h2>
+        <div class="sf-scroll"><table class="tbl sf-tbl"><thead><tr><th></th><th>Resleeve</th><th>Zoyd</th><th>Hongyu</th><th>Showroom B2B</th></tr></thead><tbody><tr class="g"><th scope="rowgroup" colspan="5">For buyers</th></tr><tr><td>Low MOQ and rapid sampling for quicker go-to-market</td><td><i class="n">No</i></td><td><i class="y">Yes</i></td><td><i class="y">Yes</i></td><td><i class="y">Yes</i></td></tr><tr><td>Custom inquiry channels for seamless communication</td><td><i class="n">No</i></td><td><i class="m">Maybe</i></td><td><i class="y">Yes</i></td><td><i class="y">Yes</i></td></tr><tr><td>Dedicated storefronts for design browsing and discovery</td><td><i class="n">No</i></td><td><i class="m">Maybe</i></td><td><i class="n">No</i></td><td><i class="y">Yes</i></td></tr><tr class="g"><th scope="rowgroup" colspan="5">For creators</th></tr><tr class=gap><td>Monetisation opportunities for designers and influencers</td><td><i class="n">No</i></td><td><i class="n">No</i></td><td><i class="n">No</i></td><td><i class="n">No</i></td></tr><tr><td>Personalised dashboards for contributors</td><td><i class="y">Yes</i></td><td><i class="m">Maybe</i></td><td><i class="n">No</i></td><td><i class="y">Yes</i></td></tr><tr><td>Integrated network of designers, influencers and retailers</td><td><i class="m">Maybe</i></td><td><i class="m">Maybe</i></td><td><i class="n">No</i></td><td><i class="m">Maybe</i></td></tr><tr><td>Design submission portal for creators to upload and manage work</td><td><i class="y">Yes</i></td><td><i class="n">No</i></td><td><i class="n">No</i></td><td><i class="n">No</i></td></tr><tr class="g"><th scope="rowgroup" colspan="5">AI and launch support</th></tr><tr class=gap><td>Brand launch support tailored for influencers</td><td><i class="n">No</i></td><td><i class="n">No</i></td><td><i class="n">No</i></td><td><i class="n">No</i></td></tr><tr><td>AI-powered design tools for sketch generation and moodboarding</td><td><i class="y">Yes</i></td><td><i class="m">Maybe</i></td><td><i class="n">No</i></td><td><i class="n">No</i></td></tr><tr><td>AI-driven customisation for retailers and brands</td><td><i class="y">Yes</i></td><td><i class="n">No</i></td><td><i class="n">No</i></td><td><i class="n">No</i></td></tr><tr><td>AI automation across workflows for enhanced efficiency</td><td><i class="m">Maybe</i></td><td><i class="y">Yes</i></td><td><i class="n">No</i></td><td><i class="m">Maybe</i></td></tr></tbody></table></div>
+        <p class="sf-note">No one in the scan offered creators a way to earn, or influencers support to launch.</p>
+      </section>
+
+      <section data-sec="Problem">
+        <p class="lb">Define</p>
+        <h2>Problem statement and solution</h2>
+        <p>Stylforge's business model depends on three groups participating in the same ecosystem: retail buyers, designers and influencers, all within Stylforge's manufacturing operations. However, there was no clear digital structure for presenting this relationship.</p>
+        <p>The challenge was to design a platform that supports <em>browsing like a fashion marketplace</em> while simultaneously communicating <em>operational reliability</em>.</p>
+        <div class="sf-needs">
+          <div><b>Retail buyers</b>needed clear production information (MOQ, sampling timelines, feasibility) to evaluate whether a design could realistically be manufactured.</div>
+          <div><b>Designers and influencers</b>needed to be visible and attributable, without confusing buyers about where collections originate.</div>
+          <div><b>Stylforge</b>needed to communicate manufacturing credibility, not just present itself as another fashion catalogue.</div>
+        </div>
+      </section>
+
+      <section data-sec="Stakeholders">
+        <div class="sf-wide" tabindex="0" role="region" aria-label="Stakeholder map"><figure class="sf-pic flat"><img loading="lazy" src="img/sf/stakeholders.jpg" width="1936" height="1284" alt="Stakeholder map. Primary: retailers, boutiques, brands, wholesalers. Secondary: in-house and independent designers, stylists, influencers, public figures, end shopper. Tertiary: team, suppliers, investors, manufacturer, X" /></figure></div>
+      </section>
+
+      <section data-sec="Sitemap">
+        <h2>Sitemap</h2>
+        <ul class="sf-map"><li><b>Home</b><span>Hero</span><span>Previous clients</span><span>User segments</span><span>Vision, mission</span><span>How we work</span><span>Store glimpse</span><span>Join beta</span></li><li><b>Storefront</b><span>Store redirect</span><span>Store preview</span><span>Customise</span><span>Why choose us</span></li><li><b>Store</b><span>Product</span><span>Sort</span><span>Filter</span><span>Collections</span></li><li><b>Product</b><span>Product info</span><span>Product images</span><span>Quantity</span><span>Size</span><span>Colour</span><span>Add to cart</span><span>Buy now</span></li><li><b>Beta</b><span>Benefits</span><span>Input fields</span><span>Banner</span></li><li><b>Login / sign up</b><span>Banner</span><span>Input fields</span><span>Sign up</span><span>Log in instead</span></li><li><b>Submit design</b><span>Input fields</span><span>Instructions</span><span>Fabric availability</span><span>Submit</span></li><li><b>Profile</b><span>Previous work</span><span>Notifications</span><span>Submit new design</span></li><li><b>Under construction</b><span>Message</span><span>Graphic</span><span>Redirect</span></li></ul>
+      </section>
+
+      <section data-sec="Landing page">
+        <h2>Landing page</h2>
+        <div class="sf-pair">
+          <figure><figcaption>Mobile</figcaption><img loading="lazy" src="img/sf/landing-phone.jpg" width="735" height="5700" alt="The full landing page on a phone" /></figure>
+          <figure><figcaption>Desktop</figcaption><img loading="lazy" src="img/sf/landing.jpg" width="1454" height="4436" alt="The full landing page on desktop" /></figure>
+        </div>
+        <h3>Where it started</h3>
+        <div class="sf-pair even">
+          <figure><figcaption>First draft 1</figcaption><img loading="lazy" src="img/sf/draft-1-full.jpg" width="1100" height="4323" alt="The full first draft of the landing page, with serif headlines and boxed sections" /></figure>
+          <figure><figcaption>First draft 1.1</figcaption><img loading="lazy" src="img/sf/draft-2-full.jpg" width="1100" height="4657" alt="The full second draft, with a larger staggered serif headline and overlapping cards" /></figure>
+        </div>
+      </section>
+
+      <section data-sec="Features">
+        <h2>Feature display</h2>
+        <div class="sf-ft"><h3>How we work</h3><div><p>This section presents Stylforge's core capabilities with clarity and impact. We distilled four key features into a bold, minimal layout.</p><p>High-contrast blocks with clean visual cues reflect the brand's brutalist edge while keeping the focus on function.</p></div></div>
+        <figure class="sf-pic "><img loading="lazy" src="img/sf/how.jpg" width="1560" height="1170" alt="The How we work section, with four steps beside a photo of a factory floor" /></figure>
+        <div class="sf-ft"><h3>Storefront</h3><div><p>Designed to showcase Stylforge's curated collections: in-house, designer-led and influencer-driven, each positioned as equally important but visually distinct.</p><p>The layout uses clean grids, bold labels and interactive dropdowns, while product previews paired with pricing and MOQ details ensure transparency.</p></div></div>
+        <figure class="sf-pic "><img loading="lazy" src="img/sf/store.jpg" width="1560" height="1170" alt="The Explore Our Storefront section, with product previews and three collection menus" /></figure>
+        <div class="sf-ft"><h3>User segments</h3><div><p>Introduces Stylforge's three primary audiences to the value the platform offers each, with bold headings and photos that tell a well-curated story.</p><p>Attention stays on one segment at a time, while still communicating the platform's reach and diversity.</p></div></div>
+        <figure class="sf-pic "><img loading="lazy" src="img/sf/segment-big.jpg" width="1800" height="1172" alt="The designers panel on a desktop: the word Design in huge coral letters above Create. Earn. Get Recognized." /></figure>
+        <figure class="sf-pic "><img loading="lazy" src="img/sf/segments.jpg" width="1400" height="501" alt="Three desktop screens, one each for retailers, influencers and designers" /></figure>
+        <div class="sf-ft"><h3>Join beta</h3><div><p>Invites early designers, retailers and influencers to join Stylforge's prelaunch phase and shape the platform's future. The banner heralds them as the future creators of the fashion industry.</p><p>A clean form, a bold call to action at the bottom and a storytelling banner communicate Stylforge's impact-driven style.</p></div></div>
+        <figure class="sf-pic "><img loading="lazy" src="img/sf/beta.jpg" width="1560" height="1170" alt="The beta page: The future of creation starts with you, above a three-field form" /></figure>
+        <div class="sf-ft"><h3>Customise with freedom</h3><div><p>Highlights Stylforge's AI-powered customisation tool, which lets users adapt any design through simple prompts.</p><p>A clean product image with a bold scissor icon gives instant visual context, while a mock input bar reinforces the interactive, tech-driven nature of the feature.</p></div></div>
+        <figure class="sf-pic "><img loading="lazy" src="img/sf/custom-big.jpg" width="1800" height="952" alt="The Customise with freedom screen on a phone: a blue shirt, a coral scissor icon and a prompt bar" /></figure>
+      </section>
+
+      <section data-sec="Storefront">
+        <h2>Storefront pages</h2>
+        <div class="sf-pair">
+          <figure><figcaption>Mobile</figcaption><img loading="lazy" src="img/sf/store-phone.jpg" width="735" height="5715" alt="The full storefront page on a phone" /></figure>
+          <figure><figcaption>Desktop, on its column grid</figcaption><img loading="lazy" src="img/sf/store-desktop.jpg" width="1100" height="2325" alt="The full storefront page on desktop with the layout grid showing: hero, products, customise with freedom and why choose us" /></figure>
+        </div>
+        <figure class="sf-pic "><img loading="lazy" src="img/sf/card.jpg" width="1210" height="692" alt="A dark Stylforge business card on black slats" /></figure>
+        <figure class="sf-pic "><video data-sfauto muted loop playsinline preload="none" poster="img/sf/logo-reel.jpg" src="img/sf/logo-reel.mp4" width="1400" height="788" aria-label="The Stylforge logo over changing photographs: a needle and thread, fabric, a workshop, mannequins, a clothes rail"></video></figure>
+      </section>
+
+      <section data-sec="Visual identity">
+        <p class="lb">Visual identity</p>
+        <h2>Defining the visual language</h2>
+        <p>The visual language draws from <em>digital brutalism</em>, using high contrast, bold typography and strict layouts to create a direct, visually assertive interface.</p>
+        <p>Rather than relying on the decorative aesthetics often seen in fashion websites, the system prioritises clear hierarchy and structured layouts that make browsing both efficient and engaging, encouraging users to explore further.</p>
+        <figure class="sf-pic flat"><img loading="lazy" src="img/sf/favicon.jpg" width="1936" height="753" alt="The mark as a favicon in a browser tab, and the mark on its construction grid" /></figure>
+        <p>The logo symbolises collaboration and originality, with intersecting lines converging at a central point: a hub for co-creation.</p>
+        <p>Its dynamic dotted strokes are a nod to the fashion industry, while straight lines reinforce a no-frills, precise and structured identity.</p>
+        <p class="lb sf-der">Logo form is derived from</p>
+        <div class="sf-logo">
+          <figure><img src="img/sf/stitch.svg" alt="" /><figcaption><b>Fashion</b>Stitch lines in the language of cloth, a nod to the minutiae at the heart of fashion.</figcaption></figure>
+          <figure><img src="img/sf/leaf.svg" alt="" /><figcaption><b>Growth</b>A leaf to reflect organic expansion, symbolising how creativity multiplies.</figcaption></figure>
+          <figure><img src="img/sf/lines.svg" alt="" /><figcaption><b>Collaboration</b>Diverging lines meeting at a single point: diverse stakeholders unite on one platform.</figcaption></figure>
+        </div>
+      </section>
+
+      <section data-sec="Colours">
+        <p class="lb">Visual identity</p>
+        <h2>Colours</h2>
+        <p>A high-contrast palette built around white, black and red establishes immediate visual impact.</p>
+        <figure class="sf-pic flat"><img loading="lazy" src="img/sf/colours.jpg" width="1800" height="826" alt="Three colour panels with photographs: red beads, white thread and dark folded fabric" /></figure>
+        <div class="sf-cl"><div><b>Peach Red</b>#FF6F61</div><div><b>Pearl White</b>#FAF9F7</div><div><b>Dark Grey</b>#1B1B1B</div></div>
+      </section>
+
+      <section data-sec="Design system">
+        <div class="sf-ds">
+          <h2>Design System</h2>
+          <p>Colours, typography and component inventory for the Stylforge website.</p>
+          <h3>Colours</h3>
+          <div class="chips sf-chips"><div><i style="background:#faf9f7"></i>Background<small>#FAF9F7</small></div><div><i style="background:#171717"></i>Ink<small>#171717</small></div><div><i style="background:#ff6f61"></i>Coral<small>#FF6F61</small></div><div><i style="background:#999"></i>Muted<small>#999999</small></div><div><i style="background:#dedede"></i>Line<small>#DEDEDE</small></div></div>
+          <h3>Typography</h3>
+          <div class="sf-aa"><div><b class="noh">Nohemi</b><small>Modern, clean and highly readable. Headlines, subtitles, buttons and brand wordmarks.</small><span class="noh">Aa</span></div><div style="font-family:Poppins,sans-serif"><b>Poppins</b><small>Geometric, contemporary and versatile. Body text, captions and labels.</small><span>Aa</span></div></div>
+          <div class="type">
+          <div><small><b>H1</b>Nohemi · 80 · Regular</small><span class="noh" style="font-size:clamp(44px,7vw,80px);line-height:1">Headline</span></div>
+          <div><small><b>H2</b>Nohemi · 50 · Medium</small><span class="noh" style="font-size:clamp(34px,5vw,50px);line-height:1;font-weight:500">Headline</span></div>
+          <div><small><b>S1</b>Nohemi · 28 · Regular</small><span class="noh" style="font-size:28px;line-height:1">Subtitle</span></div>
+          <div><small><b>B1</b>Poppins · 20 · Light</small><span style="font:300 20px/24px Poppins,sans-serif">Low minimums, fast sampling</span></div>
+          <div><small><b>Button</b>Poppins · 20 · SemiBold</small><span style="font:600 20px/20px Poppins,sans-serif">Go to store</span></div>
+        </div>
+          <h3>Component inventory</h3>
+          <img class="cmp" loading="lazy" src="img/sf/components.jpg" width="1500" height="502" alt="Components: the Stylforge logo and the navigation bar" />
+        </div>
+      </section>
+
+      <section data-sec="Thank you">
+        <figure class="sf-pic "><video data-sfauto muted loop playsinline preload="none" poster="img/sf/posters.jpg" src="img/sf/posters.mp4" width="1400" height="972" aria-label="Three posters changing on a wall: Stitch the future, Rip the past, Power the style"></video></figure>
+        <a href="mailto:bhavika.rathore175@gmail.com" class="sf-ty" aria-label="Thank you. Reach out by email"><figure class="sf-pic "><img loading="lazy" src="img/sf/thanks.jpg" width="1800" height="1273" alt="A lit sign on a wall reading Thank you, with a Reach Out button" /></figure></a>
+        <p class="sf-fl"><a href="https://www.figma.com/proto/QPurmYWdVfrHe37IzG6LpR/Stylforge-Case-Study?node-id=0-13&amp;p=f&amp;viewport=619%2C163%2C0.03&amp;t=ImZoMBdyZelUsp8y-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=0%3A1" target="_blank" rel="noopener noreferrer">See the full Figma file ↗</a></p>
+      </section>
+
+      <footer class="more">
+        <p class="lb">See more</p>
+        <a class="nx" href="#taco-bell"><img src="img/tb/new-3.jpg" alt="The redesigned Taco Bell home screen" style="height:120px;object-fit:cover;object-position:50% 30%" /><span><b>Taco Bell →</b><span>The Taco Bell India app gets its flavour back.</span></span></a>
+        <p class="end"><a href="#" data-back>‹ Back to the file</a><a href="mailto:bhavika.rathore175@gmail.com">bhavika.rathore175@gmail.com</a></p>
+      </footer>
+    </div>
+  </div></div>
+</article>
+
+<nav class="tabbar" id="tabbar" aria-label="Sections">
+  <button type="button" class="on" data-tab="work">Work</button><button type="button" data-tab="play">Play</button><button type="button" data-tab="about">About</button><a href="https://drive.google.com/file/d/1sJP7hzCwSzRk9RaClSENRd0o0TWRFrei/view?usp=drive_link" target="_blank" rel="noopener noreferrer">Résumé</a>
+</nav>
+
+<script>
+const TB = "https://www.figma.com/proto/yJVXk6MAP0MomFqN5kwxaD/Untitled?node-id=1-1560&viewport=550%2C179%2C0.21&t=TAxdq9gObdi8Unql-1&scaling=min-zoom&content-scaling=fixed&page-id=0%3A1";
+const img = (src, alt) => `<img src="img/${src}" alt="${alt}" />`;
+const vid = (src, alt, poster) => `<video src="img/${src}" ${poster ? `poster="img/${poster}"` : ""} autoplay muted loop playsinline aria-label="${alt}"></video>`;
+const at = (l, t, r, w) => `left:${l}px;top:${t}px;--r:${r}deg;${w ? `width:${w}px;` : ""}`;
+
+// each case is its own pile; positions differ because the work differs
+const CASES = [
+  { no: "01", name: "PlaySuper", meta: "Internship · rewards store", kind: "Internship · Product design · 2026", stamp: "Internship",
+    line: "A rewards store that lives inside mobile games.", result: null, cta: null,
+    pile: (c) => `
+      <figure class="print" style="${at(640, 322, 1.4, 500)}"><img class="tp r" src="img/tape-masking.png" alt="" />${img("ps-home.jpg", "A cooking game's home screen with the PlaySuper store placed in it")}</figure>
+      <figure class="print sm" style="${at(958, 486, -5, 178)}">${img("ps-shop.jpg", "The PlaySuper in-game shop")}</figure>
+      ${label(c, 878, 34, 2)}
+      <p class="strip" style="${at(870, 142, -1.2)}">${c.line}</p>
+      ${flag(c, 884, 198, 1.5)}${open(c, 874, 258, -2)}
+      <div class="stamp" style="${at(1000, 296, -8)}">${c.stamp}</div>` },
+  { no: "02", name: "Taco Bell", meta: "Concept · app redesign", kind: "Concept · App redesign · 2026", stamp: "Concept",
+    line: "Taco Bell owns the craving, but not the customer.", result: "six setup screens, gone", cta: "#taco-bell",
+    pile: (c) => `
+      <figure class="print" style="${at(748, 318, -1.8, 386)}"><img class="tp" src="img/tape-masking.png" alt="" />${vid("tb-loop.mp4", "The redesigned Taco Bell ordering app in motion", "tb-phones.jpg")}</figure>
+      <p class="strip" style="${at(872, 40, 1.5)}">${c.line}</p>
+      ${label(c, 866, 118, -2)}
+      ${flag(c, 874, 230, -1.5)}
+      <div class="stamp" style="${at(632, 366, 8)}">${c.stamp}</div>
+      ${open(c, 624, 540, 3)}` },
+  { no: "03", name: "Billi", meta: "Competition · top 6", kind: "Cvent BeyondPixels · Top 6 · 2026", stamp: "Top 6",
+    line: "An AI guide for a city that rearranges itself every night.", result: "shortlisted, top 6 teams", cta: "#billi",
+    pile: (c) => `
+      <figure class="print" style="${at(626, 334, -1.2, 426)}"><img class="tp" src="img/tape-masking.png" alt="" />${img("billi-board.jpg", "A frame from the Billi film: a route across a city map made of coloured tiles")}</figure>
+      <figure class="print sm tall" style="${at(1022, 306, 5, 118)}">${img("billi-phone.png", "The Billi app's home screen")}</figure>
+      ${label(c, 874, 30, 1.5)}
+      ${flag(c, 880, 136, -2)}
+      <p class="strip" style="${at(868, 190, 1)}">${c.line}</p>
+      <div class="stamp" style="${at(900, 262, -6)}">${c.stamp}</div>
+      ${open(c, 690, 574, -1.5)}` },
+  { no: "04", name: "Stylforge", meta: "UX, branding · 2025", kind: "UX and branding · 2025", stamp: "Internship",
+    line: "Brand and website for a B2B fashion platform.", result: null, cta: "#stylforge",
+    pile: (c) => `
+      <figure class="print" style="${at(786, 316, 2, 356)}"><img class="tp r" src="img/tape-masking.png" alt="" />${img("sf-imac.jpg", "The Stylforge landing page on a desktop screen")}</figure>
+      <figure class="print sm" style="${at(628, 404, -4, 196)}">${vid("sf-loop.mp4", "The Stylforge site in motion")}</figure>
+      ${label(c, 870, 44, -1.5)}
+      <p class="strip" style="${at(872, 150, 1.2)}">${c.line}</p>
+      ${open(c, 876, 226, -1)}
+      <div class="stamp" style="${at(628, 336, 5)}">${c.stamp}</div>` },
+  { no: "05", name: "+ play", meta: "", kind: "Illustrations · experiments · one-shots", stamp: "For fun", play: true,
+    line: "A small 3D island at dusk, with live sound. Built in code.", result: "this file is built in code too", cta: "https://big-b-rat.github.io/lantern-hollow/", ctaLabel: "Play Lantern Hollow ↗",
+    pile: (c) => `
+      <figure class="print" style="${at(632, 330, -1.5, 404)}"><img class="tp" src="img/tape-masking.png" alt="" />${vid("play-lantern.mp4", "Lantern Hollow being played", "play-lantern.jpg")}</figure>
+      <figure class="print sm" style="${at(918, 442, 4, 222)}">${img("play-dtu.jpg", "DTU Portfolios, a live placement site")}</figure>
+      ${label({ ...c, name: "Play" }, 876, 36, 2)}
+      <p class="strip" style="${at(868, 144, -1)}">${c.line}</p>
+      ${open(c, 872, 222, 1.5)}
+      <div class="stamp" style="${at(1010, 280, -7)}">${c.stamp}</div>
+      ${flag(c, 862, 590, -1, "also")}` },
+];
+function label(c, l, t, r) { return `<div class="label" style="${at(l, t, r)}"><span class="top caps"><span>${c.play ? "Also in this file" : "Case No. " + c.no}</span><span>BR·27</span></span><span class="nm">${c.name}</span><span class="mt caps">${c.kind}</span></div>`; }
+function flag(c, l, t, r, word = "what changed") { return `<p class="flag" style="${at(l, t, r)}"><small>${word}</small>${c.result || "your number here"}</p>`; }
+function open(c, l, t, r) { return c.cta ? `<a class="dymo" style="${at(l, t, r)}" href="${c.cta}" ${c.cta[0] === "#" ? "" : 'target="_blank" rel="noopener noreferrer"'}>${c.ctaLabel || "Open the case file →"}</a>` : `<span class="dymo off" style="${at(l, t, r)}">Case file on its way</span>`; }
+
+const rows = document.getElementById("rows"), cases = document.getElementById("cases"), hint = document.getElementById("hint");
+CASES.forEach((c, i) => {
+  rows.insertAdjacentHTML("beforeend", `<button type="button" class="${c.play ? "pl" : ""}" data-i="${i}"><span class="ln"><span>${c.name}</span><i>${c.no}</i></span>${c.meta ? `<span class="mt caps">${c.meta}</span>` : ""}</button>`);
+  cases.insertAdjacentHTML("beforeend", `<section class="case" data-i="${i}" aria-label="${c.name}">${c.pile(c)}</section>`);
+  hint.insertAdjacentHTML("beforeend", `<button type="button" data-i="${i}" aria-label="Go to ${c.name}">${c.no}</button>`);
+  const nm = c.play ? "Play" : c.name;
+  document.getElementById("navtabs").insertAdjacentHTML("beforeend", `<button type="button" data-i="${i}"><b>${c.no}</b>${nm}</button>`);
+  document.getElementById("navflags").insertAdjacentHTML("beforeend", `<button type="button" data-i="${i}" aria-label="${nm}">${c.no}</button>`);
+  document.getElementById("navtape").insertAdjacentHTML("beforeend", `<button type="button" data-i="${i}">${nm}</button>`);
+});
+document.querySelectorAll(".case > *").forEach((el, k) => { el.style.setProperty("--ox", (40 + (k % 3) * 30) + "px"); el.style.setProperty("--oy", ((k % 2) ? -14 : 12) + "px"); });
+
+const root = document.documentElement, scroller = document.getElementById("scroll");
+const wide = () => innerWidth > 860;
+function fit() { const padW = document.body.dataset.nav === "flags" ? 150 : 40; root.style.setProperty("--s", wide() ? Math.max(.5, Math.min(1.25, (innerWidth - padW) / 1180, (innerHeight - 96) / 700)).toFixed(4) : 1); }
+function setNav(n) { document.body.dataset.nav = n; document.querySelectorAll(".switch button[data-nav]").forEach((b) => b.classList.toggle("cur", b.dataset.nav === n)); fit(); }
+document.getElementById("switch").addEventListener("click", (e) => { const b = e.target.closest("button[data-nav]"); if (b) setNav(b.dataset.nav); });
+let cur = -1;
+function show(i) { if (i === cur) return; cur = i;
+  document.querySelectorAll(".case").forEach((el) => el.classList.toggle("on", !wide() || +el.dataset.i === i));
+  document.querySelectorAll("[data-i]").forEach((el) => { if (el.tagName === "BUTTON") el.classList.toggle("on", +el.dataset.i === i); });
+  document.querySelectorAll(".case video").forEach((v) => { const on = !wide() || +v.closest(".case").dataset.i === i; on ? v.play().catch(() => {}) : v.pause(); }); }
+function onScroll() { if (inCase || document.body.classList.contains("incase")) return track(); if (!wide()) return show(0); const max = scroller.offsetHeight - innerHeight; const p = Math.min(.9999, Math.max(0, scrollY / max)); show(Math.floor(p * CASES.length)); }
+function go(i) { if (!wide()) return document.querySelector(`.case[data-i="${i}"]`).scrollIntoView({ behavior: "smooth", block: "start" }); const max = scroller.offsetHeight - innerHeight; scrollTo({ top: (i + .5) / CASES.length * max, behavior: "smooth" }); }
+document.addEventListener("click", (e) => { const b = e.target.closest("button[data-i]"); if (b) go(+b.dataset.i); });
+// case pages: each has its own address and opens in the same tab; back returns to the same place in the file
+const ROUTES = { "taco-bell": 1, "billi": 2, "stylforge": 3 };
+const stage = document.querySelector(".stage"), folder = document.querySelector(".folder");
+const calm = matchMedia("(prefers-reduced-motion: reduce)"), EASE = "cubic-bezier(.3,.7,.2,1)";
+const S = () => parseFloat(getComputedStyle(root).getPropertyValue("--s")) || 1;
+const posOf = (i) => (i + .5) / CASES.length * (scroller.offsetHeight - innerHeight);
+// each case has its own page; only the open one is shown
+const PAGES = {};
+document.querySelectorAll(".cp").forEach((el) => { const secs = [...el.querySelectorAll("[data-sec]")], nav = el.querySelector(".secs");
+  secs.forEach((x) => nav.insertAdjacentHTML("beforeend", `<button type="button">${x.dataset.sec}</button>`));
+  const btns = [...nav.querySelectorAll("button")];
+  btns.forEach((b, j) => b.addEventListener("click", () => j ? secs[j].scrollIntoView({ behavior: calm.matches ? "auto" : "smooth", block: "start" }) : scrollTo({ top: 0, behavior: calm.matches ? "auto" : "smooth" })));
+  PAGES[el.dataset.case] = { el, secs, btns }; });
+let cp, secs, secBtns;
+function usePage(i) { document.querySelectorAll(".cp").forEach((el) => { el.classList.toggle("cur", el.dataset.case == i); if (el.dataset.case != i) el.querySelectorAll("video").forEach((v) => v.pause()); }); ({ el: cp, secs, btns: secBtns } = PAGES[i]); }
+usePage(1);
+let inCase = false, fromFile = false, savedY = null, openI = 1;
+history.scrollRestoration = "manual";
+function track() { cp.classList.toggle("scrolled", scrollY > innerHeight * .5); let k = 0; secs.forEach((el, j) => { if (el.getBoundingClientRect().top < innerHeight * .42) k = j; }); secBtns.forEach((b, j) => b.classList.toggle("on", j === k)); }
+const spot = (el) => { const b = el.getBoundingClientRect(); return { cx: b.left + b.width / 2, cy: b.top + b.height / 2, w: el.offsetWidth * S(), r: parseFloat(el.style.getPropertyValue("--r")) || 0 }; };
+// spring-shaped easing, so a thing overshoots a little and settles instead of gliding to a stop
+const spring = (z, w, n = 36) => "linear(" + Array.from({ length: n + 1 }, (_, i) => { const t = i / n, wd = w * Math.sqrt(1 - z * z); return (i === n ? 1 : 1 - Math.exp(-z * w * t) * (Math.cos(wd * t) + z * w / wd * Math.sin(wd * t))).toFixed(4); }).join(",") + ")";
+const SOFT = spring(.8, 9), IN = 1050, OUT = 900;
+let live = [], after = null, raised = null;
+const run = (el, frames, opt) => { const a = el.animate(frames, opt); live.push(a); return a; };
+function stopFx() { live.forEach((a) => a.cancel()); live = []; if (raised) raised.style.zIndex = ""; raised = null; folder.style.willChange = ""; document.body.classList.remove("leaving"); const f = after; after = null; if (f) f(); }
+// One move, both ways: you look closer at the print until the picture is the whole screen, and step back to leave.
+// Nothing fades and nothing is swapped for a different object: the file is scaled, turned level and moved as one
+// rigid thing so the print's picture lands exactly on the case page's full-screen picture.
+function zoomFrames(i) { const src = document.querySelector(`.case[data-i="${i}"] .print:not(.sm)`), pic = src.querySelector("video, img:not(.tp)");
+  const s = S(), W = document.documentElement.clientWidth, H = innerHeight, f = folder.getBoundingClientRect(), b = pic.getBoundingClientRect();
+  const C = { x: f.left + f.width / 2, y: f.top + f.height / 2 }, cs = { x: b.left + b.width / 2, y: b.top + b.height / 2 }, r = parseFloat(src.style.getPropertyValue("--r")) || 0;
+  const z = parseFloat(getComputedStyle(cp.querySelector(".cpmedia")).getPropertyValue("--zoom")) || 1, ar = pic.offsetWidth / pic.offsetHeight, cover = Math.max(W, H * ar);
+  const K = cover * z / (pic.offsetWidth * s), ct = { x: W / 2, y: H - z * H / 2 }, vx = cs.x - C.x, vy = cs.y - C.y, out = [], n = 32;
+  for (let q = 0; q <= n; q++) { const t = q / n, e = t < .5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2, k = Math.pow(K, e), lin = (k - 1) / (K - 1), rot = -r * lin, a = rot * Math.PI / 180;
+    const cx = cs.x + (ct.x - cs.x) * lin, cy = cs.y + (ct.y - cs.y) * lin, dx = cx - C.x - k * (vx * Math.cos(a) - vy * Math.sin(a)), dy = cy - C.y - k * (vx * Math.sin(a) + vy * Math.cos(a));
+    out.push({ transform: `translate(${dx.toFixed(2)}px, ${dy.toFixed(2)}px) rotate(${rot.toFixed(3)}deg) scale(${(s * k).toFixed(5)})` }); }
+  return { src, out }; }
+// only what lies on top of the print clears out of its way; everything else simply leaves the frame as you get closer
+function sameFrame(to, from, then) { let done = false; const go = () => { if (done) return; done = true; if (to) to.removeEventListener("seeked", go); then(); };
+  if (!from || !to) return go(); to.pause(); to.addEventListener("seeked", go); setTimeout(go, 450); try { to.currentTime = from.currentTime; } catch (e) { go(); } }
+const extras = (i, src) => { const p = src.getBoundingClientRect(); return [...document.querySelectorAll(`.case[data-i="${i}"] > *`)].filter((el) => { if (el === src) return false; const b = el.getBoundingClientRect(); return b.left < p.right && b.right > p.left && b.top < p.bottom && b.bottom > p.top; }).concat([...document.querySelectorAll(".hint, .switch")]); };
+function openCase(i, animate) { if (inCase) return i === openI ? undefined : swapCase(i); stopFx(); usePage(i);
+  const move = animate && wide() && !calm.matches && cur === i, sheet = cp.querySelector(".cpsheet"), hv = cp.querySelector(".cpmedia video");
+  const z = move ? zoomFrames(i) : null, sv = z && z.src.querySelector("video");
+  savedY = animate ? scrollY : null; fromFile = animate; inCase = true; openI = i;
+  document.body.classList.add("incase"); if (move) document.body.classList.add("leaving");
+  scrollTo(0, 0); track(); if (!move && hv) hv.play().catch(() => {});
+  document.getElementById("tabbar").querySelectorAll("button").forEach((b) => b.classList.toggle("on", b.dataset.tab === "work"));
+  if (calm.matches) return;
+  if (!move) return void sheet.animate([{ transform: "translateY(40vh)" }, { transform: "translateY(0)" }], { duration: 700, easing: SOFT, fill: "backwards" });
+  raised = z.src; raised.style.zIndex = 9; folder.style.willChange = "transform";
+  extras(i, z.src).forEach((el) => run(el, [{ opacity: 1 }, { opacity: 0 }], { duration: 220, easing: "ease-out", fill: "forwards" }));
+  const drv = run(folder, z.out, { duration: IN, easing: "linear", fill: "forwards" }), mine = live;
+  const back = cp.querySelector(".cpback"), hold = [sheet.animate([{ transform: "translateY(46vh)" }, { transform: "translateY(46vh)" }], { duration: 1, fill: "forwards" }), back.animate([{ opacity: 0 }, { opacity: 0 }], { duration: 1, fill: "forwards" })];
+  after = () => { document.querySelectorAll(".case video").forEach((v) => v.pause()); hold.forEach((a) => a.cancel()); if (hv) hv.play().catch(() => {}); };
+  // the picture you zoomed into and the page's own picture are two elements: change over only when both show the same frame
+  const synced = new Promise((ok) => setTimeout(() => { if (live !== mine) return ok(); if (sv) sv.pause(); sameFrame(hv, sv, ok); }, IN * .7));
+  Promise.all([drv.finished, synced]).then(() => { if (live !== mine) return; stopFx();
+    (() => {
+      sheet.animate([{ transform: "translateY(46vh)" }, { transform: "translateY(0)" }], { duration: 800, easing: SOFT, fill: "backwards" });
+      back.animate([{ opacity: 0, transform: "translateX(-40px) rotate(-2deg)" }, { opacity: 1, transform: "translateX(0) rotate(-2deg)" }], { duration: 420, delay: 300, easing: SOFT, fill: "backwards" }); })(); }).catch(() => {});
+}
+// going from one case straight to another, without passing through the file
+function swapCase(i) { stopFx(); usePage(i); openI = i; savedY = null; fromFile = false; cur = -1; scrollTo(0, 0); track();
+  const hv = cp.querySelector(".cpmedia video"); if (hv) hv.play().catch(() => {});
+  if (!calm.matches) cp.querySelector(".cpsheet").animate([{ transform: "translateY(40vh)" }, { transform: "translateY(0)" }], { duration: 700, easing: SOFT, fill: "backwards" }); }
+function closeCase(to) { if (!inCase) return; stopFx(); inCase = false;
+  const i = to != null ? to : openI, move = wide() && !calm.matches && i === openI, sheet = cp.querySelector(".cpsheet"), hv = cp.querySelector(".cpmedia video");
+  const land = () => { document.body.classList.remove("incase"); cp.querySelectorAll("video").forEach((v) => v.pause()); sheet.getAnimations().forEach((a) => a.cancel()); fit();
+    if (wide()) scrollTo(0, to == null && savedY != null ? savedY : posOf(i)); else document.querySelector(`.case[data-i="${i}"]`).scrollIntoView({ block: "start" });
+    cur = -1; onScroll(); };
+  if (!move) return land();
+  after = land; cp.classList.remove("scrolled");
+  const down = run(sheet, [{ transform: "translateY(0)" }, { transform: `translateY(${innerHeight}px)` }], { duration: 360, easing: "cubic-bezier(.5,0,.85,.45)", fill: "forwards" }), mine = live;
+  run(cp.querySelector(".cpback"), [{ opacity: 1 }, { opacity: 0 }], { duration: 200, fill: "forwards" });
+  const sv = document.querySelector(`.case[data-i="${i}"] .print:not(.sm) video`), ready = new Promise((ok) => { if (hv) hv.pause(); sameFrame(sv, hv, ok); });
+  Promise.all([down.finished, ready]).then(() => { if (live !== mine) return;
+    show(i); if (sv) sv.pause(); document.body.classList.add("leaving"); const z = zoomFrames(i);
+    raised = z.src; raised.style.zIndex = 9; folder.style.willChange = "transform";
+    extras(i, z.src).forEach((el) => run(el, [{ opacity: 0 }, { opacity: 0, offset: .7 }, { opacity: 1 }], { duration: OUT, fill: "backwards" }));
+    run(folder, z.out.reverse(), { duration: OUT, easing: "linear", fill: "both" }).finished.then(() => { if (live === mine) stopFx(); }).catch(() => {});
+  }).catch(() => {});
+}
+// case page: blocks arrive as you reach them, and the onboarding rows drift
+document.querySelectorAll(".cs-main header > :not(.hero3), .cs-main section > *, .cs-main .more").forEach((el) => el.classList.add("rv"));
+const seen = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("vis"); seen.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px" });
+document.querySelectorAll(".rv").forEach((el) => seen.observe(el));
+document.querySelectorAll(".shot.reel .row").forEach((row) => { row.innerHTML += row.innerHTML; row.parentNode.style.setProperty("--t", row.children.length * 3.2 + "s"); row.parentNode.classList.add("go"); });
+// Billi: the walkthrough says what it is showing, the phone can go live, and clips play when they are on screen
+(() => {
+  const st = document.querySelector(".bz-top"); if (!st) return;
+  const v = st.querySelector("video"), scr = st.querySelector(".bz-scr"), now = st.querySelector(".bz-now"), caps = JSON.parse(st.dataset.caps), liveB = st.querySelector("[data-bz=live]"), main = st.closest(".cs-main");
+  let frame = null, raf = 0, shown = -1;
+  const tick = () => { const t = v.currentTime, d = v.duration || 29.4; let k = 0; caps.forEach((c, i) => { if (t >= c[0]) k = i; });
+    if (k !== shown) { shown = k; now.querySelector("b").textContent = caps[k][1]; now.querySelector("span").textContent = caps[k][2]; }
+    now.style.setProperty("--p", (t / d).toFixed(3)); };
+  const loop = () => { tick(); raf = v.paused ? 0 : requestAnimationFrame(loop); };
+  v.addEventListener("play", () => { if (!raf) loop(); }); tick();
+  const setLive = (on) => { if (on === !!frame) return;
+    if (on) { v.pause(); frame = document.createElement("iframe"); frame.src = "proto/embed.html"; frame.title = "The Siren prototype, live"; frame.setAttribute("sandbox", "allow-scripts"); frame.style.borderRadius = scr.clientWidth * .856 * 47 / 359.5 + "px"; scr.appendChild(frame);
+      now.querySelector("b").textContent = "Live"; now.querySelector("span").textContent = "This is the prototype itself. Tap anything."; shown = -1; }
+    else { frame.remove(); frame = null; v.play().catch(() => {}); }
+    liveB.textContent = on ? "Back to the walkthrough" : "Tap through it yourself"; };
+  liveB.addEventListener("click", () => setLive(!frame));
+  main.querySelector("[data-bz=film]").addEventListener("click", () => { const f = main.querySelector(".film video"); f.scrollIntoView({ behavior: "smooth", block: "center" }); f.play().catch(() => {}); });
+  const io = new IntersectionObserver((es) => es.forEach((e) => { const x = e.target; if (!e.isIntersecting) x.pause(); else if (!(x === v && frame)) x.play().catch(() => {}); }), { threshold: .4 });
+  main.querySelectorAll("video[data-auto]").forEach((x) => io.observe(x));
+})();
+// Stylforge: the clips play only while they are on screen
+(() => {
+  const io = new IntersectionObserver((es) => es.forEach((e) => { e.isIntersecting && !calm.matches ? e.target.play().catch(() => {}) : e.target.pause(); }), { threshold: .25 });
+  document.querySelectorAll("video[data-sfauto]").forEach((v) => io.observe(v));
+})();
+let pendingTo = null;
+function leave(to) { if (!inCase) return; if (fromFile && to == null) return history.back();
+  // a case opened from the desk's open file goes back to the desk, where the file is still open
+  let desk = false; try { desk = !!sessionStorage.getItem("deskCase") && history.length > 1; sessionStorage.removeItem("deskCase"); } catch (e) {}
+  if (desk && to == null) { try { sessionStorage.setItem("deskOpen", "1"); } catch (e) {} return history.back(); } try { history.pushState(null, "", location.pathname + location.search); closeCase(to); } catch (e) { pendingTo = to; location.hash = ""; } }
+function route(animate) { const h = location.hash.slice(1); if (h in ROUTES) openCase(ROUTES[h], animate); else closeCase(pendingTo); pendingTo = null; }
+addEventListener("hashchange", () => route(true));
+document.querySelectorAll(".cp").forEach((el) => el.addEventListener("click", (e) => { const a = e.target.closest("[data-back], [data-goto]"); if (!a) return; e.preventDefault(); leave(a.dataset.goto != null ? +a.dataset.goto : null); }));
+document.getElementById("tabbar").addEventListener("click", (e) => { const b = e.target.closest("button[data-tab]"); if (!b) return; const t = b.dataset.tab;
+  if (inCase) leave(t === "play" ? 4 : t === "about" ? 0 : null);
+  if (t === "about") scrollTo({ top: 0 }); else if (t === "play") go(4); else if (!inCase && t === "work") document.querySelector(".index").scrollIntoView({ block: "start" }); });
+addEventListener("scroll", onScroll, { passive: true }); addEventListener("resize", () => { fit(); cur = -1; onScroll(); });
+setNav(["tabs", "flags", "tape"].includes(location.hash.slice(1)) ? location.hash.slice(1) : "dots"); onScroll(); route(false);
+// LOADING. Wait for what is on the first screen (decoded, not just downloaded) and the fonts; the rest loads as you scroll.
+{ const first = [...document.querySelectorAll("img")].filter((im) => im.loading !== "lazy" && im.getClientRects().length && im.getBoundingClientRect().top < innerHeight * 1.4);
+  const bg = matchMedia("(max-width: 860px)").matches ? ["img/kraft.jpg", "img/desk/wood.webp"] : ["img/kraft-file.jpg", "img/desk/wood.jpg"];
+  const waits = first.map((im) => CaseLoader.element(im)).concat(bg.map((u) => CaseLoader.image(u)))
+    .concat(document.fonts ? ['500 30px "IBM Plex Serif"', '40px "Reenie Beanie"', '600 12px "Albert Sans"'].map((f) => CaseLoader.add(document.fonts.load(f))) : []);
+  Promise.race([Promise.all(waits), new Promise((res) => setTimeout(res, 15000))]).then(() => CaseLoader.finish(1300));
+}
+</script>
+</body>
+</html>
