@@ -317,27 +317,34 @@ body.leaving .folder { filter: none; }
 .bz-end { display: grid; grid-template-columns: auto 1fr; gap: 34px; align-items: center; background: var(--pur); color: #fff; border-radius: 22px; padding: 38px 40px; }
 .bz-end b { font-family: "Albert Sans", sans-serif; font-weight: 700; font-size: 112px; line-height: .86; letter-spacing: -.05em; color: var(--lime); white-space: nowrap; }
 .bz-end p { margin: 0; font-family: "IBM Plex Serif", serif; font-size: 23px; line-height: 1.25; max-width: none; } .bz-end span { display: block; font-family: "Albert Sans", sans-serif; font-size: 14.5px; line-height: 1.5; opacity: .82; margin-top: 12px; }
-/* Stylforge: coral on cream and ink, dashed like a stitch line */
+/* Stylforge: the original presentation, black and wide, coral for what matters */
 @font-face { font-family: "Nohemi"; src: url(fonts/nohemi-light.woff2) format("woff2"); font-weight: 300; font-display: swap; }
 @font-face { font-family: "Nohemi"; src: url(fonts/nohemi-regular.woff2) format("woff2"); font-weight: 400 500; font-display: swap; }
 @font-face { font-family: "Nohemi"; src: url(fonts/nohemi-bold.woff2) format("woff2"); font-weight: 700; font-display: swap; }
 .noh { font-family: "Nohemi", "Albert Sans", sans-serif; }
-.cs.sf { --pur: #c23a2c; --coral: #ff6f61; --ink2: #171717; }
-.cs.sf h1 { font-family: "Nohemi", "Albert Sans", sans-serif; font-size: 58px; line-height: 1; letter-spacing: -.02em; margin-bottom: 18px; max-width: 11em; }
-.sf-pic { margin: 22px 0 0; border-radius: 14px; overflow: hidden; background: #111; } .sf-pic img, .sf-pic video { width: 100%; height: auto; } .sf-pic + .sf-pic { margin-top: 12px; } .sf-hero { margin-top: 40px; }
-.sf-needs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 26px; } .sf-needs div { border: 1.5px dashed #b9b2a7; border-radius: 4px; padding: 20px 18px 22px; font-size: 14.5px; line-height: 1.45; } .sf-needs div:first-child { border-color: var(--coral); }
-.sf-needs b { display: block; font-size: 17px; line-height: 1.25; margin-bottom: 8px; }
-.sf-tbl i { display: inline-block; font-style: normal; min-width: 58px; padding: 3px 8px 2px; font-size: 12px; border: 1px solid transparent; } .sf-tbl .y { background: var(--ink2); color: #fff; } .sf-tbl .m { background: #ded9cf; } .sf-tbl .n { border-color: #cfc9be; color: var(--mut); }
-.sf-tbl .g th { text-align: left; padding: 24px 0 8px; } .sf-tbl .gap td { background: #ffe1dc; font-weight: 600; } .sf-tbl .gap td:first-child { box-shadow: -10px 0 0 #ffe1dc; } .sf-tbl .gap .n { border-color: var(--pur); color: var(--pur); background: #fff; }
-.sf-tiers { display: grid; gap: 8px; margin-top: 26px; } .sf-tiers div { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 16px 18px; border: 1.5px dashed #b9b2a7; border-radius: 4px; font-size: 14px; }
-.sf-tiers b { flex: 0 0 104px; font-size: 9.5px; letter-spacing: .1em; text-transform: uppercase; font-weight: 600; } .sf-tiers span { background: #fff; padding: 6px 12px 5px; } .sf-tiers .t1 { background: var(--coral); border-color: var(--coral); } .sf-tiers .t1 .big1 { background: var(--ink2); color: #fff; font-weight: 600; } .sf-tiers .t3 { color: var(--mut); }
-.sf-map { list-style: none; margin: 26px 0 0; padding: 26px 24px 28px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 32px 16px; background: var(--ink2); color: #fff; border-radius: 14px; font-size: 12.5px; line-height: 1.3; } .sf-map b { display: block; font-size: 13.5px; font-weight: 600; color: var(--coral); margin-bottom: 8px; } .sf-map span { display: block; padding: 4px 0 4px 10px; border-left: 1px dashed rgba(255,255,255,.35); color: rgba(255,255,255,.82); }
-.sf-evo { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 12px; margin-top: 26px; font-size: 14px; } .sf-evo figure { margin: 0; } .sf-evo .fin { grid-column: 1 / -1; } .sf-evo img { width: 100%; height: auto; border-radius: 8px; box-shadow: 0 0 0 1px #ddd7cc; } .sf-evo .fin img { box-shadow: 0 0 0 2px var(--coral); border-radius: 12px; } .sf-evo figcaption { margin-top: 10px; } .sf-evo b { margin-right: 8px; }
-.sf-tabs { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 14px; } .sf-tabs button { border: 1.5px solid var(--ink2); padding: 9px 14px 8px; font-size: 13.5px; font-weight: 600; } .sf-tabs button[aria-pressed="true"] { background: var(--coral); box-shadow: 3px 3px 0 var(--ink2); }
-.sf-win { height: min(620px, 74vh); overflow-y: auto; background: #e4dfd6; border-radius: 12px; box-shadow: 0 0 0 1px #d5cfc4; } .sf-win img { width: 100%; height: auto; margin: 0 auto; } .sf-win.ph img { width: 340px; max-width: 100%; }
-.sf-logo { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 26px; padding: 40px 26px 32px; background: #0c0c0c; color: #fff; border-radius: 14px; text-align: center; font-size: 13px; line-height: 1.4; } .sf-logo figure { margin: 0; } .sf-logo img { height: 130px; width: auto; margin: 0 auto 22px; } .sf-logo figcaption { color: rgba(255,255,255,.72); } .sf-logo b { display: block; font-family: "Nohemi", sans-serif; font-weight: 400; font-size: 24px; line-height: 1.2; color: #fff; margin-bottom: 6px; }
-.sf-chips { grid-template-columns: repeat(5, 1fr); }
-.sf-end { background: var(--coral); color: var(--ink2); padding: 36px 38px; border-radius: 14px; } .cs .sf-end p { font-family: "Nohemi", sans-serif; font-size: 30px; line-height: 1.15; max-width: 21em; margin: 0 0 24px; } .sf-end ul { list-style: none; margin: 0 0 28px; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0 24px; } .sf-end li { border-top: 1.5px dashed var(--ink2); padding: 10px 0; font-weight: 600; } .sf-end a { display: inline-block; background: #fff; box-shadow: 4px 4px 0 var(--ink2); padding: 11px 18px 10px; font-weight: 600; font-size: 14.5px; } .sf-end a:hover { transform: translate(2px, 2px); box-shadow: 2px 2px 0 var(--ink2); }
+.cpsheet:has(.sf) { background: #000; }
+.cs.sf { --coral: #ff6f61; --pur: #ff6f61; --ink: #fff; --mut: #a3a3a3; --ln: rgba(255,255,255,.24); max-width: 1400px; grid-template-columns: 150px minmax(0, 1090px); column-gap: 60px; justify-content: center; color: #fff; }
+.sf .cs-side nav button { color: #8a8a8a; } .sf .cs-side nav button.on, .sf .cs-side nav button:hover { color: #fff; }
+.cs.sf h1, .cs.sf h2, .cs.sf h3 { font-family: "Nohemi", "Albert Sans", sans-serif; font-weight: 400; letter-spacing: -.015em; }
+.cs.sf h1 { font-size: 68px; line-height: 1; margin-bottom: 0; max-width: 11em; } .cs.sf h2 { font-size: 40px; line-height: 1.1; margin-bottom: 26px; } .cs.sf h3 { font-size: 26px; margin: 90px 0 22px; }
+.cs.sf p { max-width: 44em; } .sf em { font-style: normal; color: var(--coral); }
+.sf-pic { margin: 40px 0 0; border-radius: 14px; overflow: hidden; background: #111; } .sf-pic img, .sf-pic video { display: block; width: 100%; height: auto; } .sf-pic + .sf-pic { margin-top: 14px; } .sf-pic.flat { border-radius: 0; background: none; } .sf-pic + p { margin-top: 40px !important; }
+.sf-about { margin: 56px 0 0; font-size: 15.5px; } .sf-about > div { display: grid; grid-template-columns: 170px 1fr; padding: 26px 0; border-top: 1px dashed var(--ln); } .sf-about > div:last-child { border-bottom: 1px dashed var(--ln); } .sf-about dt { font-size: 12px; font-weight: 600; letter-spacing: .06em; text-transform: uppercase; padding-top: 4px; } .sf-about dd { margin: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 36px; } .sf-about dd p { margin: 0; } .sf-about dd.row { display: flex; flex-wrap: wrap; gap: 6px 34px; }
+.sf-tbl { font-size: 15px; } .sf-tbl th { font-size: 12px; letter-spacing: 0; text-transform: none; color: #fff; padding-bottom: 14px; } .sf-tbl td { border-color: rgba(255,255,255,.13); padding: 10px 0; }
+.sf-tbl i { display: inline-block; font-style: normal; min-width: 66px; padding: 4px 8px 3px; font-size: 12.5px; border: 1px solid transparent; } .sf-tbl .y { background: var(--coral); color: #000; font-weight: 600; } .sf-tbl .m { background: #4a4a4a; } .sf-tbl .n { border-color: #a5483f; color: #d9d9d9; }
+.sf-tbl .g th { text-align: left; color: var(--mut); padding: 34px 0 10px; }
+.cs .sf-note { margin-top: 30px; color: var(--coral); font-size: 18px; }
+.sf-needs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 34px; } .sf-needs div { border: 1.5px dashed #6b6b6b; padding: 24px 22px 28px; font-size: 15px; line-height: 1.5; } .sf-needs b { display: block; font-size: 18px; line-height: 1.25; margin-bottom: 10px; color: var(--coral); }
+.sf-map { list-style: none; margin: 34px 0 0; padding: 0; display: grid; grid-template-columns: repeat(5, 1fr); gap: 0 16px; font-size: 14px; line-height: 1.3; } .sf-map li { border-top: 1px solid var(--ln); padding: 26px 0 44px; } .sf-map b { display: block; font-size: 16px; font-weight: 500; margin-bottom: 14px; } .sf-map span { position: relative; display: block; padding: 7px 0 7px 22px; border-left: 1px solid var(--ln); color: #d0d0d0; } .sf-map span::before { content: ""; position: absolute; left: 0; top: 50%; width: 13px; border-top: 1px solid var(--ln); }
+.sf-pair { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2.55fr); gap: 34px; align-items: start; } .sf-pair.even { grid-template-columns: 1fr 1fr; } .sf-pair figure { margin: 0; } .sf-pair img { display: block; width: 100%; height: auto; } .sf-pair figcaption { font-size: 13px; color: var(--mut); padding-bottom: 12px; margin-bottom: 14px; border-bottom: 1px dashed var(--ln); }
+.sf-ft { display: grid; grid-template-columns: 1fr 2fr; gap: 0 34px; margin-top: 84px; } .cs.sf .sf-ft h3 { margin: 0; font-size: 30px; line-height: 1.1; } h2 + .sf-ft { margin-top: 40px; } .sf-ft + .sf-pic { margin-top: 26px; }
+.cs.sf .sf-der { margin: 64px 0 0; text-align: center; max-width: none; }
+.sf-logo { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; margin-top: 24px; padding: 44px 0 40px; border: dashed var(--ln); border-width: 1px 0; text-align: center; font-size: 13.5px; line-height: 1.45; } .sf-logo figure { margin: 0; } .sf-logo img { height: 140px; width: auto; margin: 0 auto 24px; } .sf-logo figcaption { color: #c4c4c4; max-width: 19em; margin: 0 auto; } .sf-logo b { display: block; font-family: "Nohemi", sans-serif; font-weight: 400; font-size: 28px; line-height: 1.2; color: #fff; margin-bottom: 8px; }
+.sf-cl { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 14px; font-size: 13.5px; color: var(--mut); } .sf-cl b { display: block; color: #fff; font-size: 16px; font-weight: 500; }
+.sf-ds { --ink: #171717; --mut: #6d6d6d; background: #faf9f7; color: #171717; padding: 60px 56px 64px; } .cs.sf .sf-ds h2 { font-size: 52px; margin-bottom: 10px; } .cs.sf .sf-ds h3 { margin-top: 56px; } .sf-chips { grid-template-columns: repeat(5, 1fr); } .sf-chips i { height: 110px; border-radius: 0; }
+.sf-aa { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; } .sf-aa div { background: #fff; border: 1px solid #e6e3de; padding: 26px 24px 18px; } .sf-aa b { display: block; font-size: 30px; font-weight: 500; line-height: 1.2; } .sf-aa small { display: block; font-family: "Albert Sans", sans-serif; font-size: 13px; color: var(--mut); margin: 4px 0 18px; } .sf-aa span { font-size: 84px; line-height: 1; } .sf-ds .cmp { display: block; width: 100%; height: auto; }
+.sf-ty { display: block; margin-top: 14px; } .sf-ty .sf-pic { margin: 0; } .sf-fl { text-align: center; margin-top: 30px !important; max-width: none !important; } .sf-fl a { border-bottom: 1px solid var(--coral); padding-bottom: 3px; }
+.sf .more { border-color: var(--ln); } .sf .more .nx { background: #161616; }
 .tabbar { display: none; }
 @media (prefers-reduced-motion: reduce) { .case > * { transition: none; } }
 
@@ -382,8 +389,10 @@ body.leaving .folder { filter: none; }
   .bz-evo { justify-content: flex-start; overflow-x: auto; margin: 18px -18px 0; border-radius: 0; padding: 30px 18px 22px; gap: 16px; } .bz-evo figure, .bz-evo figure:nth-child(2), .bz-evo figure:nth-child(3) { flex: none; width: 130px; } .bz-evo .fin { flex: none; width: 180px; }
   .bz-wall { height: 460px; } .bz-wall img { left: -6%; top: 190px; width: 130%; } .bz-wall figcaption { position: relative; left: 0; top: 0; width: auto; padding: 22px 20px 0; } .bz-wall figcaption i { margin: 14px 0 8px; }
   .bz-end { grid-template-columns: 1fr; gap: 16px; padding: 30px 24px; } .bz-end b { font-size: 84px; } .bz-end p { font-size: 20px; }
-  .cs.sf h1 { font-size: 42px; } .chips.sf-chips { grid-template-columns: repeat(5, 1fr); gap: 6px; font-size: 10.5px; } .sf-needs { grid-template-columns: 1fr; } .sf-tbl, .sf-tbl tbody { display: block; } .sf-tbl tr { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0 6px; } .sf-tbl thead { display: block; position: sticky; top: 0; z-index: 1; background: #f9f7f3; } .sf-tbl thead th:first-child { display: none; } .sf-tbl thead th { padding: 8px 0; text-align: center; } .sf-tbl .g { display: block; } .sf-tbl .g th { display: block; } .sf-tbl td:first-child { grid-column: 1 / -1; border-bottom: 0; padding: 10px 0 2px; } .sf-tbl td:not(:first-child) { padding: 4px 0 10px; border-top: 0; } .sf-tbl i { display: block; min-width: 0; text-align: center; } .sf-tbl .gap { background: #ffe1dc; box-shadow: 0 0 0 8px #ffe1dc; margin: 8px 0; } .sf-tbl .gap td:first-child { box-shadow: none; } .sf-tiers b { flex-basis: 100%; } .sf-map { grid-template-columns: 1fr 1fr; } .sf-evo { grid-template-columns: 1fr; }
-  .sf-logo { grid-template-columns: 1fr; gap: 34px; } .cs .sf-end p { font-size: 25px; } .sf-end { padding: 28px 22px; } .sf-end ul { grid-template-columns: 1fr; } .sf-win { height: 66vh; }
+  .cs.sf h1 { font-size: 44px; } .cs.sf h2 { font-size: 31px; margin-bottom: 20px; } .cs.sf h3 { font-size: 23px; margin-top: 60px; } .sf-pic { margin: 28px -18px 0; border-radius: 0; } .sf-about > div { grid-template-columns: 1fr; gap: 12px; } .sf-about dd { grid-template-columns: 1fr; gap: 14px; }
+  .sf-tbl, .sf-tbl tbody { display: block; } .sf-tbl tr { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0 6px; } .sf-tbl thead { display: block; position: sticky; top: 0; z-index: 1; background: #000; } .sf-tbl thead th:first-child { display: none; } .sf-tbl thead th { padding: 10px 0; text-align: center; font-size: 10.5px; } .sf-tbl .g, .sf-tbl .g th { display: block; } .sf-tbl td:first-child { grid-column: 1 / -1; padding: 12px 0 4px; } .sf-tbl td:not(:first-child) { padding: 4px 0 12px; border-top: 0; } .sf-tbl i { display: block; min-width: 0; text-align: center; }
+  .sf-needs { grid-template-columns: 1fr; } .sf-wide { overflow-x: auto; margin: 0 -18px; } .sf-wide .sf-pic { width: 760px; margin: 0; } .sf-map { grid-template-columns: 1fr 1fr; } .sf-pair { grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr); gap: 12px; } .sf-pair.even { gap: 12px; } .sf-pair figcaption { font-size: 11.5px; } .sf-ft { grid-template-columns: 1fr; gap: 14px; margin-top: 60px; }
+  .sf-logo { grid-template-columns: 1fr; gap: 40px; } .sf-ds { margin: 0 -18px; padding: 40px 18px 44px; } .cs.sf .sf-ds h2 { font-size: 40px; } .chips.sf-chips { grid-template-columns: repeat(5, 1fr); gap: 6px; font-size: 10.5px; } .sf-chips i { height: 62px; } .sf-aa { grid-template-columns: 1fr; } .sf-ty .sf-pic { margin: 0 -18px; } .sf-cl { font-size: 12px; } .sf-cl b { font-size: 13.5px; }
   .flow { grid-template-columns: 1fr 1fr; } .type div { grid-template-columns: 1fr; gap: 4px; } .chips { grid-template-columns: repeat(4, 1fr); } .more .nx { grid-template-columns: 110px 1fr; }
   .stage { padding-bottom: 96px; }
   .tabbar { display: grid; grid-template-columns: repeat(4, 1fr); gap: 5px; align-items: end; position: fixed; left: 0; right: 0; bottom: 0; height: 62px; padding: 0 8px; z-index: 30; pointer-events: none; }
@@ -703,98 +712,141 @@ body.leaving .folder { filter: none; }
       <nav class="secs" aria-label="In this case study"></nav>
     </aside>
     <div class="cs-main">
-      <header data-sec="Overview">
+      <header data-sec="About project">
         <h1>Three audiences, stitched into one platform</h1>
-        <p class="dek">Stylforge makes clothes. It wanted a platform where retailers could buy collections, and designers and influencers could help create them. I interned with the founding team and designed its first brand and website.</p>
-        <dl class="cs-facts"><div><dt>Duration</dt><dd>1.5 months</dd></div><div><dt>Role</dt><dd>Design intern</dd></div><div><dt>Scope</dt><dd>UX, UI, brand identity, logo</dd></div><div><dt>Type</dt><dd>Internship</dd></div></dl>
         <figure class="sf-pic sf-hero"><img src="img/sf/mark.jpg" width="1210" height="692" alt="The Stylforge mark, solid and dashed lines meeting at one point, over a blurred red photograph" /></figure>
+        <dl class="sf-about">
+          <div><dt>Task</dt><dd><p>Stylforge is a <em>B2B fashion platform</em> connecting designers, retailers and influencers through <em>trend-driven designs</em> and <em>AI-powered tools</em>. I worked on the initial look of the company as a whole, from the website to the brand document.</p><p>This is a case study of my internship at Stylforge, where I worked closely with the founding team to design the company's <em>first visual and digital presence</em>. It documents the creative process, design thinking and execution that shaped its early identity.</p></dd></div>
+          <div><dt>Solution</dt><dd><p>We combined <em>user-centred UX strategy</em> with a strong visual system: a responsive website, brand guidelines, intuitive user flows, and a <em>bold identity language</em> spanning logo, typography, colour and interface design.</p><p>Together, these positioned Stylforge as a trend-forward, data-driven B2B platform with a <em>clear brand narrative</em> aligned with its vision.</p></dd></div>
+          <div><dt>Services</dt><dd class="row"><span>User Interface</span><span>User Experience</span><span>Brand Identity</span><span>Logo Design</span></dd></div>
+          <div><dt>Duration</dt><dd class="row"><span>1.5 months</span></dd></div>
+        </dl>
+        <figure class="sf-pic "><video data-sfauto muted loop playsinline preload="none" poster="img/sf/collage.jpg" src="img/sf/collage.mp4" width="1400" height="894" aria-label="Screens from the Stylforge website stacking up one after another"></video></figure>
+        <figure class="sf-pic "><img loading="lazy" src="img/sf/imac.jpg" width="1800" height="1316" alt="The Stylforge landing page on a desktop computer" /></figure>
+        <figure class="sf-pic "><img loading="lazy" src="img/sf/wordmark.jpg" width="1936" height="518" alt="The Stylforge wordmark drawn as outlines, with its anchor points showing" /></figure>
       </header>
 
-      <section data-sec="The problem">
-        <p class="lb">The problem</p>
-        <h2 class="xl">It had to browse like a marketplace <em>and reassure like a manufacturer.</em></h2>
-        <p>The business depends on three groups working in one place, all on top of Stylforge's own manufacturing. Nothing digital explained how they fit together.</p>
+      <section data-sec="Overview">
+        <p class="lb">Overview</p>
+        <h2>About the client</h2>
+        <p>Stylforge is an apparel manufacturer developing a platform to distribute production-ready fashion collections to retail buyers while enabling collaborations with independent designers and influencers.</p>
+        <p>The project involved designing Stylforge's brand identity and a web platform concept that communicates its manufacturing capabilities while structuring how buyers discover and evaluate collections.</p>
+        <figure class="sf-pic "><img loading="lazy" src="img/sf/laptop.jpg" width="1800" height="1074" alt="The Stylforge website on a laptop in a dark room, with the Stylforge wordmark and seal" /></figure>
+      </section>
+
+      <section data-sec="Competitors">
+        <h2>Competitor analysis</h2>
+        <div class="sf-scroll"><table class="tbl sf-tbl"><thead><tr><th></th><th>Resleeve</th><th>Zoyd</th><th>Hongyu</th><th>Showroom B2B</th></tr></thead><tbody><tr class="g"><th scope="rowgroup" colspan="5">For buyers</th></tr><tr><td>Low MOQ and rapid sampling for quicker go-to-market</td><td><i class="n">No</i></td><td><i class="y">Yes</i></td><td><i class="y">Yes</i></td><td><i class="y">Yes</i></td></tr><tr><td>Custom inquiry channels for seamless communication</td><td><i class="n">No</i></td><td><i class="m">Maybe</i></td><td><i class="y">Yes</i></td><td><i class="y">Yes</i></td></tr><tr><td>Dedicated storefronts for design browsing and discovery</td><td><i class="n">No</i></td><td><i class="m">Maybe</i></td><td><i class="n">No</i></td><td><i class="y">Yes</i></td></tr><tr class="g"><th scope="rowgroup" colspan="5">For creators</th></tr><tr class=gap><td>Monetisation opportunities for designers and influencers</td><td><i class="n">No</i></td><td><i class="n">No</i></td><td><i class="n">No</i></td><td><i class="n">No</i></td></tr><tr><td>Personalised dashboards for contributors</td><td><i class="y">Yes</i></td><td><i class="m">Maybe</i></td><td><i class="n">No</i></td><td><i class="y">Yes</i></td></tr><tr><td>Integrated network of designers, influencers and retailers</td><td><i class="m">Maybe</i></td><td><i class="m">Maybe</i></td><td><i class="n">No</i></td><td><i class="m">Maybe</i></td></tr><tr><td>Design submission portal for creators to upload and manage work</td><td><i class="y">Yes</i></td><td><i class="n">No</i></td><td><i class="n">No</i></td><td><i class="n">No</i></td></tr><tr class="g"><th scope="rowgroup" colspan="5">AI and launch support</th></tr><tr class=gap><td>Brand launch support tailored for influencers</td><td><i class="n">No</i></td><td><i class="n">No</i></td><td><i class="n">No</i></td><td><i class="n">No</i></td></tr><tr><td>AI-powered design tools for sketch generation and moodboarding</td><td><i class="y">Yes</i></td><td><i class="m">Maybe</i></td><td><i class="n">No</i></td><td><i class="n">No</i></td></tr><tr><td>AI-driven customisation for retailers and brands</td><td><i class="y">Yes</i></td><td><i class="n">No</i></td><td><i class="n">No</i></td><td><i class="n">No</i></td></tr><tr><td>AI automation across workflows for enhanced efficiency</td><td><i class="m">Maybe</i></td><td><i class="y">Yes</i></td><td><i class="n">No</i></td><td><i class="m">Maybe</i></td></tr></tbody></table></div>
+        <p class="sf-note">No one in the scan offered creators a way to earn, or influencers support to launch.</p>
+      </section>
+
+      <section data-sec="Problem">
+        <p class="lb">Define</p>
+        <h2>Problem statement and solution</h2>
+        <p>Stylforge's business model depends on three groups participating in the same ecosystem: retail buyers, designers and influencers, all within Stylforge's manufacturing operations. However, there was no clear digital structure for presenting this relationship.</p>
+        <p>The challenge was to design a platform that supports <em>browsing like a fashion marketplace</em> while simultaneously communicating <em>operational reliability</em>.</p>
         <div class="sf-needs">
-          <div><b>Retail buyers</b>need the minimum order quantity (MOQ), sampling timelines and feasibility, to judge whether a design can really be made.</div>
-          <div><b>Designers and influencers</b>need to be visible and credited, without leaving buyers unsure where a collection comes from.</div>
-          <div><b>Stylforge</b>needs to prove it can manufacture, not look like one more fashion catalogue.</div>
+          <div><b>Retail buyers</b>needed clear production information (MOQ, sampling timelines, feasibility) to evaluate whether a design could realistically be manufactured.</div>
+          <div><b>Designers and influencers</b>needed to be visible and attributable, without confusing buyers about where collections originate.</div>
+          <div><b>Stylforge</b>needed to communicate manufacturing credibility, not just present itself as another fashion catalogue.</div>
         </div>
       </section>
 
-      <section data-sec="Research">
-        <p class="lb">Research</p>
-        <h2>Everyone sells to the buyer. Nobody in the scan pays the creator.</h2>
-        <p>I compared four competitors on eleven features. Low minimums and fast sampling were already common. Two rows came back empty for all four: a way for designers and influencers to earn, and launch support for influencers.</p>
-        <div class="sf-scroll" tabindex="0" role="region" aria-label="Competitor comparison"><table class="tbl sf-tbl"><thead><tr><th></th><th>Resleeve</th><th>Zoyd</th><th>Hongyu</th><th>Showroom B2B</th></tr></thead><tbody><tr class="g"><th scope="rowgroup" colspan="5">What a buyer needs</th></tr><tr><td>Low MOQ and rapid sampling</td><td><i class="n">No</i></td><td><i class="y">Yes</i></td><td><i class="y">Yes</i></td><td><i class="y">Yes</i></td></tr><tr><td>Custom inquiry channels</td><td><i class="n">No</i></td><td><i class="m">Maybe</i></td><td><i class="y">Yes</i></td><td><i class="y">Yes</i></td></tr><tr><td>Dedicated storefronts for browsing</td><td><i class="n">No</i></td><td><i class="m">Maybe</i></td><td><i class="n">No</i></td><td><i class="y">Yes</i></td></tr><tr class="g"><th scope="rowgroup" colspan="5">What a creator needs</th></tr><tr class=gap><td>Monetisation for designers and influencers</td><td><i class="n">No</i></td><td><i class="n">No</i></td><td><i class="n">No</i></td><td><i class="n">No</i></td></tr><tr><td>Personalised dashboards for contributors</td><td><i class="y">Yes</i></td><td><i class="m">Maybe</i></td><td><i class="n">No</i></td><td><i class="y">Yes</i></td></tr><tr><td>One network of designers, influencers and retailers</td><td><i class="m">Maybe</i></td><td><i class="m">Maybe</i></td><td><i class="n">No</i></td><td><i class="m">Maybe</i></td></tr><tr><td>Design submission portal</td><td><i class="y">Yes</i></td><td><i class="n">No</i></td><td><i class="n">No</i></td><td><i class="n">No</i></td></tr><tr class="g"><th scope="rowgroup" colspan="5">What AI and launch support add</th></tr><tr class=gap><td>Brand launch support for influencers</td><td><i class="n">No</i></td><td><i class="n">No</i></td><td><i class="n">No</i></td><td><i class="n">No</i></td></tr><tr><td>AI tools for sketches and moodboards</td><td><i class="y">Yes</i></td><td><i class="m">Maybe</i></td><td><i class="n">No</i></td><td><i class="n">No</i></td></tr><tr><td>AI customisation for retailers and brands</td><td><i class="y">Yes</i></td><td><i class="n">No</i></td><td><i class="n">No</i></td><td><i class="n">No</i></td></tr><tr><td>AI automation across workflows</td><td><i class="m">Maybe</i></td><td><i class="y">Yes</i></td><td><i class="n">No</i></td><td><i class="m">Maybe</i></td></tr></tbody></table></div>
-        <h3>Who the platform serves, and in what order</h3>
-        <p>Retailers sit at the centre of the stakeholder map. The people who create for them come next.</p>
-        <div class="sf-tiers">
-          <div class="t1"><b>Primary</b><span class="big1">Retailers</span><span>Boutiques</span><span>Brands</span><span>Wholesalers</span></div>
-          <div class="t2"><b>Secondary</b><span>Independent designers</span><span>In-house designers</span><span>Influencers</span><span>Stylists</span><span>Public figures</span><span>End shopper</span></div>
-          <div class="t3"><b>Tertiary</b><span>Manufacturer</span><span>Suppliers</span><span>Investors</span><span>Team</span></div>
-        </div>
+      <section data-sec="Stakeholders">
+        <div class="sf-wide" tabindex="0" role="region" aria-label="Stakeholder map"><figure class="sf-pic flat"><img loading="lazy" src="img/sf/stakeholders.jpg" width="1936" height="1284" alt="Stakeholder map. Primary: retailers, boutiques, brands, wholesalers. Secondary: in-house and independent designers, stylists, influencers, public figures, end shopper. Tertiary: team, suppliers, investors, manufacturer, X" /></figure></div>
       </section>
 
-      <section data-sec="Structure">
-        <p class="lb">Structure</p>
-        <h2>Nine pages. One route to buy, one route to contribute.</h2>
-        <p>Buyers move from storefront to store to product. Contributors sign up, submit a design and follow it from their profile.</p>
+      <section data-sec="Sitemap">
+        <h2>Sitemap</h2>
         <ul class="sf-map"><li><b>Home</b><span>Hero</span><span>Previous clients</span><span>User segments</span><span>Vision, mission</span><span>How we work</span><span>Store glimpse</span><span>Join beta</span></li><li><b>Storefront</b><span>Store redirect</span><span>Store preview</span><span>Customise</span><span>Why choose us</span></li><li><b>Store</b><span>Product</span><span>Sort</span><span>Filter</span><span>Collections</span></li><li><b>Product</b><span>Product info</span><span>Product images</span><span>Quantity</span><span>Size</span><span>Colour</span><span>Add to cart</span><span>Buy now</span></li><li><b>Beta</b><span>Benefits</span><span>Input fields</span><span>Banner</span></li><li><b>Login / sign up</b><span>Banner</span><span>Input fields</span><span>Sign up</span><span>Log in instead</span></li><li><b>Submit design</b><span>Input fields</span><span>Instructions</span><span>Fabric availability</span><span>Submit</span></li><li><b>Profile</b><span>Previous work</span><span>Notifications</span><span>Submit new design</span></li><li><b>Under construction</b><span>Message</span><span>Graphic</span><span>Redirect</span></li></ul>
       </section>
 
-      <section data-sec="Drafts">
-        <p class="lb">Drafts</p>
-        <h2 class="xl">Same headline, three tries. <em>The serif had to go.</em></h2>
-        <p>The visual language moved to digital brutalism: high contrast, bold type and strict layouts. Clear hierarchy replaced the decorative look fashion sites often lean on, so browsing stays quick.</p>
-        <div class="sf-evo">
-          <figure><img loading="lazy" src="img/sf/draft-1.jpg" width="1100" height="627" alt="First draft: a small serif headline beside a photo of a sewing machine" /><figcaption><b>Draft 1</b>Serif headline, one photo, one button.</figcaption></figure>
-          <figure><img loading="lazy" src="img/sf/draft-2.jpg" width="1100" height="627" alt="Second draft: a larger serif headline staggered across the page" /><figcaption><b>Draft 1.1</b>Bigger and staggered. Still a serif, still one button.</figcaption></figure>
-          <figure class="fin"><img loading="lazy" src="img/sf/final.jpg" width="1100" height="627" alt="Final landing page: The future of fashion, stitched together, in heavy sans serif with three coral buttons" /><figcaption><b>Final</b>Heavy sans, stitch lines, the new mark, and a button for each audience.</figcaption></figure>
+      <section data-sec="Landing page">
+        <h2>Landing page</h2>
+        <div class="sf-pair">
+          <figure><figcaption>Mobile</figcaption><img loading="lazy" src="img/sf/landing-phone.jpg" width="735" height="5700" alt="The full landing page on a phone" /></figure>
+          <figure><figcaption>Desktop</figcaption><img loading="lazy" src="img/sf/landing.jpg" width="1454" height="4436" alt="The full landing page on desktop" /></figure>
+        </div>
+        <h3>Where it started</h3>
+        <div class="sf-pair even">
+          <figure><figcaption>First draft 1</figcaption><img loading="lazy" src="img/sf/draft-1-full.jpg" width="1100" height="4323" alt="The full first draft of the landing page, with serif headlines and boxed sections" /></figure>
+          <figure><figcaption>First draft 1.1</figcaption><img loading="lazy" src="img/sf/draft-2-full.jpg" width="1100" height="4657" alt="The full second draft, with a larger staggered serif headline and overlapping cards" /></figure>
         </div>
       </section>
 
-      <section data-sec="The website">
-        <p class="lb">The website</p>
-        <h2 class="xl">Every audience <em>gets its own way in.</em></h2>
-        <div class="sf-view">
-          <div class="sf-tabs" role="group" aria-label="Choose a page"><button type="button" aria-pressed="true" data-src="landing" data-alt="The full landing page on desktop">Landing</button><button type="button" aria-pressed="false" data-src="landing-phone" data-alt="The full landing page on a phone">Landing, phone</button><button type="button" aria-pressed="false" data-src="store-phone" data-alt="The full storefront page on a phone">Storefront, phone</button></div>
-          <div class="sf-win" tabindex="0" role="region" aria-label="Page preview, scrollable"><img loading="lazy" src="img/sf/landing.jpg" width="1454" height="4436" alt="The full landing page on desktop" /></div>
-          <p class="cap2">Scroll inside the frame to see the whole page.</p>
-        </div>
-        <h3><i>01</i>One audience at a time</h3><p>Retailers, influencers and designers each get a full panel with its own headline and photo, so attention stays on one group and what the platform offers it.</p><figure class="sf-pic"><img loading="lazy" src="img/sf/segments.jpg" width="1400" height="501" alt="Three desktop screens, one each for retailers, influencers and designers" /></figure>
-        <h3><i>02</i>A storefront that shows its numbers</h3><p>In-house, designer and influencer collections carry equal weight but stay distinct, so buyers know where a piece comes from. Price and MOQ sit on the product preview.</p><figure class="sf-pic"><img loading="lazy" src="img/sf/store.jpg" width="1560" height="1170" alt="The Explore Our Storefront section, with product previews and three collection menus" /></figure>
-        <h3><i>03</i>How we work, in four steps</h3><p>Stylforge's core capabilities, from AI mood boards to automated production, in high-contrast blocks that keep the focus on function.</p><figure class="sf-pic"><img loading="lazy" src="img/sf/how.jpg" width="1560" height="1170" alt="The How we work section, with four steps beside a photo of a factory floor" /></figure>
-        <h3><i>04</i>Customise with freedom</h3><p>Buyers adapt a design by typing a prompt. A plain product image and a large scissor icon explain the idea before anyone reads the copy.</p><figure class="sf-pic"><img loading="lazy" src="img/sf/custom.jpg" width="1560" height="819" alt="The Customise with freedom screen on a phone: a blue shirt, a coral scissor icon and a prompt bar" /></figure>
-        <h3><i>05</i>Join the beta</h3><p>Early designers, retailers and influencers sign up through a short form. The banner speaks to them as the people who will shape the platform.</p><figure class="sf-pic"><img loading="lazy" src="img/sf/beta.jpg" width="1560" height="1170" alt="The beta page: The future of creation starts with you, above a three-field form" /></figure>
+      <section data-sec="Features">
+        <h2>Feature display</h2>
+        <div class="sf-ft"><h3>How we work</h3><div><p>This section presents Stylforge's core capabilities with clarity and impact. We distilled four key features into a bold, minimal layout.</p><p>High-contrast blocks with clean visual cues reflect the brand's brutalist edge while keeping the focus on function.</p></div></div>
+        <figure class="sf-pic "><img loading="lazy" src="img/sf/how.jpg" width="1560" height="1170" alt="The How we work section, with four steps beside a photo of a factory floor" /></figure>
+        <div class="sf-ft"><h3>Storefront</h3><div><p>Designed to showcase Stylforge's curated collections: in-house, designer-led and influencer-driven, each positioned as equally important but visually distinct.</p><p>The layout uses clean grids, bold labels and interactive dropdowns, while product previews paired with pricing and MOQ details ensure transparency.</p></div></div>
+        <figure class="sf-pic "><img loading="lazy" src="img/sf/store.jpg" width="1560" height="1170" alt="The Explore Our Storefront section, with product previews and three collection menus" /></figure>
+        <div class="sf-ft"><h3>User segments</h3><div><p>Introduces Stylforge's three primary audiences to the value the platform offers each, with bold headings and photos that tell a well-curated story.</p><p>Attention stays on one segment at a time, while still communicating the platform's reach and diversity.</p></div></div>
+        <figure class="sf-pic "><img loading="lazy" src="img/sf/segment-big.jpg" width="1800" height="1172" alt="The designers panel on a desktop: the word Design in huge coral letters above Create. Earn. Get Recognized." /></figure>
+        <figure class="sf-pic "><img loading="lazy" src="img/sf/segments.jpg" width="1400" height="501" alt="Three desktop screens, one each for retailers, influencers and designers" /></figure>
+        <div class="sf-ft"><h3>Join beta</h3><div><p>Invites early designers, retailers and influencers to join Stylforge's prelaunch phase and shape the platform's future. The banner heralds them as the future creators of the fashion industry.</p><p>A clean form, a bold call to action at the bottom and a storytelling banner communicate Stylforge's impact-driven style.</p></div></div>
+        <figure class="sf-pic "><img loading="lazy" src="img/sf/beta.jpg" width="1560" height="1170" alt="The beta page: The future of creation starts with you, above a three-field form" /></figure>
+        <div class="sf-ft"><h3>Customise with freedom</h3><div><p>Highlights Stylforge's AI-powered customisation tool, which lets users adapt any design through simple prompts.</p><p>A clean product image with a bold scissor icon gives instant visual context, while a mock input bar reinforces the interactive, tech-driven nature of the feature.</p></div></div>
+        <figure class="sf-pic "><img loading="lazy" src="img/sf/custom-big.jpg" width="1800" height="952" alt="The Customise with freedom screen on a phone: a blue shirt, a coral scissor icon and a prompt bar" /></figure>
       </section>
 
-      <section data-sec="Identity">
-        <p class="lb">Identity</p>
-        <h2 class="xl">A mark made of <em>stitches, growth and people meeting.</em></h2>
-        <p>Lines converge on one point, the way the platform brings people together. Dotted strokes nod to stitching. Straight ones keep it precise.</p>
+      <section data-sec="Storefront">
+        <h2>Storefront pages</h2>
+        <div class="sf-pair">
+          <figure><figcaption>Mobile</figcaption><img loading="lazy" src="img/sf/store-phone.jpg" width="735" height="5715" alt="The full storefront page on a phone" /></figure>
+          <figure><figcaption>Desktop, on its column grid</figcaption><img loading="lazy" src="img/sf/store-desktop.jpg" width="1100" height="2325" alt="The full storefront page on desktop with the layout grid showing: hero, products, customise with freedom and why choose us" /></figure>
+        </div>
+        <figure class="sf-pic "><img loading="lazy" src="img/sf/card.jpg" width="1210" height="692" alt="A dark Stylforge business card on black slats" /></figure>
+        <figure class="sf-pic "><video data-sfauto muted loop playsinline preload="none" poster="img/sf/logo-reel.jpg" src="img/sf/logo-reel.mp4" width="1400" height="788" aria-label="The Stylforge logo over changing photographs: a needle and thread, fabric, a workshop, mannequins, a clothes rail"></video></figure>
+      </section>
+
+      <section data-sec="Visual identity">
+        <p class="lb">Visual identity</p>
+        <h2>Defining the visual language</h2>
+        <p>The visual language draws from <em>digital brutalism</em>, using high contrast, bold typography and strict layouts to create a direct, visually assertive interface.</p>
+        <p>Rather than relying on the decorative aesthetics often seen in fashion websites, the system prioritises clear hierarchy and structured layouts that make browsing both efficient and engaging, encouraging users to explore further.</p>
+        <figure class="sf-pic flat"><img loading="lazy" src="img/sf/favicon.jpg" width="1936" height="753" alt="The mark as a favicon in a browser tab, and the mark on its construction grid" /></figure>
+        <p>The logo symbolises collaboration and originality, with intersecting lines converging at a central point: a hub for co-creation.</p>
+        <p>Its dynamic dotted strokes are a nod to the fashion industry, while straight lines reinforce a no-frills, precise and structured identity.</p>
+        <p class="lb sf-der">Logo form is derived from</p>
         <div class="sf-logo">
-          <figure><img src="img/sf/stitch.svg" alt="" /><figcaption><b>Fashion</b>Stitch lines, the small details at the heart of clothing.</figcaption></figure>
-          <figure><img src="img/sf/leaf.svg" alt="" /><figcaption><b>Growth</b>A leaf, for creativity that multiplies.</figcaption></figure>
-          <figure><img src="img/sf/lines.svg" alt="" /><figcaption><b>Collaboration</b>Separate lines that meet at a single point.</figcaption></figure>
+          <figure><img src="img/sf/stitch.svg" alt="" /><figcaption><b>Fashion</b>Stitch lines in the language of cloth, a nod to the minutiae at the heart of fashion.</figcaption></figure>
+          <figure><img src="img/sf/leaf.svg" alt="" /><figcaption><b>Growth</b>A leaf to reflect organic expansion, symbolising how creativity multiplies.</figcaption></figure>
+          <figure><img src="img/sf/lines.svg" alt="" /><figcaption><b>Collaboration</b>Diverging lines meeting at a single point: diverse stakeholders unite on one platform.</figcaption></figure>
         </div>
-        <h3>Type and colour</h3>
-        <p>Nohemi for headlines, Poppins for reading. Cream and ink do most of the work, and coral marks what matters.</p>
-        <div class="type">
+      </section>
+
+      <section data-sec="Colours">
+        <p class="lb">Visual identity</p>
+        <h2>Colours</h2>
+        <p>A high-contrast palette built around white, black and red establishes immediate visual impact.</p>
+        <figure class="sf-pic flat"><img loading="lazy" src="img/sf/colours.jpg" width="1800" height="826" alt="Three colour panels with photographs: red beads, white thread and dark folded fabric" /></figure>
+        <div class="sf-cl"><div><b>Peach Red</b>#FF6F61</div><div><b>Pearl White</b>#FAF9F7</div><div><b>Dark Grey</b>#1B1B1B</div></div>
+      </section>
+
+      <section data-sec="Design system">
+        <div class="sf-ds">
+          <h2>Design System</h2>
+          <p>Colours, typography and component inventory for the Stylforge website.</p>
+          <h3>Colours</h3>
+          <div class="chips sf-chips"><div><i style="background:#faf9f7"></i>Background<small>#FAF9F7</small></div><div><i style="background:#171717"></i>Ink<small>#171717</small></div><div><i style="background:#ff6f61"></i>Coral<small>#FF6F61</small></div><div><i style="background:#999"></i>Muted<small>#999999</small></div><div><i style="background:#dedede"></i>Line<small>#DEDEDE</small></div></div>
+          <h3>Typography</h3>
+          <div class="sf-aa"><div><b class="noh">Nohemi</b><small>Modern, clean and highly readable. Headlines, subtitles, buttons and brand wordmarks.</small><span class="noh">Aa</span></div><div style="font-family:Poppins,sans-serif"><b>Poppins</b><small>Geometric, contemporary and versatile. Body text, captions and labels.</small><span>Aa</span></div></div>
+          <div class="type">
           <div><small><b>H1</b>Nohemi · 80 · Regular</small><span class="noh" style="font-size:clamp(44px,7vw,80px);line-height:1">Headline</span></div>
           <div><small><b>H2</b>Nohemi · 50 · Medium</small><span class="noh" style="font-size:clamp(34px,5vw,50px);line-height:1;font-weight:500">Headline</span></div>
           <div><small><b>S1</b>Nohemi · 28 · Regular</small><span class="noh" style="font-size:28px;line-height:1">Subtitle</span></div>
           <div><small><b>B1</b>Poppins · 20 · Light</small><span style="font:300 20px/24px Poppins,sans-serif">Low minimums, fast sampling</span></div>
           <div><small><b>Button</b>Poppins · 20 · SemiBold</small><span style="font:600 20px/20px Poppins,sans-serif">Go to store</span></div>
         </div>
-        <div class="chips sf-chips"><div><i style="background:#faf9f7"></i>Background<small>#FAF9F7</small></div><div><i style="background:#171717"></i>Ink<small>#171717</small></div><div><i style="background:#ff6f61"></i>Coral<small>#FF6F61</small></div><div><i style="background:#999"></i>Muted<small>#999999</small></div><div><i style="background:#dedede"></i>Line<small>#DEDEDE</small></div></div>
-        <h3>Off the screen</h3>
-        <figure class="sf-pic"><video data-sfauto muted loop playsinline preload="none" poster="img/sf/posters.jpg" src="img/sf/posters.mp4" width="1200" height="832" aria-label="Three posters changing on a wall: Stitch the future, Rip the past, Power the style"></video></figure>
-        <figure class="sf-pic"><img loading="lazy" src="img/sf/card.jpg" width="1210" height="692" alt="A dark Stylforge business card on black slats" /></figure>
+          <h3>Component inventory</h3>
+          <img class="cmp" loading="lazy" src="img/sf/components.jpg" width="1500" height="502" alt="Components: the Stylforge logo and the navigation bar" />
+        </div>
       </section>
 
-      <section data-sec="Handover">
-        <p class="lb">Handover</p>
-        <div class="sf-end"><p>In a month and a half, Stylforge went from no digital presence to a brand and a website designed as one system.</p><ul><li>Logo and brand identity</li><li>Responsive website design</li><li>Sitemap and user flows</li><li>Design system</li></ul><a href="https://www.figma.com/proto/QPurmYWdVfrHe37IzG6LpR/Stylforge-Case-Study?node-id=0-13&amp;p=f&amp;viewport=619%2C163%2C0.03&amp;t=ImZoMBdyZelUsp8y-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=0%3A1" target="_blank" rel="noopener noreferrer">See the full Figma file ↗</a></div>
+      <section data-sec="Thank you">
+        <figure class="sf-pic "><video data-sfauto muted loop playsinline preload="none" poster="img/sf/posters.jpg" src="img/sf/posters.mp4" width="1400" height="972" aria-label="Three posters changing on a wall: Stitch the future, Rip the past, Power the style"></video></figure>
+        <a href="mailto:bhavika.rathore175@gmail.com" class="sf-ty" aria-label="Thank you. Reach out by email"><figure class="sf-pic "><img loading="lazy" src="img/sf/thanks.jpg" width="1800" height="1273" alt="A lit sign on a wall reading Thank you, with a Reach Out button" /></figure></a>
+        <p class="sf-fl"><a href="https://www.figma.com/proto/QPurmYWdVfrHe37IzG6LpR/Stylforge-Case-Study?node-id=0-13&amp;p=f&amp;viewport=619%2C163%2C0.03&amp;t=ImZoMBdyZelUsp8y-1&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=0%3A1" target="_blank" rel="noopener noreferrer">See the full Figma file ↗</a></p>
       </section>
 
       <footer class="more">
@@ -1004,15 +1056,9 @@ document.querySelectorAll(".shot.reel .row").forEach((row) => { row.innerHTML +=
   const io = new IntersectionObserver((es) => es.forEach((e) => { const x = e.target; if (!e.isIntersecting) x.pause(); else if (!(x === v && frame)) x.play().catch(() => {}); }), { threshold: .4 });
   main.querySelectorAll("video[data-auto]").forEach((x) => io.observe(x));
 })();
-// Stylforge: switch the page shown in the frame, and play the posters only while they are on screen
+// Stylforge: the clips play only while they are on screen
 (() => {
-  const view = document.querySelector(".sf-view"); if (!view) return;
-  const win = view.querySelector(".sf-win"), pic = win.querySelector("img"), tabs = [...view.querySelectorAll(".sf-tabs button")];
-  const size = { "landing": [1454, 4436], "landing-phone": [735, 5700], "store-phone": [735, 5715] };
-  tabs.forEach((b) => b.addEventListener("click", () => { const k = b.dataset.src;
-    tabs.forEach((x) => x.setAttribute("aria-pressed", x === b));
-    [pic.width, pic.height] = size[k]; pic.src = `img/sf/${k}.jpg`; pic.alt = b.dataset.alt; win.classList.toggle("ph", k !== "landing"); win.scrollTop = 0; }));
-  const io = new IntersectionObserver((es) => es.forEach((e) => { e.isIntersecting && !calm.matches ? e.target.play().catch(() => {}) : e.target.pause(); }), { threshold: .4 });
+  const io = new IntersectionObserver((es) => es.forEach((e) => { e.isIntersecting && !calm.matches ? e.target.play().catch(() => {}) : e.target.pause(); }), { threshold: .25 });
   document.querySelectorAll("video[data-sfauto]").forEach((v) => io.observe(v));
 })();
 let pendingTo = null;
