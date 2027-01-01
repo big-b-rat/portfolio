@@ -259,64 +259,11 @@ body.leaving .folder { filter: none; }
 .more .nx:hover b { text-decoration: underline; text-underline-offset: 4px; }
 .more .end { display: flex; justify-content: space-between; margin-top: 26px; font-size: 13px; color: var(--mut); } .more .end a:hover { color: var(--ink); }
 /* Billi: the brief made real, then what was built, then how */
-.cs.billi { --pur: #4a45e4; --deep: #111; --lime: #d5e86b; padding-top: 36px; }
 .cp[data-case="2"] .cpsheet { margin-top: 15vh; }
-.cs.billi h1 { font-family: "Albert Sans", sans-serif; font-weight: 700; font-size: 76px; line-height: .9; letter-spacing: -.045em; margin-bottom: 12px; }
-.cs.billi header .dek { font-size: 21px; margin-bottom: 24px; }
-.cs.billi h2.xl em, .cs.billi h2 em { font-style: normal; color: inherit; }
 .cs .film { margin: 40px 0 0; } .cs .film video { width: 100%; aspect-ratio: 16 / 9; border-radius: 14px; background: #111; display: block; }
 .cs .film figcaption, .cs .cap2 { font-size: 13px; color: var(--mut); margin-top: 12px; max-width: none; }
 .cs .waysrow { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 0; max-width: none; } .cs .waysrow span { background: #fff; border-radius: 99px; padding: 8px 14px 7px; font-size: 13.5px; } .cs .waysrow b { font-weight: 600; }
-.bz-top { position: relative; overflow: hidden; background: #0e0e11; color: #f5f4ef; border-radius: 22px; padding: 34px 30px 28px 42px; display: grid; grid-template-columns: minmax(0, 1fr) 280px; gap: 34px; align-items: center; }
-.cs.billi .bz-top h1 { color: #fff; margin-bottom: 14px; } .cs.billi .bz-top .dek { font-size: 19px; line-height: 1.4; margin-bottom: 26px; color: rgba(255,255,255,.86); }
-.bz-top b { display: block; font-family: "Albert Sans", sans-serif; font-size: 10px; letter-spacing: .13em; text-transform: uppercase; font-weight: 600; margin-bottom: 8px; }
-.cs .bz-given { font-family: "IBM Plex Serif", serif; font-size: 15px; line-height: 1.42; color: rgba(255,255,255,.5); margin: 0 0 12px; max-width: none; }
-.cs .bz-real { font-family: "IBM Plex Serif", serif; font-size: 19.5px; line-height: 1.3; color: #111; background: var(--lime); border-radius: 14px; padding: 16px 18px 18px; margin: 0 0 24px; max-width: none; }
-.cs.billi .bz-top .cs-facts { grid-template-columns: auto auto; gap: 12px 30px; font-size: 13.5px; margin-bottom: 24px; } .bz-top .cs-facts dt { color: rgba(255,255,255,.45); }
-.bz-cta { display: flex; gap: 8px; margin: 0 !important; max-width: none !important; flex-wrap: wrap; }
-.bz-btn { display: inline-flex; align-items: center; background: #111; color: #fff; border-radius: 99px; padding: 12px 20px 11px; font-size: 14px; font-weight: 600; line-height: 1.2; white-space: nowrap; transition: transform .15s ease; }
-.bz-btn:hover { transform: translateY(-1px); } .bz-btn:active { transform: scale(.96); }
-.bz-btn.lime { background: var(--lime); color: #111; } .bz-btn.ghost { background: none; box-shadow: inset 0 0 0 1px rgba(255,255,255,.3); }
-.bz-scr { position: relative; width: 100%; aspect-ratio: 420 / 890; -webkit-mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent), linear-gradient(transparent, #000 4%, #000 96%, transparent); -webkit-mask-composite: source-in; mask-image: linear-gradient(90deg, transparent, #000 5%, #000 95%, transparent), linear-gradient(transparent, #000 4%, #000 96%, transparent); mask-composite: intersect; }
-.bz-scr video { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
-.bz-scr iframe { position: absolute; left: 7.2%; top: 6.29%; width: 85.6%; height: 87.42%; border: 0; background: #111114; }
-.cs .bz-now { margin: 0; max-width: none; text-align: center; font-size: 12px; line-height: 1.35; color: rgba(255,255,255,.62); white-space: nowrap; }
-.bz-now i { display: block; height: 2px; width: 120px; margin: 0 auto 10px; border-radius: 2px; background: linear-gradient(90deg, var(--lime) calc(var(--p, 0) * 100%), rgba(255,255,255,.16) 0); }
-.bz-now b { display: block; color: #fff; font-size: 13px; letter-spacing: 0; text-transform: none; margin: 0 0 1px; } .bz-now span { display: block; }
 .cs section.bz-filmsec { padding-top: 12px; } .cs .bz-filmsec .film { margin-top: 0; }
-.bz-trio { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 30px; }
-.bz-trio figure { margin: 0; font-size: 14.5px; line-height: 1.4; }
-.bz-trio video { display: block; width: 100%; aspect-ratio: 420 / 890; border-radius: 18px; margin-bottom: 14px; object-fit: cover; }
-.bz-trio b { display: block; font-size: 17px; margin-bottom: 2px; } .bz-trio span { color: var(--mut); }
-.cs.billi .shot { background: var(--lime); margin-top: 26px; }
-.cs.billi .shot img { border-radius: 11.3% / 5.2%; filter: drop-shadow(0 22px 24px rgba(40,50,0,.38)); }
-.cs.billi .shot.reel img { --h: 440px; }
-.cs.billi .shot figure:not(.was):not(.tiny) { color: #111; } .cs.billi .shot figure:not(.was):not(.tiny) span { background: #111; color: var(--lime); }
-.bz-beyond { display: grid; grid-template-columns: 1.2fr 1fr; gap: 12px; margin-top: 30px; }
-.bz-beyond > div { border-radius: 18px; overflow: hidden; height: 470px; }
-.bz-kiosk { background: #8f8ff5; } .bz-kiosk img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 0; display: block; }
-.bz-slip { background: #d64fd8; display: grid; place-items: center; } .bz-slip img { height: 410px; width: auto; rotate: 4deg; box-shadow: 0 30px 40px -18px rgba(70,0,70,.65), 0 2px 4px rgba(0,0,0,.2); }
-.bz-qs { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 18px; }
-.bz-qs > div { background: #fff; border-radius: 14px; padding: 20px 20px 18px; display: flex; flex-direction: column; font-size: 14px; }
-.bz-qs blockquote { margin: 0 0 10px; font-family: "IBM Plex Serif", serif; font-size: 17px; line-height: 1.34; } .bz-qs cite { font-style: normal; font-size: 12px; color: var(--mut); margin-bottom: 18px; }
-.bz-qs p { margin: auto 0 0; padding-top: 12px; border-top: 2px solid var(--lime); font-weight: 600; line-height: 1.38; }
-.bz-ideas { display: grid; gap: 10px; margin-top: 18px; }
-.bz-ideas figure { margin: 0; display: grid; grid-template-columns: 200px 1fr; gap: 18px; align-items: center; background: #fff; border-radius: 14px; padding: 12px 12px 12px 20px; font-size: 13.5px; line-height: 1.4; }
-.bz-ideas b { display: block; font-size: 17px; margin-bottom: 4px; } .bz-ideas img { width: 100%; height: auto; border-radius: 8px; display: block; }
-.bz-ideas .no { color: var(--mut); } .bz-ideas .no b { color: var(--ink); text-decoration: line-through; text-decoration-color: #ef5b4b; text-decoration-thickness: 2px; } .bz-ideas .no img { opacity: .55; filter: saturate(.5); }
-.bz-ideas .yes { background: var(--lime); } .bz-ideas em { font-style: normal; font-size: 10px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; background: #111; color: var(--lime); padding: 3px 9px 2px; border-radius: 99px; margin-left: 6px; vertical-align: 3px; }
-.bz-evo { display: flex; align-items: flex-end; justify-content: center; gap: 22px; margin-top: 18px; background: #0e0e11; border-radius: 18px; padding: 40px 24px 26px; color: #fff; }
-.bz-evo figure { margin: 0; width: 150px; font-size: 12.5px; line-height: 1.35; opacity: .8; } .bz-evo figure:nth-child(2) { width: 162px; } .bz-evo figure:nth-child(3) { width: 174px; }
-.bz-evo .fin { width: 226px; opacity: 1; }
-.bz-evo img { width: 100%; height: auto; border-radius: 11.3% / 5.2%; display: block; margin-bottom: 14px; box-shadow: 0 0 0 1px rgba(255,255,255,.16); } .bz-evo .fin img { box-shadow: 0 0 0 3px var(--lime), 0 26px 40px -10px rgba(0,0,0,.7); }
-.bz-evo span { display: block; min-height: 2.7em; } .bz-evo b { display: block; font-size: 10px; letter-spacing: .12em; text-transform: uppercase; color: var(--lime); margin-bottom: 2px; } .bz-evo span { color: rgba(255,255,255,.75); }
-.bz-wall { position: relative; margin: 12px 0 0; height: 400px; border-radius: 18px; overflow: hidden; background: #e9e5dc; }
-.bz-wall img { position: absolute; left: 43%; top: -100px; width: 80%; height: auto; rotate: -7deg; box-shadow: 0 30px 50px -20px rgba(40,30,10,.5); border-radius: 6px; }
-.bz-wall figcaption { position: absolute; left: 28px; top: 28px; bottom: 28px; width: 30%; display: flex; flex-direction: column; font-size: 13px; line-height: 1.4; color: var(--mut); }
-.bz-wall figcaption b { font-size: 22px; line-height: 1.15; letter-spacing: -.01em; color: var(--ink); } .bz-wall figcaption i { font-family: "Reenie Beanie", cursive; font-style: normal; font-size: 33px; line-height: .95; color: #c8372d; rotate: -3deg; margin: auto 0 14px; }
-.bz-end { display: grid; grid-template-columns: auto 1fr; gap: 34px; align-items: center; background: var(--pur); color: #fff; border-radius: 22px; padding: 38px 40px; }
-.bz-end b { font-family: "Albert Sans", sans-serif; font-weight: 700; font-size: 112px; line-height: .86; letter-spacing: -.05em; color: var(--lime); white-space: nowrap; }
-.bz-end p { margin: 0; font-family: "IBM Plex Serif", serif; font-size: 23px; line-height: 1.25; max-width: none; } .bz-end span { display: block; font-family: "Albert Sans", sans-serif; font-size: 14.5px; line-height: 1.5; opacity: .82; margin-top: 12px; }
 /* Stylforge: the original presentation, black and wide, coral for what matters */
 @font-face { font-family: "Nohemi"; src: url(fonts/nohemi-light.woff2) format("woff2"); font-weight: 300; font-display: swap; }
 @font-face { font-family: "Nohemi"; src: url(fonts/nohemi-regular.woff2) format("woff2"); font-weight: 400 500; font-display: swap; }
@@ -382,13 +329,6 @@ body.leaving .folder { filter: none; }
   .tbl { font-size: 12px; } .tbl th { font-size: 8px; letter-spacing: 0; } .steps li { grid-template-columns: 22px 1fr; } .steps li span { grid-column: 2; }
   .shot { margin-left: -18px; margin-right: -18px; border-radius: 0; padding: 34px 18px 22px; } .shot:not(.reel) .row { justify-content: flex-start; overflow-x: auto; padding-bottom: 8px; gap: 20px; } .shot img { --h: 400px; } .shot .was img { --h: 300px; } .shot.reel img { --h: 320px; }
   .hero3 { height: 380px; margin: 30px -18px 0; border-radius: 0; } .hero3 .c { --h: 400px; } .hero3 .l, .hero3 .r { --h: 340px; } .big { grid-template-columns: 1fr; gap: 8px; } .big b { font-size: 96px; } .cs h2.xl { font-size: 33px; }
-  .cs.billi h1 { font-size: 60px; } .bz-top { grid-template-columns: 1fr; margin: 0 -18px; border-radius: 0; padding: 30px 20px 26px; gap: 22px; } .bz-vid { order: -1; width: 270px; margin: 0 auto; } .cs .bz-real { font-size: 18px; }
-  .bz-trio { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; margin: 24px -18px 0; padding: 0 18px 6px; } .bz-trio figure { flex: none; width: 70%; scroll-snap-align: center; }
-  .cs.billi .shot.reel img { --h: 340px; } .bz-beyond, .bz-qs { grid-template-columns: 1fr; } .bz-beyond > div { height: 380px; } .bz-slip img { height: 330px; }
-  .bz-ideas figure { grid-template-columns: 1fr; gap: 10px; padding: 16px 12px 12px 12px; } .bz-ideas figcaption { padding: 0 6px; }
-  .bz-evo { justify-content: flex-start; overflow-x: auto; margin: 18px -18px 0; border-radius: 0; padding: 30px 18px 22px; gap: 16px; } .bz-evo figure, .bz-evo figure:nth-child(2), .bz-evo figure:nth-child(3) { flex: none; width: 130px; } .bz-evo .fin { flex: none; width: 180px; }
-  .bz-wall { height: 460px; } .bz-wall img { left: -6%; top: 190px; width: 130%; } .bz-wall figcaption { position: relative; left: 0; top: 0; width: auto; padding: 22px 20px 0; } .bz-wall figcaption i { margin: 14px 0 8px; }
-  .bz-end { grid-template-columns: 1fr; gap: 16px; padding: 30px 24px; } .bz-end b { font-size: 84px; } .bz-end p { font-size: 20px; }
   .cs.sf h1 { font-size: 44px; } .cs.sf h2 { font-size: 31px; margin-bottom: 20px; } .cs.sf h3 { font-size: 23px; margin-top: 60px; } .sf-pic { margin: 28px -18px 0; border-radius: 0; } .sf-about > div { grid-template-columns: 1fr; gap: 12px; } .sf-about dd { grid-template-columns: 1fr; gap: 14px; }
   .sf-tbl, .sf-tbl tbody { display: block; } .sf-tbl tr { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0 6px; } .sf-tbl thead { display: block; position: sticky; top: 0; z-index: 1; background: #000; } .sf-tbl thead th:first-child { display: none; } .sf-tbl thead th { padding: 10px 0; text-align: center; font-size: 10.5px; } .sf-tbl .g, .sf-tbl .g th { display: block; } .sf-tbl td:first-child { grid-column: 1 / -1; padding: 12px 0 4px; } .sf-tbl td:not(:first-child) { padding: 4px 0 12px; border-top: 0; } .sf-tbl i { display: block; min-width: 0; text-align: center; }
   .sf-needs { grid-template-columns: 1fr; } .sf-wide { overflow-x: auto; margin: 0 -18px; } .sf-wide .sf-pic { width: 760px; margin: 0; } .sf-map { grid-template-columns: 1fr 1fr; } .sf-pair { grid-template-columns: minmax(0, 1fr) minmax(0, 1.9fr); gap: 12px; } .sf-pair.even { gap: 12px; } .sf-pair figcaption { font-size: 11.5px; } .sf-ft { grid-template-columns: 1fr; gap: 14px; margin-top: 60px; }
@@ -406,6 +346,37 @@ body.leaving .folder { filter: none; }
   body:not(.incase) .hint, body:not(.incase) .switch { color: #f1ebdf; }
   body:not(.incase) .hint button, body:not(.incase) .switch button { border-color: rgba(241,235,223,.85); color: #f1ebdf; }
   body:not(.incase) .hint button.on, body:not(.incase) .switch button.cur { color: var(--ink); border-color: var(--yellow); }
+}
+/* Billi: a plain page. Text sits on the paper, pictures sit in the flow, nothing is boxed into a slide. */
+.cs.billi { --pur: #4a45e4; max-width: 1260px; grid-template-columns: 170px minmax(0, 940px); column-gap: 70px; padding-top: 48px; }
+.cs.billi h1 { font-size: 58px; line-height: 1.04; letter-spacing: -.025em; max-width: 12em; margin-bottom: 20px; } .cs.billi header .dek { font-size: 21px; } .cs.billi .more .end { max-width: none; }
+@media (min-width: 861px) { .cs.billi .cs-side { top: 84px; } }
+.cs.billi figure { margin: 0; } .cs.billi figcaption { font-size: 14px; line-height: 1.45; color: var(--mut); margin-top: 12px; } .cs.billi figcaption:empty { display: none; } .cs.billi figcaption b { font-weight: 600; color: var(--ink); }
+.cs.billi h3 { font-family: "IBM Plex Serif", serif; font-weight: 400; font-size: 25px; line-height: 1.25; letter-spacing: -.005em; margin: 76px 0 10px; }
+.cs.billi section.bw-proto { padding-top: 54px; }
+.bw-stage { position: relative; aspect-ratio: 4 / 3; border-radius: 16px; overflow: hidden; background: #1d1d23; }
+.bw-stage video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; display: block; }
+.bw-stage .bw-live { overflow: hidden; position: absolute; left: 50%; top: 4.63%; height: 90.74%; aspect-ratio: 390 / 844; transform: translateX(-50%); border: 0; border-radius: clamp(26px, 5.5vw, 40px); background: #111114; box-shadow: 0 0 0 1px #2c2d36, 0 0 0 8px #08080a, 0 0 0 9px #474853, 0 26px 50px -10px rgba(0,0,0,.55); }
+.bw-links { display: flex; flex-wrap: wrap; gap: 8px 26px; margin: 16px 0 0 !important; max-width: none !important; } .bw-links button { font-size: 15px; font-weight: 500; text-decoration: underline; text-underline-offset: 5px; text-decoration-thickness: 1px; padding: 6px 0; } .bw-links button:hover { text-decoration-thickness: 2px; }
+.bw-two { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; margin-top: 30px; } .bw-two img { display: block; width: 100%; height: auto; aspect-ratio: 940 / 740; object-fit: contain; background: #000; border-radius: 12px; }
+.bw-two.maps img { aspect-ratio: 1400 / 760; background: #111114; border-radius: 22px; }
+.bw-roots { margin: 8px 0 30px; max-width: 620px; font-size: 15px; } .bw-roots div { display: grid; grid-template-columns: 96px 1fr 60px; align-items: center; gap: 14px; padding: 9px 0; border-bottom: 1px solid #e3dfd7; } .bw-roots i { display: block; height: 14px; width: var(--w); background: var(--c); border-radius: 99px; } .bw-roots b { font-weight: 500; text-align: right; }
+.bw-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 44px 40px; margin-top: 38px; } .bw-row.five { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 22px; align-items: start; } .bw-row.six { margin-top: 64px; }
+.bw-row img, .bw-side > figure img, .bw-stack img:first-child { display: block; width: 100%; height: auto; border-radius: 11.3% / 5.2%; box-shadow: 0 0 0 1px rgba(20,16,12,.5), 0 20px 34px -18px rgba(40,30,18,.5); }
+.bw-row.parts { gap: 26px; margin-top: 26px; } .bw-row.parts img { border-radius: 8% / 9%; box-shadow: 0 16px 28px -18px rgba(40,30,18,.55); }
+.bw-row img[src*="slip"] { border-radius: 3px; box-shadow: 0 1px 2px rgba(40,30,18,.3), 0 20px 30px -18px rgba(40,30,18,.5); }
+.bw-side { display: grid; grid-template-columns: minmax(0, 1fr) 250px 250px; gap: 40px; align-items: center; margin-top: 84px; } .bw-side h3 { margin-top: 0 !important; } .bw-side.one { grid-template-columns: minmax(0, 1fr) 400px; gap: 70px; margin-top: 90px; }
+.bw-stack { position: relative; padding-bottom: 20px; } .bw-stack img:first-child { width: 300px; } .bw-stack img:last-child { position: absolute; right: 0; bottom: -14px; width: 340px; height: auto; border-radius: 22px; box-shadow: 0 0 0 1px rgba(255,255,255,.14), 0 22px 36px -10px rgba(0,0,0,.6); }
+.bw-ideas { display: grid; gap: 34px; margin-top: 30px; } .bw-ideas img { display: block; width: 100%; height: auto; border-radius: 10px; }
+.bw-wall { margin-top: 26px !important; height: 560px; overflow: hidden; border-radius: 12px; } .bw-wall img { display: block; width: 100%; height: auto; }
+.cs .bz-filmsec .film { margin-top: 24px; }
+@media (max-width: 1180px) and (min-width: 861px) { .cs.billi { column-gap: 44px; grid-template-columns: 140px minmax(0, 1fr); } .bw-side { grid-template-columns: minmax(0, 1fr) 200px 200px; gap: 28px; } .bw-side.one { grid-template-columns: minmax(0, 1fr) 340px; gap: 40px; } .bw-stack img:first-child { width: 250px; } .bw-stack img:last-child { width: 290px; } .bw-row { gap: 34px 24px; } }
+@media (max-width: 860px) {
+  .cs.billi { padding-top: 34px; } .cs.billi h1 { font-size: 40px; } .cs.billi header .dek { font-size: 18px; } .cs.billi h3 { font-size: 21px; margin-top: 54px; } .cs.billi section.bw-proto { padding-top: 34px; }
+  .bw-stage { aspect-ratio: 3 / 4; margin: 0 -18px; border-radius: 0; } .bw-two { grid-template-columns: 1fr; gap: 28px; }
+  .bw-row, .bw-row.parts, .bw-row.five, .bw-row.six { display: flex; gap: 16px; overflow-x: auto; scroll-snap-type: x mandatory; margin: 26px -18px 0; padding: 2px 18px 22px; scroll-padding: 18px; } .bw-row figure { flex: none; width: 66%; scroll-snap-align: start; } .bw-row.parts figure { width: 82%; } .bw-row.five figure { width: 48%; }
+  .bw-side { grid-template-columns: 1fr 1fr; gap: 16px; margin-top: 60px; } .bw-side > div:first-child { grid-column: 1 / -1; } .bw-side.one { grid-template-columns: 1fr; gap: 24px; margin-top: 60px; } .bw-stack img:first-child { width: 72%; } .bw-stack img:last-child { width: 88%; }
+  .bw-ideas { gap: 26px; } .bw-wall { height: 380px; } .bw-wall img { width: 150%; }
 }
 </style>
 </head>
@@ -612,85 +583,127 @@ body.leaving .folder { filter: none; }
       <nav class="secs" aria-label="In this case study"></nav>
     </aside>
     <div class="cs-main">
-      <header data-sec="In 30 seconds">
-        <div class="bz-top" data-caps='[[0, "Morning", "Siren says what changed for you overnight."], [2.02, "What moved", "Scrub the night back to see what drifted."], [5.3, "Sure or fast", "Every route says how far it can be trusted."], [7.45, "The trip", "Built from things that stay put: gates, signs, the metro."], [12.17, "Go", "One screen for the whole trip."], [16.22, "Siren is wrong", "She says so first, then gives three ways out."], [18.8, "Find it together", "Her light points. You look."], [25.17, "Teach the map", "Pin it, and everyone gets the fix."]]'>
-          <div class="bz-say">
-            <h1>Billi</h1>
-            <p class="dek">An AI guide for a city that rearranges itself every night.</p>
-            <p class="bz-given"><b>The brief</b>“Starting tonight, your city rearranges itself every night… Only one thing knows the new layout each morning: the city's AI.”</p>
-            <p class="bz-real"><b>What we made of it</b>Kamala is 75, with no smartphone. Her pharmacy is now 3 km away across a new canal, and the map is 20 minutes behind the city. Get her there.</p>
-            <dl class="cs-facts"><div><dt>Competition</dt><dd>BeyondPixels by Cvent, 2026</dd></div><div><dt>Result</dt><dd>Shortlisted, top 6</dd></div><div><dt>Team</dt><dd>Two of us · DTU</dd></div><div><dt>Time</dt><dd>2 weeks</dd></div></dl>
-            <p class="bz-cta"><button type="button" class="bz-btn lime" data-bz="live">Tap through it yourself</button><button type="button" class="bz-btn ghost" data-bz="film">Watch the film</button></p>
-          </div>
-          <div class="bz-vid">
-            <div class="bz-scr"><video data-auto muted loop playsinline preload="metadata" poster="img/billi/walk-poster.jpg" src="img/billi/walk.mp4" aria-label="The Siren prototype being used: the morning screen, the map of what moved, a route, the trip, a wrong arrival, and finding the temple"></video></div>
-            <p class="bz-now" aria-live="off"><i></i><b>Morning</b><span>Siren says what changed for you overnight.</span></p>
-          </div>
-        </div>
+      <header data-sec="Overview">
+        <h1>Finding a temple that moved overnight</h1>
+        <p class="dek">Billi is a city that rearranges itself every night. Siren is the guide we designed for it, and it tells you when its own map is wrong.</p>
+        <dl class="cs-facts"><div><dt>Competition</dt><dd>BeyondPixels by Cvent, 2026</dd></div><div><dt>Result</dt><dd>Shortlisted, top 6</dd></div><div><dt>Team</dt><dd>Two of us · DTU</dd></div><div><dt>Time</dt><dd>2 weeks</dd></div></dl>
       </header>
 
-      <section data-sec="The film" class="bz-filmsec">
-        <figure class="film"><video controls playsinline preload="none" poster="img/billi/film-poster.jpg" src="img/billi/billi-film.mp4" aria-label="Billi, episode 1: The Tide Awakens"></video><figcaption>The film we submitted. Episode 1, The Tide Awakens. Four minutes, with sound.</figcaption></figure>
+      <section data-sec="Prototype" class="bw-proto">
+        <div class="bw-stage"><video data-auto muted loop playsinline preload="metadata" poster="img/billi/siren-walk.jpg" src="img/billi/siren-walk.mp4" aria-label="The Siren prototype: Lena picks the metro, arrives, and the temple is not there. Siren says it got this one wrong, shows six spots to check, and they find it."></video></div>
+        <p class="bw-links"><button type="button" data-bz="live">Try it yourself</button><button type="button" data-bz="film">Watch the film, with voiceover ↓</button></p>
+      </section>
+
+      <section data-sec="The brief">
+        <p class="lb">The brief</p>
+        <h2 class="xl">“Starting tonight, your city rearranges itself every night.”</h2>
+        <p>That was Cvent's opening line. It went on: “Only one thing knows the new layout each morning: the city's AI.”</p>
+        <p>We kept asking what happens when the AI doesn't know either. A city that moves will move again after the map is drawn, and someone will be standing in front of the wrong building.</p>
+      </section>
+
+      <section data-sec="The city">
+        <p class="lb">The city</p>
+        <h2>It needed rules before it needed an app.</h2>
+        <p>Billi is real Delhi, cut into 1,465 mohallas. It moves in two ways.</p>
+        <div class="bw-two">
+          <figure><img loading="lazy" src="img/billi/tide.jpg" width="940" height="740" alt="The city's neighbourhoods as coloured tiles, pulled apart and reshuffled" /><figcaption><b>Tide, every night from 2 to 4.</b> Whole mohallas swap places, buildings and all.</figcaption></figure>
+          <figure><img loading="lazy" src="img/billi/wave.jpg" width="940" height="1144" alt="One neighbourhood, its blocks rearranged around a gate" /><figcaption><b>Wave, any hour, no warning.</b> Buildings shuffle inside one mohalla. Its lanes and gates stay.</figcaption></figure>
+        </div>
+        <p class="blk">The more people depend on a place, the less it moves. In a 500 m wave:</p>
+        <div class="bw-roots" role="img" aria-label="In a 500 metre wave a café moves 400 metres, a temple 200, a pharmacy 100, and a hospital stays"><div><span>Café</span><i style="--w:80%;--c:#f6c445"></i><b>400 m</b></div><div><span>Temple</span><i style="--w:40%;--c:#d64fd8"></i><b>200 m</b></div><div><span>Pharmacy</span><i style="--w:20%;--c:#8f8ff5"></i><b>100 m</b></div><div><span>Hospital</span><i style="--w:10px;--c:#3fcf8e"></i><b>stays</b></div></div>
+        <p class="blk">So after a wave, Siren knows how far the temple went. It doesn't know which way.</p>
+      </section>
+
+      <section data-sec="Before she leaves">
+        <p class="lb">Before she leaves</p>
+        <h2 class="xl">The sure way comes first.</h2>
+        <p>Lena is visiting, and her temple drifted in the night. Siren leads with the route it trusts most and stripes the one part that can still move. Three taps and she is walking.</p>
+        <div class="bw-row">
+          <figure><img loading="lazy" src="img/billi/n/ways.webp" width="780" height="1688" alt="Siren says metro is the sure one: 44 to 52 minutes, sure for 36, last walk may shift" /><figcaption>The metro is fixed. Only the last walk is striped.</figcaption></figure>
+          <figure><img loading="lazy" src="img/billi/n/steps.webp" width="780" height="1688" alt="Five steps to the temple, three of them with a photo of what to look for" /><figcaption>She can't read the signs, so she gets photos of what to look for.</figcaption></figure>
+          <figure><img loading="lazy" src="img/billi/n/go.webp" width="780" height="1688" alt="Leaving now. You will be there 8:29 to 8:37" /><figcaption>An arrival window, because one exact time would be a guess.</figcaption></figure>
+        </div>
+        <h3>When the morning changes, the screen doesn't.</h3>
+        <p>Same layout, same button. What Siren says changes, and so does the striped part.</p>
+        <div class="bw-row parts">
+          <figure><img loading="lazy" src="img/billi/n/updating-part.webp" width="780" height="668" alt="Go now. The new map will be ready first. Last walk: a few possible spots" /><figcaption><b>A wave just hit.</b> The new map lands before she does.</figcaption></figure>
+          <figure><img loading="lazy" src="img/billi/n/disputed-part.webp" width="780" height="668" alt="People say it moved. I'll take you to the gate. Sure to the East gate, then find it by its photo" /><figcaption><b>People disagree.</b> Siren only promises the gate.</figcaption></figure>
+          <figure><img loading="lazy" src="img/billi/n/nosignal-part.webp" width="780" height="668" alt="No signal. I'm using this morning's map. Last walk not checked since 4:02" /><figcaption><b>No signal.</b> It says how old its map is.</figcaption></figure>
+        </div>
+        <div class="bw-side">
+          <div><h3>Each way is named by what it's good at.</h3><p>Quicker, cheaper, less walking. Picking one is picking a preference, so there is no settings screen to fill in first.</p><p>If she takes a ride, the address turns up in Hindi on the one step where someone else has to read it.</p></div>
+          <figure><img loading="lazy" src="img/billi/n/others.webp" width="780" height="1688" alt="Ways to the temple: metro is most sure, metro then ride is less walking, a ride is quicker, the bus is cheaper" /><figcaption></figcaption></figure>
+          <figure><img loading="lazy" src="img/billi/n/ride.webp" width="780" height="1688" alt="Ride steps with a Show the driver card in Hindi" /><figcaption></figcaption></figure>
+        </div>
       </section>
 
       <section data-sec="When it's wrong">
-        <p class="lb">The hard part of the brief</p>
-        <h2 class="xl">The AI had to be wrong <em>without leaving anyone lost.</em></h2>
-        <div class="bz-trio">
-          <figure><video data-auto muted loop playsinline preload="none" poster="img/billi/walk-wrong.jpg" src="img/billi/walk-wrong.mp4" style="background:#f5a14a" aria-label="Siren admits the temple moved, then redraws the quarter"></video><b>The temple isn't there</b><span>Siren owns it, says what still holds, and redraws.</span></figure>
-          <figure><video data-auto muted loop playsinline preload="none" poster="img/billi/walk-wave.jpg" src="img/billi/walk-wave.mp4" style="background:#5b61f0" aria-label="A wave moves a rider's next drop while he rides"></video><b>A wave hits mid-ride</b><span>Arjun keeps riding. The choice waits until he has stopped.</span></figure>
-          <figure><video data-auto muted loop playsinline preload="none" poster="img/billi/walk-offline.jpg" src="img/billi/walk-offline.mp4" style="background:#d5e86b" aria-label="Siren goes offline and says what is still right"></video><b>The network drops</b><span>Siren sleeps, and says what is still right.</span></figure>
+        <p class="lb">When it's wrong</p>
+        <h2 class="xl">The temple isn't there. Siren says so, then shrinks the search.</h2>
+        <p>At first Siren lit up every lane within 200 m. That was honest, and it was also a lot of lanes.</p>
+        <p>But a wave moves this temple almost exactly 200 m, and buildings only sit on lanes. So it has to be where a lane crosses that circle. That leaves six spots, and someone has already ruled one out.</p>
+        <div class="bw-two maps">
+          <figure><img loading="lazy" src="img/billi/n/lanes.webp" width="1400" height="760" alt="Map with every nearby lane in orange: somewhere on the orange lanes" /><figcaption><b>Before.</b> Somewhere on these lanes.</figcaption></figure>
+          <figure><img loading="lazy" src="img/billi/n/ring.webp" width="1400" height="760" alt="Map with a dashed ring and six marked spots, one crossed out" /><figcaption><b>Now.</b> One of these spots.</figcaption></figure>
+        </div>
+        <div class="bw-row six">
+          <figure><img loading="lazy" src="img/billi/n/isthis.webp" width="780" height="1688" alt="Is this the temple? Two photos, a yellow spire and a bell gate, with yes and it's not here" /><figcaption><b>8:34</b> Siren asks. It never announces she has arrived.</figcaption></figure>
+          <figure><img loading="lazy" src="img/billi/n/wrong.webp" width="780" height="1688" alt="I got this one wrong. A wave I missed moved it about 200 metres" /><figcaption><b>8:35</b> It owns the mistake and says what is still true.</figcaption></figure>
+          <figure><img loading="lazy" src="img/billi/n/find.webp" width="780" height="1688" alt="Check these spots: a list of six places, one already crossed out" /><figcaption><b>8:36</b> Six places to look, best bet on top.</figcaption></figure>
+          <figure><img loading="lazy" src="img/billi/n/saw.webp" width="780" height="1688" alt="Most likely Ghanta Lane, north. Not confirmed. 250 metres" /><figcaption><b>8:42</b> Two people saw a yellow spire. Likely, not confirmed.</figcaption></figure>
+          <figure><img loading="lazy" src="img/billi/n/close.webp" width="780" height="1688" alt="20 metres ahead. Is this it?" /><figcaption><b>8:45</b> Close enough to see it, so it asks again.</figcaption></figure>
+          <figure><img loading="lazy" src="img/billi/n/here.webp" width="780" height="1688" alt="You made it. Your find goes to the map once a few others agree" /><figcaption><b>8:46</b> She's there. The map still waits.</figcaption></figure>
+        </div>
+        <div class="bw-side one">
+          <div><h3>One person never moves the map.</h3><p>What Lena found counts as one report. It changes what Siren tells the next person, and nothing else, until enough people agree or the redraw matches.</p><p>If two people report two places, Siren shows both and doesn't pick.</p></div>
+          <div class="bw-stack">
+            <img loading="lazy" src="img/billi/n/disagree.webp" width="780" height="1688" alt="Two people saw it in different places. Try the nearer one first" />
+            <img loading="lazy" src="img/billi/n/later-part.webp" width="742" height="204" alt="8:52, Gauri Shankar Mandir is confirmed on Ghanta Lane. 12 people on the way got the new spot" />
+          </div>
         </div>
       </section>
 
-      <section data-sec="The screens">
-        <p class="lb">The screens</p>
-        <h2 class="xl">Every screen, <em>start to finish.</em></h2>
-        <div class="shot reel"><div class="row"><figure><img loading="lazy" src="img/billi/s/home.jpg" width="780" height="1688" alt="Siren prototype: Morning" /><span>Morning</span></figure><figure><img loading="lazy" src="img/billi/s/city.jpg" width="780" height="1688" alt="Siren prototype: What moved" /><span>What moved</span></figure><figure><img loading="lazy" src="img/billi/s/search.jpg" width="780" height="1688" alt="Siren prototype: Three temples, one saved" /><span>Three temples, one saved</span></figure><figure><img loading="lazy" src="img/billi/s/ways.jpg" width="780" height="1688" alt="Siren prototype: Sure or fast" /><span>Sure or fast</span></figure><figure><img loading="lazy" src="img/billi/s/prefs.jpg" width="780" height="1688" alt="Siren prototype: What matters" /><span>What matters</span></figure><figure><img loading="lazy" src="img/billi/s/steps.jpg" width="780" height="1688" alt="Siren prototype: The trip" /><span>The trip</span></figure><figure><img loading="lazy" src="img/billi/s/count.jpg" width="780" height="1688" alt="Siren prototype: Go" /><span>Go</span></figure><figure><img loading="lazy" src="img/billi/s/nav.jpg" width="780" height="1688" alt="Siren prototype: On the way" /><span>On the way</span></figure><figure><img loading="lazy" src="img/billi/s/arrive.jpg" width="780" height="1688" alt="Siren prototype: Is this it?" /><span>Is this it?</span></figure><figure><img loading="lazy" src="img/billi/s/wrong.jpg" width="780" height="1688" alt="Siren prototype: Siren is wrong" /><span>Siren is wrong</span></figure><figure><img loading="lazy" src="img/billi/s/finder.jpg" width="780" height="1688" alt="Siren prototype: Find it together" /><span>Find it together</span></figure><figure><img loading="lazy" src="img/billi/s/found.jpg" width="780" height="1688" alt="Siren prototype: Found" /><span>Found</span></figure><figure><img loading="lazy" src="img/billi/s/pinned.jpg" width="780" height="1688" alt="Siren prototype: Everyone gets the fix" /><span>Everyone gets the fix</span></figure><figure><img loading="lazy" src="img/billi/s/redraw.jpg" width="780" height="1688" alt="Siren prototype: Redrawing" /><span>Redrawing</span></figure><figure><img loading="lazy" src="img/billi/s/wave.jpg" width="780" height="1688" alt="Siren prototype: A wave mid-ride" /><span>A wave mid-ride</span></figure><figure><img loading="lazy" src="img/billi/s/replan.jpg" width="780" height="1688" alt="Siren prototype: Safe to read" /><span>Safe to read</span></figure><figure><img loading="lazy" src="img/billi/s/offline.jpg" width="780" height="1688" alt="Siren prototype: No network" /><span>No network</span></figure><figure><img loading="lazy" src="img/billi/s/talk.jpg" width="780" height="1688" alt="Siren prototype: Just ask" /><span>Just ask</span></figure><figure><img loading="lazy" src="img/billi/s/levels.jpg" width="780" height="1688" alt="Siren prototype: How sure" /><span>How sure</span></figure></div></div>
-      </section>
-
-      <section data-sec="Beyond the phone">
-        <p class="lb">Beyond the phone</p>
-        <h2 class="xl">Kamala has no smartphone. <em>Siren reaches her anyway.</em></h2>
-        <div class="bz-beyond">
-          <div class="bz-kiosk"><img loading="lazy" src="img/billi/km-01.jpg" width="900" height="1022" alt="A woman at a Siren kiosk in a metro station, a printed route coming out of it" /></div>
-          <div class="bz-slip"><img loading="lazy" src="img/billi/slip.jpg" width="526" height="1100" alt="A printed route slip to Sharma Medical: four numbered checkpoints, the time it was printed and a code" /></div>
+      <section data-sec="Off the screen">
+        <p class="lb">Off the screen</p>
+        <h2>Not everyone is looking at a phone.</h2>
+        <div class="bw-row">
+          <figure><img loading="lazy" src="img/billi/s/wave.jpg" width="780" height="1688" alt="Siren to a rider: Block C is moving. Keep riding to Gate 2" /><figcaption><b>Arjun is riding.</b> He gets one spoken line. The choice waits until he stops.</figcaption></figure>
+          <figure><img loading="lazy" src="img/billi/slip.jpg" width="526" height="1100" alt="A printed route slip to Sharma Medical: four numbered checkpoints, the time it was printed and a code" /><figcaption><b>Kamala has no smartphone.</b> A kiosk prints her route, with the time it was printed.</figcaption></figure>
+          <figure><img loading="lazy" src="img/billi/n/person.webp" width="780" height="1688" alt="Ask a person: the lighthouse counter, or show someone nearby the question in Hindi" /><figcaption><b>Lena can ask a person.</b> The question is already written in Hindi.</figcaption></figure>
         </div>
-        <p class="waysrow"><span><b>App</b></span><span><b>Phone call</b></span><span><b>Station kiosk</b></span><span><b>Printed slip</b></span></p>
-        <p class="cap2">One voice, four ways in. The slip carries the time it was printed, so she knows when to ask again.</p>
       </section>
 
       <section data-sec="How it got here">
         <p class="lb">How it got here</p>
-        <h2 class="xl">Three ideas, ten rounds, <em>47 screens thrown away.</em></h2>
-
-        <h3>What people told us, and what it changed</h3>
-        <div class="bz-qs">
-          <div><blockquote>“We were at the correct destination, but we still had to figure out how to actually enter it.”</blockquote><cite>Tourist in Japan, 22</cite><p>Arrival became a question, checked against photos of the entrance.</p></div>
-          <div><blockquote>“I know I'm close when the place around me starts matching what people described.”</blockquote><cite>Caregiver in Delhi, 57</cite><p>Directions became things you can see: gates, signs, lighthouses.</p></div>
-          <div><blockquote>“Everything is on the phone.”</blockquote><cite>Delivery rider in Delhi, 23, translated</cite><p>So Siren also works by call, kiosk and paper, and offline.</p></div>
+        <h2>Three ideas. Only one could admit it was wrong.</h2>
+        <div class="bw-ideas">
+          <figure><img loading="lazy" src="img/billi/c-daily.jpg" width="1500" height="314" alt="Storyboard: a morning newspaper with the day's map" /><figcaption><b>The Daily Shift.</b> A morning paper with today's map. Everyone still works out their own way.</figcaption></figure>
+          <figure><img loading="lazy" src="img/billi/c-hotcold.jpg" width="1500" height="314" alt="Storyboard: glasses that change tint as you near your destination" /><figcaption><b>Hot &amp; Cold.</b> Glasses that tint warm as you get closer. You learn a turn was wrong after taking it.</figcaption></figure>
+          <figure><img loading="lazy" src="img/billi/n/c-siren.jpg" width="1456" height="368" alt="Storyboard: an older woman calls Siren, picks up a printed route and confirms a turn at a talking post" /><figcaption><b>Siren, the one we built.</b> One assistant anyone can reach, that says how sure it is.</figcaption></figure>
         </div>
-
-        <h3>Three ideas. Only one could admit it was wrong.</h3>
-        <div class="bz-ideas">
-          <figure class="no"><figcaption><b>The Daily Shift</b>A morning paper with today's map. Everyone still works out their own way.</figcaption><img loading="lazy" src="img/billi/c-daily.jpg" width="1500" height="314" alt="Storyboard: a morning newspaper with the day's map" /></figure>
-          <figure class="no"><figcaption><b>Hot &amp; Cold</b>Glasses that tint warm as you get closer. You learn a turn was wrong after taking it.</figcaption><img loading="lazy" src="img/billi/c-hotcold.jpg" width="1500" height="314" alt="Storyboard: glasses that change tint as you near your destination" /></figure>
-          <figure class="yes"><figcaption><b>Siren <em>Chosen</em></b>One assistant anyone can reach, that says how sure it is.</figcaption><img loading="lazy" src="img/billi/c-siren.jpg" width="1500" height="376" alt="Storyboard: an older woman calls Siren, picks up a printed route and confirms a turn at a talking post" /></figure>
+        <h3>Round two was 47 screens. All of them went.</h3>
+        <p>My note on it was “at every screen you overload me with info”. Round three started from one idea per screen.</p>
+        <figure class="bw-wall"><img loading="lazy" src="img/billi/it/v2-wall.jpg" width="1800" height="1979" alt="A sheet of 47 light-themed screens from the second version" /></figure>
+        <h3>The apology took five tries.</h3>
+        <div class="bw-row five">
+          <figure><img loading="lazy" src="img/billi/it/wrong-v1.jpg" width="297" height="640" alt="First version: a card reading Temple location under review" /><figcaption>“Under review.” Whose mistake is it?</figcaption></figure>
+          <figure><img loading="lazy" src="img/billi/it/wrong-v2.jpg" width="296" height="640" alt="Second version: a long apology with a list of options" /><figcaption>Honest, and a wall of text.</figcaption></figure>
+          <figure><img loading="lazy" src="img/billi/it/wrong-b.jpg" width="584" height="1266" alt="Third version: A wave moved it, in large type" /><figcaption>Short, but it blames the wave.</figcaption></figure>
+          <figure><img loading="lazy" src="img/billi/s/wrong.jpg" width="780" height="1688" alt="Submitted version: Oops. I got this one wrong, with three ways out" /><figcaption><b>Submitted.</b> Siren owns it. Where to look is still vague.</figcaption></figure>
+          <figure><img loading="lazy" src="img/billi/n/wrong.webp" width="780" height="1688" alt="Current version: I got this one wrong, with a map of six spots" /><figcaption><b>Now.</b> Owns it, and shows where to look.</figcaption></figure>
         </div>
+      </section>
 
-        <h3>One screen, four tries</h3>
-        <div class="bz-evo">
-          <figure><img loading="lazy" src="img/billi/it/wrong-v1.jpg" width="297" height="640" alt="First version: a card reading Temple location under review" /><b>v1</b><span>“Under review.” Whose mistake?</span></figure>
-          <figure><img loading="lazy" src="img/billi/it/wrong-v2.jpg" width="296" height="640" alt="Second version: a long apology with a list of options" /><b>v2</b><span>Honest, and a wall of text.</span></figure>
-          <figure><img loading="lazy" src="img/billi/it/wrong-b.jpg" width="584" height="1266" alt="Third version: A wave moved it, in large type" /><b>Round B</b><span>Short. Blames the wave.</span></figure>
-          <figure class="fin"><img loading="lazy" src="img/billi/s/wrong.jpg" width="780" height="1688" alt="Final version: Oops. I got this one wrong, with three ways out" /><b>Final</b><span>Siren owns it. Three ways out.</span></figure>
-        </div>
-        <figure class="bz-wall"><img loading="lazy" src="img/billi/it/v2-wall.jpg" width="1800" height="1979" alt="A sheet of 47 light-themed screens from the second version" /><figcaption><b>Round 2: 47 screens, scrapped.</b><i>“at every screen you overload me with info”</i><span>My note on it. Round 3 started from one idea per screen.</span></figcaption></figure>
+      <section data-sec="The film" class="bz-filmsec">
+        <p class="lb">The film</p>
+        <h2>The whole story, with voiceover.</h2>
+        <figure class="film"><video controls playsinline preload="none" poster="img/billi/film-poster.jpg" src="img/billi/billi-film.mp4" aria-label="Billi, episode 1: The Tide Awakens"></video><figcaption>Episode 1, The Tide Awakens. Four minutes, as submitted, so it shows the earlier screens.</figcaption></figure>
       </section>
 
       <section data-sec="Result">
         <p class="lb">Result</p>
-        <div class="bz-end"><b>Top 6</b><p>Shortlisted by Cvent's design team.<span>Next I'd test Kamala's printed route with five people over 70. Can they follow four checkpoints, and do they ask again when the slip is old?</span></p></div>
+        <h2 class="xl">Top 6, shortlisted by Cvent's design team.</h2>
+        <p>Next I'd test Kamala's printed route with five people over 70. Can they follow four checkpoints, and do they ask again when the slip is old?</p>
       </section>
 
       <footer class="more">
@@ -1036,30 +1049,73 @@ document.querySelectorAll(".cs-main header > :not(.hero3), .cs-main section > *,
 const seen = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add("vis"); seen.unobserve(e.target); } }), { rootMargin: "0px 0px -8% 0px" });
 document.querySelectorAll(".rv").forEach((el) => seen.observe(el));
 document.querySelectorAll(".shot.reel .row").forEach((row) => { row.innerHTML += row.innerHTML; row.parentNode.style.setProperty("--t", row.children.length * 3.2 + "s"); row.parentNode.classList.add("go"); });
-// Billi: the walkthrough says what it is showing, the phone can go live, and clips play when they are on screen
+function siren(root) { root.innerHTML = `<style>*{box-sizing:border-box}#phone{position:absolute;inset:0;overflow:hidden;background:#111114;container-type:size}
+#screens{position:absolute;inset:0;overflow:hidden}
+.sc{position:absolute;inset:0;overflow:hidden;background:#111114}
+.sc>img{position:absolute;inset:0;width:100%;height:100%;display:block;-webkit-user-drag:none;user-select:none}
+.sc button{position:absolute;border:0;padding:0;margin:0;background:none;cursor:pointer;border-radius:6cqw;-webkit-tap-highlight-color:transparent;transition:background .15s}
+.sc button:active{background:rgba(255,255,255,.14)}
+.sc button:focus-visible{outline:3px solid #fff;outline-offset:-3px}
+.sc svg{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}</style><div id="phone"><div id="screens" aria-live="polite"></div></div>`;
+/* Siren, updated flow. The screens are the Figma screens themselves; this file adds the taps and the moves between them.
+   A screen: alt text, buttons [label, x, y, w, h, goes to, move] in the design's own 390 x 844, and optionally `then` [ms, goes to, move] for screens that move on by themselves. */
+const D = 'img/billi/n/';
+const S = {
+  home:   { alt: "Morning, Lena. Your temple drifted. Yesterday it was 10 minutes away, today it is 44 to 52.", b: [["See ways", 30, 304, 100, 44, "ways", "in"]] },
+  ways:   { alt: "Metro is the sure one: 44 to 52 minutes, sure for 36, the last walk may shift.", b: [["Back", 20, 52, 44, 44, "home", "back"], ["How sure is this way?", 20, 550, 350, 135, "sure", 412], ["See steps", 20, 702, 350, 52, "steps", "in"], ["3 other ways", 20, 764, 350, 52, "others", 276]] },
+  sure:   { alt: "How sure is this way? Every part is fixed except the walk to the temple, where buildings can move in a wave.", b: [["Close", 0, 40, 390, 360, "ways", "down"], ["Got it", 20, 757, 350, 52, "ways", "down"]] },
+  others: { alt: "Ways to the temple: metro is most sure, metro then ride is less walking, a ride is quicker, the bus is cheaper.", b: [["Close", 0, 40, 390, 230, "ways", "down"], ["Metro, 1 change", 20, 349, 350, 92, "ways", "down"], ["Ride, quicker", 20, 553, 350, 92, "ride", "in"]] },
+  ride:   { alt: "Ride steps, with the address in Hindi to show the driver.", b: [["Back", 20, 52, 44, 44, "others", "back"], ["Go", 20, 757, 350, 52, "go", "fade"]] },
+  steps:  { alt: "44 to 52 minutes to the temple, in five steps with photos of what to look for.", b: [["Back", 20, 52, 44, 44, "ways", "back"], ["Go", 20, 757, 350, 52, "go", "fade"]] },
+  go:     { alt: "Leaving now. You will be there 8:29 to 8:37.", ring: true, then: [2500, "last", "fade"] },
+  last:   { alt: "80 metres, temple on your left.", b: [["Not where I expected", 80, 757, 226, 52, "wrong", "in"]], then: [2600, "isthis", 426] },
+  isthis: { alt: "Is this the temple? Two photos: a yellow spire and a bell gate.", b: [["Yes, I'm here", 20, 699, 350, 52, "home", "fade"], ["It's not here", 20, 762, 350, 48, "wrong", "in"]] },
+  wrong:  { alt: "I got this one wrong. A wave I missed moved it about 200 metres. Six spots on a ring, one already ruled out.", b: [["Find it with me", 20, 543, 350, 76, "find", "in"], ["Wait for my fix", 20, 628, 170, 95, "wait", "in"], ["Ask a person", 200, 628, 170, 95, "person", 478]] },
+  find:   { alt: "Check these spots: six places where a lane crosses the ring.", b: [["Close", 20, 52, 44, 44, "wrong", "back"], ["Go here", 20, 474, 350, 50, "saw", "in"]] },
+  saw:    { alt: "Most likely Ghanta Lane, north. Not confirmed. 250 metres up Ghanta Lane.", b: [["Close", 20, 757, 44, 44, "find", "back"]], then: [3000, "close", "fade"] },
+  close:  { alt: "20 metres ahead. Is this it?", b: [["Yes, found it", 20, 757, 168, 52, "here", "up"], ["Not it", 198, 757, 172, 52, "find", "back"]] },
+  here:   { alt: "You made it. Your find goes to the map once a few others agree.", b: [["Done", 20, 757, 350, 52, "later", "fade"]] },
+  later:  { alt: "A notification: Gauri Shankar Mandir is confirmed on Ghanta Lane. 12 people on the way got the new spot.", b: [["Start again", 0, 0, 390, 844, "home", "fade"]] },
+  wait:   { alt: "Fixing Temple Quarter. About 15 minutes.", b: [["Close", 20, 52, 44, 44, "wrong", "back"], ["Keep looking meanwhile", 20, 700, 350, 52, "find", "in"], ["Ask a person", 20, 762, 350, 48, "person", 478]], then: [4200, "fix", "fade"] },
+  fix:    { alt: "New map is ready. Ghanta Lane, north, 250 metres.", b: [["Take me there", 26, 124, 338, 46, "saw", "in"]] },
+  person: { alt: "Ask a person: the lighthouse counter, or show someone nearby the question in Hindi.", b: [["Back to looking", 20, 762, 350, 48, "find", "back"]] },
+};
+const stage = root.getElementById('screens'), calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+Object.keys(S).forEach((k) => { const i = new Image(); i.src = D + k + '.webp'; });
+const pc = (v, of) => (v / of * 100).toFixed(3) + '%';
+const OUT = 'cubic-bezier(.22,1,.36,1)';
+let cur = null, timer = 0, name = '';
+function make(k) { const s = S[k], el = document.createElement('div'); el.className = 'sc'; el.dataset.name = k;
+  const im = new Image(); im.src = D + k + '.webp'; im.alt = s.alt; el.appendChild(im);
+  (s.b || []).forEach(([label, x, y, w, h, to, move]) => { const b = document.createElement('button'); b.setAttribute('aria-label', label); b.style.cssText = `left:${pc(x, 390)};top:${pc(y, 844)};width:${pc(w, 390)};height:${pc(h, 844)}`; b.onclick = () => go(to, move); el.appendChild(b); });
+  if (s.ring) { el.insertAdjacentHTML('beforeend', `<svg viewBox="0 0 390 844"><circle cx="195" cy="352" r="82.5" fill="none" stroke="#D5E86B" stroke-width="13" stroke-linecap="round" pathLength="1" stroke-dasharray="1" stroke-dashoffset="1" transform="rotate(-90 195 352)"/></svg>`);
+    el.querySelector('circle').animate([{ strokeDashoffset: 1 }, { strokeDashoffset: 0 }], { duration: calm ? 1 : 2100, delay: 250, easing: 'cubic-bezier(.5,0,.3,1)', fill: 'forwards' }); }
+  return el; }
+function go(k, move) { clearTimeout(timer); const old = cur, el = make(k); name = k;
+  const d = calm || !old ? 1 : 460, o = (ms) => ({ duration: calm || !old ? 1 : ms || d, easing: OUT, fill: 'both' });
+  const done = (a) => a.finished.then(() => { if (old) old.remove(); }).catch(() => {});
+  cur = el;
+  if (move === 'back' && old) { stage.insertBefore(el, old); el.animate([{ transform: 'translateX(-26%)', filter: 'brightness(.5)' }, { transform: 'none', filter: 'none' }], o()); done(old.animate([{ transform: 'none' }, { transform: 'translateX(100%)' }], o())); }
+  else if (move === 'down' && old) { stage.insertBefore(el, old); done(old.animate([{ transform: 'none', opacity: 1 }, { transform: 'translateY(34%)', opacity: 0 }], o(340))); }
+  else if (typeof move === 'number' && old) { /* a sheet: the part below `move` slides up over the screen it came from, the part above only dims in */
+    stage.appendChild(el); const t = pc(move, 844), a = el.querySelector('img'), up = a.cloneNode(); up.alt = ''; a.style.clipPath = `inset(0 0 calc(100% - ${t}) 0)`; up.style.clipPath = `inset(${t} 0 0 0 round 7cqw 7cqw 0 0)`; a.after(up); el.style.background = 'none';
+    a.animate([{ opacity: 0 }, { opacity: 1 }], o(320)); done(up.animate([{ transform: `translateY(${100 - move / 8.44}%)` }, { transform: 'none' }], o(520))); }
+  else if (move === 'up' && old) { stage.appendChild(el); done(el.animate([{ transform: 'translateY(100%)' }, { transform: 'none' }], o(560))); }
+  else if (move === 'in' && old) { stage.appendChild(el); old.animate([{ transform: 'none', filter: 'none' }, { transform: 'translateX(-26%)', filter: 'brightness(.5)' }], o()); done(el.animate([{ transform: 'translateX(100%)' }, { transform: 'none' }], o())); }
+  else { stage.appendChild(el); done(el.animate([{ opacity: 0 }, { opacity: 1 }], o(420))); }
+  const s = S[k]; if (s.then) timer = setTimeout(() => go(s.then[1], s.then[2]), s.then[0]); }
+go('home'); return () => clearTimeout(timer);
+}
+// Billi: "Try it yourself" swaps the video for the live prototype in the same place, the film link scrolls down, and the video plays only while it is on screen
 (() => {
-  const st = document.querySelector(".bz-top"); if (!st) return;
-  const v = st.querySelector("video"), scr = st.querySelector(".bz-scr"), now = st.querySelector(".bz-now"), caps = JSON.parse(st.dataset.caps), liveB = st.querySelector("[data-bz=live]"), main = st.closest(".cs-main");
-  let frame = null, raf = 0, shown = -1;
-  const tick = () => { const t = v.currentTime, d = v.duration || 29.4; let k = 0; caps.forEach((c, i) => { if (t >= c[0]) k = i; });
-    if (k !== shown) { shown = k; now.querySelector("b").textContent = caps[k][1]; now.querySelector("span").textContent = caps[k][2]; }
-    now.style.setProperty("--p", (t / d).toFixed(3)); };
-  const loop = () => { tick(); raf = v.paused ? 0 : requestAnimationFrame(loop); };
-  v.addEventListener("play", () => { if (!raf) loop(); }); tick();
-  const setLive = (on) => { if (on === !!frame) return;
-    if (on) { v.pause(); frame = document.createElement("iframe"); frame.src = "proto/embed.html"; frame.title = "The Siren prototype, live"; frame.setAttribute("sandbox", "allow-scripts"); frame.style.borderRadius = scr.clientWidth * .856 * 47 / 359.5 + "px"; scr.appendChild(frame);
-      now.querySelector("b").textContent = "Live"; now.querySelector("span").textContent = "This is the prototype itself. Tap anything."; shown = -1; }
-    else { frame.remove(); frame = null; v.play().catch(() => {}); }
-    liveB.textContent = on ? "Back to the walkthrough" : "Tap through it yourself"; };
+  const st = document.querySelector(".bw-proto"); if (!st) return;
+  const stage = st.querySelector(".bw-stage"), v = st.querySelector("video"), liveB = st.querySelector("[data-bz=live]"); let frame = null;
+  const setLive = (on) => { if (on) { v.pause(); v.style.visibility = "hidden"; frame = document.createElement("div"); frame.className = "bw-live"; frame.setAttribute("role", "group"); frame.setAttribute("aria-label", "The Siren prototype, live"); stage.appendChild(frame); frame.stop = siren(frame.attachShadow({ mode: "open" })); }
+    else { frame.stop(); frame.remove(); frame = null; v.style.visibility = ""; v.play().catch(() => {}); }
+    liveB.textContent = on ? "Back to the video" : "Try it yourself"; };
   liveB.addEventListener("click", () => setLive(!frame));
-  main.querySelector("[data-bz=film]").addEventListener("click", () => { const f = main.querySelector(".film video"); f.scrollIntoView({ behavior: "smooth", block: "center" }); f.play().catch(() => {}); });
-  const io = new IntersectionObserver((es) => es.forEach((e) => { const x = e.target; if (!e.isIntersecting) x.pause(); else if (!(x === v && frame)) x.play().catch(() => {}); }), { threshold: .4 });
-  main.querySelectorAll("video[data-auto]").forEach((x) => io.observe(x));
-})();
-// Stylforge: the clips play only while they are on screen
-(() => {
-  const io = new IntersectionObserver((es) => es.forEach((e) => { e.isIntersecting && !calm.matches ? e.target.play().catch(() => {}) : e.target.pause(); }), { threshold: .25 });
-  document.querySelectorAll("video[data-sfauto]").forEach((v) => io.observe(v));
+  st.querySelector("[data-bz=film]").addEventListener("click", () => st.parentNode.querySelector(".bz-filmsec").scrollIntoView({ behavior: "smooth", block: "start" }));
+  new IntersectionObserver((es) => es.forEach((e) => { if (!e.isIntersecting) v.pause(); else if (!frame) v.play().catch(() => {}); }), { threshold: .3 }).observe(v);
 })();
 let pendingTo = null;
 function leave(to) { if (!inCase) return; if (fromFile && to == null) return history.back();
