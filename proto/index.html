@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Siren, a guide to a city that moves</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Gabarito:wght@400..900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:#0B0B0D;color:#F5F4EF;font-family:Inter,system-ui,sans-serif;display:flex;align-items:center;justify-content:center;gap:56px;padding:24px;flex-wrap:wrap;min-height:100vh;-webkit-font-smoothing:antialiased}
+#side{width:280px}
+#side h1{font-family:Gabarito,Inter,sans-serif;font-weight:800;font-size:40px;line-height:42px;margin:0 0 8px}
+#side p{font-size:15px;line-height:21px;color:#B3B2BA;margin:0 0 18px}
+#side button{display:block;width:100%;text-align:left;font:inherit;color:#F5F4EF;background:#1B1B20;border:1px solid #2E2E37;border-radius:16px;padding:12px 14px;margin:0 0 8px;cursor:pointer}
+#side button b{display:block;font-family:Gabarito,Inter,sans-serif;font-size:17px}
+#side button span{font-size:13px;color:#B3B2BA}
+#side button:hover{border-color:#D4E86A}
+#side button:focus-visible,#screens button:focus-visible{outline:3px solid #D4E86A;outline-offset:2px}
+#phone{height:min(844px,calc(100vh - 48px));aspect-ratio:390/844;position:relative;border-radius:44px;overflow:hidden;background:#111114;box-shadow:0 0 0 10px #1B1B20,0 0 0 11px #2E2E37;flex:none}
+#scaler{width:390px;height:844px;transform-origin:0 0;position:absolute;left:0;top:0}
+#screens,.sc{position:absolute;inset:0;overflow:hidden}
+.sc{background:#111114}
+.sc button{-webkit-tap-highlight-color:transparent;transition:transform .12s}
+.sc button:active{transform:scale(.96)}
+[data-k=dots] i{display:block;width:6px;height:6px;border-radius:3px;background:#4A4956;transition:width .25s,background .25s}
+[data-k=dots] i.on{width:18px;background:#D4E86A}
+[data-k=track]{will-change:transform;touch-action:pan-y}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes halo{0%,100%{transform:scale(1)}50%{transform:scale(1.08)}}
+@keyframes bob{0%,100%{translate:0 0}50%{translate:0 -5px}}
+@keyframes wob{0%,100%{rotate:-3deg}50%{rotate:3deg}}
+@keyframes buzz{0%,100%{translate:0 0}20%{translate:-5px 0}40%{translate:5px 0}60%{translate:-4px 0}80%{translate:4px 0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div id="side">
+<h1>Siren</h1>
+<p>A guide to Billi, a city that moves. Tap through the phone, or jump to a part.</p>
+<button data-jump="launch"><b>From the start</b><span>Launch, then the morning</span></button>
+<button data-jump="search"><b>Plan the trip</b><span>Find the temple, pick a way</span></button>
+<button data-jump="nav"><b>On the way</b><span>One screen, walk and ride</span></button>
+<button data-jump="arrive"><b>The wrong arrival</b><span>Siren's chart is out of date</span></button>
+<button data-jump="finder"><b>Find it with Siren</b><span>Her light points the way</span></button>
+<button data-jump="offline"><b>Siren goes offline</b><span>What still holds, what doesn't</span></button>
+<button data-jump="wave"><b>A wave mid-ride</b><span>Arjun's next drop moves</span></button>
+</div>
+<div id="phone"><div id="scaler"><div id="screens" aria-live="polite"></div></div></div>
+<script src="frames.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
